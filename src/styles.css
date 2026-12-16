@@ -1037,8 +1037,8 @@ a.legend-item:hover {
 }
 
 .sort-mark {
-  font-size: 10px;
-  opacity: 0.35;
+  font-size: 11px;
+  opacity: 0.55;
 }
 
 .sort-mark.is-on {
@@ -2152,4 +2152,210 @@ a.legend-item:hover {
     animation: none !important;
     transition: none !important;
   }
+}
+
+/* ---------------------------------------------------------------- value basis, flags and multiples */
+.value-basis {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #f5f5f4;
+  color: #78716c;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+
+.multiple {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--green, #0f6e56);
+  text-decoration: none;
+}
+
+.multiple:hover {
+  text-decoration: underline;
+}
+
+.flag {
+  display: block;
+  margin-top: 4px;
+  font-size: 11.5px;
+  color: #92400e;
+}
+
+.also {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.also .source {
+  display: inline;
+  font-size: 12px;
+}
+
+/* ---------------------------------------------------------------- time windows and edition note */
+.windows {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.window {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  color: inherit;
+  text-decoration: none;
+}
+
+a.window:hover {
+  border-color: var(--ink-2);
+}
+
+.window-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.window-range {
+  font-size: 12px;
+  color: var(--muted-2);
+}
+
+.window-value {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.window-value small {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.window-sub {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.edition-summary {
+  font-size: 14.5px;
+  color: var(--ink-2);
+}
+
+.edition-counts {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--green, #0f6e56);
+}
+
+.edition-list {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.edition-list li + li {
+  margin-top: 4px;
+}
+
+@media (max-width: 900px) {
+  .windows {
+    grid-template-columns: 1fr;
+  }
+}
+
+.vendor-chip.is-moved {
+  border-color: #d6a36a;
+  box-shadow: 0 0 0 2px #fef3c7;
+}
+
+.map-summary .stat-action {
+  margin-left: auto;
+}
+
+.modal-more {
+  margin: 10px 0 0;
+}
+
+/* ---------------------------------------------------------------- reports: why line, themes, catalog section */
+.report-why {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.report-why::before {
+  content: 'Why it matters: ';
+  color: var(--green, #0f6e56);
+}
+
+.report-tags .tag {
+  text-decoration: none;
+}
+
+.result-line {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.result-export {
+  margin-left: auto;
+}
+
+.section-title {
+  margin: 34px 0 14px;
+  font-size: 22px;
+  letter-spacing: -0.01em;
+}
+
+.section-note {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.voice-last {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.voice-last time {
+  font-weight: 700;
+  color: var(--ink-2);
+}
+
+.editions {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.editions > li + li {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.edition-date {
+  margin: 0 0 4px;
+  font-size: 15px;
 }

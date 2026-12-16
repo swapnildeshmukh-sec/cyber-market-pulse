@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Cyber Market Pulse</title>
+    <link>https://swapnildeshmukh-sec.github.io/cyber-market-pulse/</link>
+    <atom:link href="https://swapnildeshmukh-sec.github.io/cyber-market-pulse/digest.xml" rel="self" type="application/rss+xml"/>
+    <description>One item per edition of Cyber Market Pulse: new deals, the most active buyers, new reports and voices.</description>
+    <language>en-us</language>
+    <item>
+      <title>Trust and usability edition (2026-12-16)</title>
+      <link>https://swapnildeshmukh-sec.github.io/cyber-market-pulse/</link>
+      <guid isPermaLink="false">cyber-market-pulse-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate>
+      <description>+1 deal, +1 vendor&lt;br&gt;&lt;br&gt;Every price now says how it is known, the figures count only security companies, and each page gained the views asked for in the first review.&lt;br&gt;&lt;br&gt;Most active buyers in the 90 days to Dec 16, 2026: Palo Alto Networks (3), CrowdStrike (2).&lt;br&gt;&lt;br&gt;Recently published: Chris Hughes (Resilient Cyber), Dec 15, 2026; Zack Whittaker (TechCrunch), Dec 14, 2026; Aleix Pérez (Criteria Venture Tech), Dec 11, 2026; Conrad Shang (NightDragon), Dec 10, 2026; Pramod Gosavi (Blumberg Capital), Dec 10, 2026.&lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;Headline figures changed. Disclosed M&amp;A value is $158B across 90 deals (median $400M). Until now every target was counted, which gave $193B across 97 (median $450M).&lt;/li&gt;&lt;li&gt;46 deals now link to a second page, most often the companies&apos; own announcement. Every deal since June that cites SecurityWeek has one, among them CrowdStrike–Zscaler, Palo Alto Networks–Applied Compute and F5–Zenity.&lt;/li&gt;&lt;li&gt;16 deals show a price-to-ARR or price-to-revenue multiple, only where one page states both the price and the target&apos;s own ARR or revenue.&lt;/li&gt;&lt;li&gt;Six prices were corrected. Recorded Future is $2.65B, as Mastercard stated. The 2024 BioCatch stake and Vanta–Pillar Security are now undisclosed: the first was a valuation, and Vanta disputed the reported price. Aryaka and IonQ–Elisity are shown at their stated maximum, labeled up to, earnouts included. F5–Zenity notes that retention equity is extra.&lt;/li&gt;&lt;li&gt;Six deals whose target is not a security company are flagged and kept out of every headline figure. Prices from press reports, maxima and earnouts are labeled.&lt;/li&gt;&lt;li&gt;Pulse shows all-time, last-12-months and this-quarter views, and the disclosed total with and without CrowdStrike–Zscaler. Okta–Permiso Security is now closed, and four announcement dates were corrected to the companies&apos; own releases.&lt;/li&gt;&lt;li&gt;Deals can be filtered by buyer and by quarter. The market map highlights vendors that moved in the last 90 days, links each vendor to its deals, and exports as CSV.&lt;/li&gt;&lt;li&gt;Reports are filed under ten investor themes, each with a one-line reason to read it; the Gartner catalog is hidden unless asked for. Voices show when each person last published.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>First public edition (2026-12-15)</title>
+      <link>https://swapnildeshmukh-sec.github.io/cyber-market-pulse/</link>
+      <guid isPermaLink="false">cyber-market-pulse-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate>
+      <description>+104 deals, +136 reports, +48 voices, +249 vendors&lt;br&gt;&lt;br&gt;104 deals since January 2024, a 249-vendor market map, 62 reports and other reading you can open, 74 Gartner catalog titles, and 48 voices.&lt;br&gt;&lt;br&gt;Most active buyers in the 90 days to Dec 15, 2026: Palo Alto Networks (3), CrowdStrike (2).&lt;br&gt;&lt;br&gt;Recently published: Chris Hughes (Resilient Cyber), Dec 15, 2026; Zack Whittaker (TechCrunch), Dec 14, 2026; Aleix Pérez (Criteria Venture Tech), Dec 11, 2026; Conrad Shang (NightDragon), Dec 10, 2026; Pramod Gosavi (Blumberg Capital), Dec 10, 2026.</description>
+    </item>
+  </channel>
+</rss>

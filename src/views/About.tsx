@@ -1,10 +1,15 @@
 import type { DataBundle } from '../types';
-import { fmtDateLong } from '../lib/format';
+import { addedLabel, isTracked } from '../lib/analytics';
+import { fmtDate, fmtDateLong } from '../lib/format';
 import { PageHeader, Panel } from '../components/ui';
 
 export function About({ data }: { data: DataBundle }) {
   const { meta, segments } = data;
   const library = data.reports.filter((r) => r.library).length;
+  const listed = data.deals.filter(isTracked);
+  const talks = data.deals.length - listed.length;
+  const nonSecurity = listed.filter((d) => !d.securityTarget).length;
+  const editions = data.changelog;
   const asOf = fmtDateLong(meta.dataAsOf);
   const asOfDay = asOf.replace(/ \d{4}$/, '');
 
@@ -19,8 +24,10 @@ export function About({ data }: { data: DataBundle }) {
           <div>
             <dt>Deals</dt>
             <dd>
-              {meta.counts.deals} notable transactions announced since {fmtDateLong(meta.windowStart)}; this edition runs through{' '}
-              {asOf}. They are strategic acquisitions, private-equity buyouts, mergers, venture or growth rounds, and IPOs. This is
+              {listed.length} notable transactions announced since {fmtDateLong(meta.windowStart)}; this edition runs through{' '}
+              {asOf}. They are strategic acquisitions, private-equity buyouts, mergers, venture or growth rounds, and IPOs
+              {talks > 0 && <>, plus {talks} {talks === 1 ? 'sale' : 'sales'} only reported to be in talks</>}
+              {nonSecurity > 0 && <>; {nonSecurity} of them have targets whose main business is not cybersecurity</>}. This is
               a curated set, not a census of the market — treat it as a reliable read on direction, not on market size.
             </dd>
           </div>
@@ -29,7 +36,8 @@ export function About({ data }: { data: DataBundle }) {
             <dd>
               {meta.counts.vendors} notable vendors across {meta.counts.segments} segments in five layers, each with its ownership
               as of {asOf}: public, private, PE-owned, acquired, or sale pending — agreed and announced, but not yet reported as
-              closed. One vendor appears once, under its primary segment.
+              closed. One vendor appears once, under its primary segment. “Moved in the last 90 days” shows the vendors whose sale
+              was agreed or completed in the 90 days before the as-of date.
             </dd>
           </div>
           <div>
@@ -55,7 +63,11 @@ export function About({ data }: { data: DataBundle }) {
         <dl className="about-list">
           <div>
             <dt>M&A</dt>
-            <dd>Strategic acquisitions, PE buyouts and mergers. Venture rounds and IPOs are counted separately and never enter an M&amp;A figure.</dd>
+            <dd>
+              Strategic acquisitions, PE buyouts and mergers. Venture rounds and IPOs are counted separately and never enter an M&amp;A
+              figure, and neither do deals whose target is not a security company: they are listed with a flag. The disclosed-value
+              figure is also shown without its largest single deal, because one deal can move it sharply.
+            </dd>
           </div>
           <div>
             <dt>Status</dt>
@@ -63,14 +75,18 @@ export function About({ data }: { data: DataBundle }) {
               A deal is marked closed only where a completion was reported or the acquired company's own website now points to the
               buyer. Everything else stays announced — which can simply mean
               no completion report was found — and both count the same way in every total. A sale that is only reported to be under
-              discussion — nothing signed, nothing announced — is listed as “reported talks” and counted in no figure.
+              discussion — nothing signed, nothing announced — is listed as “reported talks” and counted in no figure. A deal can
+              be closed on the date shown when the first report already said it had completed.
             </dd>
           </div>
           <div>
             <dt>Value</dt>
             <dd>
               Only deal values that were disclosed are summed, and each is counted once. Undisclosed deals are never estimated,
-              so “disclosed value” is a floor, not a total. Medians are taken over disclosed values only.
+              so “disclosed value” is a floor, not a total. Medians are taken over disclosed values only. Each price shows how it is
+              known: “reported” means it comes from press reports or sources rather than the companies; “up to” is a maximum that
+              includes earnouts or other contingent amounts. A price-to-ARR or
+              price-to-revenue multiple is shown only where a cited page states both the price and the target's own ARR or revenue.
             </dd>
           </div>
           <div>
@@ -94,13 +110,46 @@ export function About({ data }: { data: DataBundle }) {
       <Panel title="Sourcing and confidence">
         <ul className="about-bullets">
           <li>Every deal, vendor and voice links to the page that supports it. Open the source before you cite a figure.</li>
-          <li>Deals marked “verify” are medium confidence — the source was secondary, or terms were reported inconsistently.</li>
+          <li>
+            Where a second, independent page that states a deal was found, the row links to it as well. Prices that are reported
+            rather than stated by the companies are tagged, never blended in silently.
+          </li>
           <li>A vendor's ownership can change the day after the as-of date. Check for news before relying on a status.</li>
           <li>
             Vendor counts per segment are a sample of notable players, not the full population, so cross-segment vendor
             comparisons are indicative only.
           </li>
         </ul>
+      </Panel>
+
+      <Panel
+        title="Editions"
+        sub="What each update added"
+        actions={
+          <a className="text-link" href="digest.xml" target="_blank" rel="noopener noreferrer">
+            RSS digest
+          </a>
+        }
+      >
+        <ol className="editions">
+          {editions.map((edition) => (
+            <li key={edition.date}>
+              <h3 className="edition-date">
+                <time dateTime={edition.date}>{fmtDate(edition.date)}</time> — {edition.title}
+              </h3>
+              {edition.summary && <p>{edition.summary}</p>}
+              <p className="edition-counts">{addedLabel(edition.added)}</p>
+              {edition.highlights.length > 0 && (
+                <ul className="edition-list">
+                  {edition.highlights.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              )}
+            </li>
+          ))}
+          {!editions.length && <li className="muted">Edition notes start with the next update.</li>}
+        </ol>
       </Panel>
 
       <Panel title="Keeping it current">

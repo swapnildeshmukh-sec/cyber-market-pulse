@@ -204,10 +204,10 @@
    "name": "Permiso Security",
    "segment": "identity",
    "hq": null,
-   "status": "pending",
+   "status": "acquired",
    "owner": "Okta",
-   "owner_year": null,
-   "source_url": "https://techcrunch.com/2026/07/30/okta-buys-ai-security-startup-permiso-source-says-for-about-200m/"
+   "owner_year": 2026,
+   "source_url": "https://www.okta.com/newsroom/press-releases/okta-signs-definitive-agreement-to-acquire-permiso-security/"
   },
   {
    "name": "Ping Identity",

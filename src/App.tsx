@@ -1,4 +1,4 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import { Component, useEffect, useState, type ReactNode } from 'react';
 import { TopBar } from './components/TopBar';
 import { SearchMenu } from './components/SearchMenu';
 import { Empty } from './components/ui';
@@ -51,6 +51,30 @@ function viewFor(path: string, data: DataBundle): ReactNode {
   }
 }
 
+// Without this, one row of bad data would unmount the whole app and leave a blank page.
+class RouteBoundary extends Component<{ children: ReactNode }, { failed: boolean }> {
+  state = { failed: false };
+
+  static getDerivedStateFromError(): { failed: boolean } {
+    return { failed: true };
+  }
+
+  render(): ReactNode {
+    if (!this.state.failed) return this.props.children;
+    return (
+      <Empty
+        title="This page could not be displayed"
+        hint="Something in the data did not load cleanly. The other pages still work; reloading usually clears this."
+        action={
+          <button type="button" className="btn" onClick={() => window.location.reload()}>
+            Reload
+          </button>
+        }
+      />
+    );
+  }
+}
+
 export default function App() {
   const route = useRoute();
   const { data, error } = useData();
@@ -91,7 +115,7 @@ export default function App() {
     <div className="app">
       <TopBar path={route.path} asOf={data?.meta.dataAsOf} onSearch={() => setSearchOpen(true)} />
       <main className="app-main" key={route.path}>
-        {content}
+        <RouteBoundary>{content}</RouteBoundary>
       </main>
       <footer className="footer">
         <div className="footer-inner">

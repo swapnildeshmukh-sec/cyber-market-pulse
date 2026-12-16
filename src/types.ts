@@ -2,6 +2,9 @@ export type DealType = 'strategic' | 'pe' | 'merger' | 'investment' | 'ipo';
 /** `talks`: a sale only reported to be under discussion — nothing signed, counted in no figure. */
 export type DealStatus = 'announced' | 'closed' | 'talks';
 export type Confidence = 'high' | 'medium';
+/** How the price is known: stated by the companies, reported by the press, a maximum that includes contingent
+ *  amounts, or a figure that leaves a contingent part out (see `valueNote`). */
+export type ValueBasis = 'disclosed' | 'reported' | 'up-to' | 'excl-earnout';
 
 export type LayerId = 'identity_access' | 'software_cloud' | 'exposure_defense' | 'data_trust' | 'services';
 
@@ -28,6 +31,21 @@ export interface Deal {
   sourceName: string;
   sourceUrl: string;
   confidence: Confidence;
+  valueBasis: ValueBasis;
+  valueNote: string | null;
+  /** False when the target's primary business is not cybersecurity: listed, but kept out of every figure. */
+  securityTarget: boolean;
+  multiple: DealMultiple | null;
+  /** A second, independent page that states the same deal. */
+  corroboration: { name: string; url: string } | null;
+}
+
+export interface DealMultiple {
+  /** Price divided by the target's ARR or annual revenue. */
+  value: number;
+  basis: 'ARR' | 'revenue';
+  note: string;
+  url: string;
 }
 
 export interface Segment {
@@ -63,9 +81,13 @@ export interface Report {
   date: string;
   url: string;
   summary: string;
+  /** One line on why an investor should read it. */
+  why: string;
+  /** Investor themes from REPORT_THEMES the item is filed under. */
+  themes: string[];
   tags: string[];
   keyStats: KeyStat[];
-  /** Catalogued from a private report library; the document itself is not published here. */
+  /** Cataloged from a private report library; the document itself is not published here. */
   library: boolean;
   /** For library documents: the kind of Gartner document (e.g. "Magic Quadrant"). */
   docKind: string | null;
@@ -110,6 +132,14 @@ export interface Meta {
   };
 }
 
+export interface ChangelogEntry {
+  date: string;
+  title: string;
+  summary: string;
+  added: { deals: number; reports: number; voices: number; vendors: number };
+  highlights: string[];
+}
+
 export interface DataBundle {
   meta: Meta;
   segments: Segment[];
@@ -117,4 +147,5 @@ export interface DataBundle {
   deals: Deal[];
   reports: Report[];
   voices: Voice[];
+  changelog: ChangelogEntry[];
 }

@@ -1,6 +1,7 @@
 import { useMemo } from 'react';
 import type { DataBundle, Deal, Segment, Vendor } from '../types';
-import { DEAL_STATUS_LABEL, MNA_PARAM, dealsForVendor, segmentStats, type SegmentStat } from '../lib/analytics';
+import { DEAL_STATUS_LABEL, MNA_PARAM, dealsForVendor, recentlyMoved, segmentStats, type SegmentStat } from '../lib/analytics';
+import { downloadCsv } from '../lib/csv';
 import { fmtDate, fmtMoney } from '../lib/format';
 import { LAYER_META, LAYER_ORDER, STATUS_META, STATUS_NOUN, TYPE_META, VENDOR_STATUSES } from '../lib/palette';
 import { href, listParam, toggleInList, useQuery } from '../lib/router';
@@ -15,6 +16,7 @@ function SegmentCard({
   vendors,
   stat,
   maxHeat,
+  moved,
   startYear,
   onPick,
 }: {
@@ -22,6 +24,7 @@ function SegmentCard({
   vendors: Vendor[];
   stat: SegmentStat;
   maxHeat: number;
+  moved: Set<string>;
   startYear: string;
   onPick: (name: string) => void;
 }) {
@@ -69,7 +72,7 @@ function SegmentCard({
       {stat.topAcquirer && (
         <p className="seg-buyer">
           Most active buyer:{' '}
-          <a className="text-link" href={href('/deals', { segment: segment.id, q: stat.topAcquirer })}>
+          <a className="text-link" href={href('/deals', { segment: segment.id, buyer: stat.topAcquirer })}>
             {stat.topAcquirer}
           </a>{' '}
           ({stat.topAcquirerCount})
@@ -81,9 +84,9 @@ function SegmentCard({
           <li key={vendor.name}>
             <button
               type="button"
-              className={`vendor-chip vendor-chip--${vendor.status}`}
+              className={`vendor-chip vendor-chip--${vendor.status}${moved.has(vendor.name) ? ' is-moved' : ''}`}
               onClick={() => onPick(vendor.name)}
-              title={`${vendor.name} — ${STATUS_META[vendor.status].label}${vendor.owner ? ` (${vendor.owner})` : ''}. Click for details.`}
+              title={`${vendor.name} — ${STATUS_META[vendor.status].label}${vendor.owner ? ` (${vendor.owner})` : ''}.${moved.has(vendor.name) ? ' Moved in the last 90 days.' : ''} Click for details.`}
             >
               <i className="vendor-dot" />
               {vendor.name}
@@ -124,6 +127,9 @@ function MiniDeal({ deal }: { deal: Deal }) {
   );
 }
 
+/** How far back a vendor's sale can be dated and still count as a recent move. */
+const MOVED_DAYS = 90;
+
 export function MarketMap({ data }: { data: DataBundle }) {
   const [query, set, clear] = useQuery();
   const layer = query.get('layer');
@@ -132,10 +138,12 @@ export function MarketMap({ data }: { data: DataBundle }) {
   const q = qRaw.trim().toLowerCase();
   const focus = query.get('segment');
   const openVendor = query.get('v');
+  const movedOnly = query.get('moved') === String(MOVED_DAYS);
   const startYear = data.meta.windowStart.slice(0, 4);
 
   const stats = useMemo(() => new Map(segmentStats(data.deals, data.segments, data.vendors).map((s) => [s.id, s])), [data]);
   const maxHeat = useMemo(() => Math.max(0, ...[...stats.values()].map((s) => s.mna)), [stats]);
+  const movedNames = useMemo(() => recentlyMoved(data.deals, data.vendors, data.meta.dataAsOf, MOVED_DAYS), [data]);
   const byName = useMemo(() => new Map(data.vendors.map((v) => [v.name.toLowerCase(), v])), [data.vendors]);
   const segmentName = (id: string): string => data.segments.find((s) => s.id === id)?.name ?? id;
 
@@ -145,11 +153,25 @@ export function MarketMap({ data }: { data: DataBundle }) {
   const visibleSegments = data.segments.filter((s) => (!layer || s.layer === layer) && (!focus || s.id === focus));
   const segmentIds = new Set(visibleSegments.map((s) => s.id));
   const matchedVendors = data.vendors.filter(
-    (v) => segmentIds.has(v.segment) && (!q || v.name.toLowerCase().includes(q) || (v.owner ?? '').toLowerCase().includes(q)),
+    (v) => segmentIds.has(v.segment) && (!q || v.name.toLowerCase().includes(q) || (v.owner ?? '').toLowerCase().includes(q)) && (!movedOnly || movedNames.has(v.name)),
   );
   const visibleVendors = matchedVendors.filter((v) => statuses.length === 0 || statuses.includes(v.status));
   const vendorsIn = (segmentId: string): Vendor[] => visibleVendors.filter((v) => v.segment === segmentId);
-  const filtering = !!layer || statuses.length > 0 || !!q || !!focus;
+  const filtering = !!layer || statuses.length > 0 || !!q || !!focus || movedOnly;
+  const movedCount = data.vendors.filter(
+    (v) => movedNames.has(v.name) && (!layer || data.segments.find((s) => s.id === v.segment)?.layer === layer) && (!focus || v.segment === focus) && (!q || v.name.toLowerCase().includes(q) || (v.owner ?? '').toLowerCase().includes(q)),
+  ).length;
+  const exportCsv = (): void =>
+    downloadCsv(`cyber-market-pulse-market-map-${data.meta.dataAsOf}.csv`, ['vendor', 'segment', 'layer', 'status', 'owner', 'owner_since', 'hq', 'source_url'], visibleVendors.map((v) => [
+      v.name,
+      segmentName(v.segment),
+      LAYER_META[data.segments.find((s) => s.id === v.segment)?.layer ?? 'services'].label,
+      v.status,
+      v.owner,
+      v.ownerYear,
+      v.hq,
+      v.sourceUrl,
+    ]));
 
   const groups = LAYER_ORDER.map((id) => ({
     id,
@@ -164,9 +186,9 @@ export function MarketMap({ data }: { data: DataBundle }) {
     <div className="page">
       <PageHeader eyebrow="Market map" title="Who plays where, and who already got bought.">
         <p>
-          {plural(data.vendors.length, 'notable vendor')} across {data.segments.length} segments. Colour shows ownership —
+          {plural(data.vendors.length, 'notable vendor')} across {data.segments.length} segments. Color shows ownership —
           public, private, PE-owned, absorbed by a larger platform, or with an agreed sale not yet closed — and the heat bar
-          shows how much M&A the segment has attracted since {startYear}.
+          shows how much M&A the segment has attracted since {startYear}. Ownership is as of {fmtDate(data.meta.dataAsOf)}.
         </p>
       </PageHeader>
 
@@ -195,6 +217,15 @@ export function MarketMap({ data }: { data: DataBundle }) {
               {STATUS_META[status].label}
             </Chip>
           ))}
+          <Chip
+            color="#b45309"
+            active={movedOnly}
+            onClick={() => set({ moved: movedOnly ? null : String(MOVED_DAYS) })}
+            count={movedCount}
+            title={`Vendors whose sale was agreed or completed in the ${MOVED_DAYS} days before the as-of date`}
+          >
+            Moved in last {MOVED_DAYS} days
+          </Chip>
           <span className="filter-spacer" />
           <SearchBox value={qRaw} onChange={(value) => set({ q: value })} placeholder="Filter vendors" />
           {filtering && (
@@ -225,6 +256,9 @@ export function MarketMap({ data }: { data: DataBundle }) {
               {c.count} {STATUS_NOUN[c.status]}
             </span>
           ))}
+        <button type="button" className="btn stat-action" onClick={exportCsv} disabled={!visibleVendors.length}>
+          Export CSV ({visibleVendors.length})
+        </button>
       </div>
 
       {groups.length === 0 ? (
@@ -260,6 +294,7 @@ export function MarketMap({ data }: { data: DataBundle }) {
                     vendors={vendorsIn(segment.id)}
                     stat={stats.get(segment.id) ?? { id: segment.id, name: segment.name, shortName: segment.shortName, layer: segment.layer, deals: 0, mna: 0, disclosedUsdM: 0, disclosedCount: 0, vendorCount: 0, topAcquirer: null, topAcquirerCount: 0 }}
                     maxHeat={maxHeat}
+                    moved={movedNames}
                     startYear={startYear}
                     onPick={(name) => set({ v: name })}
                   />
@@ -316,6 +351,11 @@ export function MarketMap({ data }: { data: DataBundle }) {
             ) : (
               <p className="muted">No tracked deals involve {selected.name}. The deal list is a curated set, not a census.</p>
             )}
+            <p className="modal-more">
+              <a className="text-link" href={href('/deals', { q: selected.name })}>
+                Open every deal involving {selected.name} →
+              </a>
+            </p>
           </>
         )}
       </Modal>

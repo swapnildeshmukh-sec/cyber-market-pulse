@@ -22,7 +22,9 @@ MONTHS = {m: i for i, m in enumerate(
 META = re.compile(r'(\d{1,2} [A-Z][a-z]+ \d{4})\s*-\s*ID (G\d+)\s*-\s*(\d+) min read')
 DOC_URL = re.compile(r'gartner\.com/document-reader/document/(\d+)')
 STAMP = re.compile(r'^\d+/\d+/\d+, \d+:\d+ [AP]M\s+(.*)$')
-SKIP = ('Licensed for Distribution', 'restricted to the personal use', 'Gartner Reprint', 'document-reader/document/')
+# Licence lines name the licencee; any line carrying an e-mail address is dropped unread.
+EMAIL = re.compile(r'[\w.+-]+@[\w-]+(?:\.[\w-]+)+')
+SKIP = ('Licensed for Distribution', 'Gartner Reprint', 'document-reader/document/')
 # Gartner-internal labels that say nothing about the subject matter.
 GENERIC_TOPICS = {
     'delivery of functional responsibilities', 'technologies and markets', 'strategy, risks and opportunities',
@@ -73,7 +75,7 @@ def analysts(line):
 
 def parse(text):
     lines = [clean(l) for l in text.split('\n')]
-    lines = [l for l in lines if l and not any(s in l for s in SKIP)]
+    lines = [l for l in lines if l and not EMAIL.search(l) and not any(s in l for s in SKIP)]
     stamp = STAMP.match(lines[0]) if lines else None
     if stamp:
         lines[0] = stamp.group(1)
@@ -131,7 +133,7 @@ dups = sorted({t for t in titles if titles.count(t) > 1})
 rows.sort(key=lambda r: (r['published'], r['title']), reverse=True)
 OUT.write_text(json.dumps(rows, indent=1, ensure_ascii=False) + '\n')
 
-print(len(rows), 'documents catalogued')
+print(len(rows), 'documents cataloged')
 print('  kinds:', dict(collections.Counter(r['doc_kind'] for r in rows)))
 print('  with analysts:', sum(1 for r in rows if r['analysts']), '| with a topic:', sum(1 for r in rows if r['topics']),
       '| with a link:', sum(1 for r in rows if r['url']))

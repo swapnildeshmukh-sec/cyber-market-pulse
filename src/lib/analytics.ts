@@ -1,5 +1,5 @@
-import type { Deal, DealStatus, DealType, LayerId, Segment, Vendor } from '../types';
-import { fmtDate, fmtMoney, fmtPct, fmtQuarter } from './format';
+import type { ChangelogEntry, Deal, DealStatus, DealType, LayerId, Segment, Vendor, Voice } from '../types';
+import { fmtDate, fmtMoney, fmtMonth, fmtPct, fmtQuarter } from './format';
 import { DEAL_TYPES, LAYER_ORDER, TYPE_META } from './palette';
 
 export const MNA_TYPES: DealType[] = ['strategic', 'pe', 'merger'];
@@ -14,6 +14,27 @@ export function isMna(deal: Deal): boolean {
 export function isTracked(deal: Deal): boolean {
   return deal.status !== 'talks';
 }
+
+/** A deal that belongs in the figures: announced or closed, and the target is a security company. */
+export function inHeadline(deal: Deal): boolean {
+  return isTracked(deal) && deal.securityTarget;
+}
+
+/** An ownership deal that belongs in the figures. */
+export const isHeadlineMna = (deal: Deal): boolean => isMna(deal) && inHeadline(deal);
+
+export const REPORT_THEMES: { id: string; label: string }[] = [
+  { id: 'ma-consolidation', label: 'M&A and consolidation' },
+  { id: 'venture-funding', label: 'Venture funding' },
+  { id: 'ai-security', label: 'AI security' },
+  { id: 'market-sizing', label: 'Market sizing' },
+  { id: 'ciso-budgets', label: 'CISO budgets' },
+  { id: 'threat-landscape', label: 'Threat landscape' },
+  { id: 'israel-ecosystem', label: 'Israeli cyber ecosystem' },
+  { id: 'public-sector', label: 'Government, grants and defense' },
+  { id: 'operating-playbook', label: 'Operating playbook' },
+  { id: 'regulation', label: 'Regulation' },
+];
 
 export const DEAL_STATUS_LABEL: Record<DealStatus, string> = { announced: 'announced', closed: 'closed', talks: 'reported talks' };
 
@@ -62,7 +83,7 @@ export interface QuarterRow {
 }
 
 export function dealsByQuarter(deals: Deal[], windowStart: string, asOf: string): QuarterRow[] {
-  deals = deals.filter(isTracked);
+  deals = deals.filter(inHeadline);
   const rows = new Map<string, QuarterRow>();
   for (const quarter of quartersBetween(windowStart, asOf)) {
     rows.set(quarter, { quarter, label: fmtQuarter(quarter), total: 0, strategic: 0, pe: 0, merger: 0, investment: 0, ipo: 0 });
@@ -106,7 +127,7 @@ export function valueStats(deals: Deal[]): ValueStats {
 }
 
 export function typeShare(deals: Deal[]): Record<DealType, number> {
-  deals = deals.filter(isTracked);
+  deals = deals.filter(inHeadline);
   const share: Record<DealType, number> = { strategic: 0, pe: 0, merger: 0, investment: 0, ipo: 0 };
   for (const deal of deals) share[deal.type] += 1;
   return share;
@@ -127,7 +148,7 @@ export interface SegmentStat {
 }
 
 export function segmentStats(deals: Deal[], segments: Segment[], vendors: Vendor[]): SegmentStat[] {
-  deals = deals.filter(isTracked);
+  deals = deals.filter(inHeadline);
   return segments.map((segment) => {
     const inSegment = deals.filter((d) => d.segment === segment.id);
     const buyers = new Map<string, { name: string; count: number }>();
@@ -167,7 +188,7 @@ export interface AcquirerStat {
 }
 
 export function topAcquirers(deals: Deal[], limit: number): AcquirerStat[] {
-  deals = deals.filter(isTracked);
+  deals = deals.filter(inHeadline);
   const map = new Map<string, AcquirerStat>();
   for (const deal of [...deals].sort((a, b) => b.date.localeCompare(a.date))) {
     const key = deal.acquirer.trim().toLowerCase();
@@ -207,7 +228,7 @@ export interface PeriodCompare {
 
 /** Counts in the as-of year from 1 January through the as-of day, against the identical window a year earlier. */
 export function samePeriodComparison(deals: Deal[], asOf: string, filter: (d: Deal) => boolean = isMna): PeriodCompare | null {
-  deals = deals.filter(isTracked);
+  deals = deals.filter(inHeadline);
   const year = Number(asOf.slice(0, 4));
   if (!Number.isFinite(year)) return null;
   const monthDay = asOf.slice(4);
@@ -236,7 +257,7 @@ const clamp = (s: string, max: number): string => (s.length > max ? `${s.slice(0
 
 /** Every insight is computed from the loaded deals; nothing here is hand-written, so the numbers on screen always match the table. */
 export function buildInsights(deals: Deal[], segments: Segment[], windowStart: string, asOf: string): Insight[] {
-  deals = deals.filter(isTracked);
+  deals = deals.filter(inHeadline);
   const out: Insight[] = [];
   const mna = deals.filter(isMna);
   const mnaStats = valueStats(mna);
@@ -264,8 +285,8 @@ export function buildInsights(deals: Deal[], segments: Segment[], windowStart: s
       id: 'largest',
       title: `Largest disclosed deal: ${fmtMoney(largest.valueUsdM)}`,
       body: `${largest.acquirer} agreed to acquire ${largest.target} on ${fmtDate(largest.date)}.`,
-      href: `#/deals?year=${largest.year}&type=${MNA_PARAM}`,
-      cta: 'See that year',
+      href: `#/deals?q=${encodeURIComponent(largest.target)}`,
+      cta: 'See this deal',
     });
   }
 
@@ -338,8 +359,8 @@ export function buildInsights(deals: Deal[], segments: Segment[], windowStart: s
       id: 'peak',
       title: `${peak.label} was the busiest full quarter`,
       body: `${peak.total} deals were announced, led by ${TYPE_META[lead].label.toLowerCase()} deals.`,
-      href: `#/deals?year=${peak.quarter.slice(0, 4)}`,
-      cta: 'See that year',
+      href: `#/deals?quarter=${peak.quarter}`,
+      cta: 'See that quarter',
     });
   }
 
@@ -384,4 +405,86 @@ export function dealsForVendor(deals: Deal[], vendorName: string): Deal[] {
 
 export function layerOrderIndex(layer: LayerId): number {
   return LAYER_ORDER.indexOf(layer);
+}
+
+// ---------------------------------------------------------------- time windows and what moved
+
+function quarterStart(iso: string): string {
+  const [year, q] = quarterOf(iso).split('-Q');
+  return `${year}-${String((Number(q) - 1) * 3 + 1).padStart(2, '0')}-01`;
+}
+
+export interface WindowStat {
+  id: 'all' | 'year' | 'quarter';
+  label: string;
+  range: string;
+  deals: number;
+  disclosedUsdM: number | null;
+  disclosedCount: number;
+}
+
+/** Ownership deals in three windows: since the window start, the last twelve months, and the quarter in progress. */
+export function windowStats(deals: Deal[], windowStart: string, asOf: string): WindowStat[] {
+  const mna = deals.filter(isHeadlineMna);
+  const windows = [
+    { id: 'all' as const, label: `Since ${fmtMonth(windowStart)}`, from: windowStart },
+    { id: 'year' as const, label: 'Last 12 months', from: `${Number(asOf.slice(0, 4)) - 1}${asOf.slice(4)}` },
+    { id: 'quarter' as const, label: 'This quarter to date', from: quarterStart(asOf) },
+  ];
+  return windows.map((window) => {
+    const stats = valueStats(mna.filter((d) => d.date >= window.from && d.date <= asOf));
+    return {
+      id: window.id,
+      label: window.label,
+      range: `${fmtMonth(window.from)} to ${fmtMonth(asOf)}`,
+      deals: stats.count,
+      disclosedUsdM: stats.disclosed ? stats.totalUsdM : null,
+      disclosedCount: stats.disclosed,
+    };
+  });
+}
+
+/** The largest disclosed ownership deal, so a total can also be shown without it. */
+export function largestDeal(deals: Deal[]): Deal | null {
+  return deals
+    .filter(isHeadlineMna)
+    .reduce<Deal | null>((best, d) => (d.valueUsdM !== null && (best?.valueUsdM ?? 0) < d.valueUsdM ? d : best), null);
+}
+
+/** Vendors whose ownership deal, agreed or closed, is dated within `days` before the as-of date. */
+export function recentlyMoved(deals: Deal[], vendors: Vendor[], asOf: string, days: number): Set<string> {
+  const since = new Date(Date.UTC(Number(asOf.slice(0, 4)), Number(asOf.slice(5, 7)) - 1, Number(asOf.slice(8, 10)) - days))
+    .toISOString()
+    .slice(0, 10);
+  const moves = deals.filter((d) => isTracked(d) && isMna(d) && d.date >= since && d.date <= asOf);
+  return new Set(vendors.filter((v) => dealsForVendor(moves, v.name).length).map((v) => v.name));
+}
+
+/** Buyers and how many deals each has in the table, most first. */
+export function buyerCounts(deals: Deal[]): { name: string; count: number }[] {
+  const counts = new Map<string, { name: string; count: number }>();
+  for (const deal of deals) {
+    if (!isHeadlineMna(deal)) continue;
+    const key = deal.acquirer.trim().toLowerCase();
+    const entry = counts.get(key);
+    if (entry) entry.count += 1;
+    else counts.set(key, { name: deal.acquirer.trim(), count: 1 });
+  }
+  return [...counts.values()].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+}
+
+/** The newest dated piece a voice has published, or null when none of their items carries a date. */
+export function lastPublished(voice: Voice): string | null {
+  const dates = voice.recent.map((item) => item.date).filter((date): date is string => Boolean(date));
+  return dates.sort().at(-1) ?? null;
+}
+
+/** What an edition added, as one line: "+2 deals · +1 vendor". */
+export function addedLabel(added: ChangelogEntry['added']): string {
+  return (
+    Object.entries(added)
+      .filter(([, n]) => n > 0)
+      .map(([key, n]) => `+${n} ${n === 1 ? key.replace(/s$/, '') : key}`)
+      .join(' · ') || 'No new items'
+  );
 }

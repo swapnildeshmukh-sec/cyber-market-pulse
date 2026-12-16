@@ -1,12 +1,14 @@
 import { useMemo } from 'react';
 import type { DataBundle, Voice, VoiceKind } from '../types';
-import { fmtMonth, initials } from '../lib/format';
+import { lastPublished } from '../lib/analytics';
+import { fmtDate, fmtMonth, initials } from '../lib/format';
 import { tint, VOICE_KINDS, VOICE_META } from '../lib/palette';
 import { href, listParam, toggleInList, useQuery } from '../lib/router';
 import { Badge, Chip, Empty, PageHeader, SearchBox, SourceLink } from '../components/ui';
 
 function VoiceCard({ voice }: { voice: Voice }) {
   const meta = VOICE_META[voice.kind];
+  const last = lastPublished(voice);
   return (
     <article className="voice-card" id={voice.id}>
       <div className="voice-head">
@@ -32,6 +34,11 @@ function VoiceCard({ voice }: { voice: Voice }) {
           ))}
         </div>
       )}
+      {last && (
+        <p className="voice-last">
+          Last published <time dateTime={last}>{fmtMonth(last)}</time>
+        </p>
+      )}
       {voice.recent.length > 0 && (
         <ul className="voice-recent">
           {voice.recent.slice(0, 3).map((item) => (
@@ -54,11 +61,12 @@ function VoiceCard({ voice }: { voice: Voice }) {
 }
 
 export function Voices({ data }: { data: DataBundle }) {
-  const { voices } = data;
+  const { voices, meta } = data;
   const [query, set, clear] = useQuery();
   const kinds = listParam(query, 'kind');
   const qRaw = query.get('q') ?? '';
   const q = qRaw.trim().toLowerCase();
+  const byRecent = query.get('sort') === 'recent';
 
   const matches = (v: Voice, ignoreKind: boolean): boolean =>
     (ignoreKind || kinds.length === 0 || kinds.includes(v.kind)) &&
@@ -67,15 +75,18 @@ export function Voices({ data }: { data: DataBundle }) {
   const rows = useMemo(() => voices.filter((v) => matches(v, false)), [voices, kinds, q]); // prettier-ignore
   const base = useMemo(() => voices.filter((v) => matches(v, true)), [voices, q]); // prettier-ignore
   const countOf = (kind: VoiceKind): number => base.filter((v) => v.kind === kind).length;
-  const filtering = kinds.length > 0 || !!q;
-  const grouped = kinds.length !== 1;
+  const filtering = kinds.length > 0 || !!q || byRecent;
+  const grouped = !byRecent && kinds.length !== 1;
+  const ordered = byRecent
+    ? [...rows].sort((a, b) => (lastPublished(a) ?? '').localeCompare(lastPublished(b) ?? '') * -1 || a.name.localeCompare(b.name))
+    : rows;
 
   return (
     <div className="page">
       <PageHeader eyebrow="Voices" title="The people who explain this market.">
         <p>
           {voices.length} investors, angels, analysts, operators and journalists who publish regularly on the business of
-          security — with where to follow them and what they wrote most recently.
+          security — with where to follow them and what they wrote most recently. Last-published dates are as of {fmtDate(meta.dataAsOf)}.
         </p>
       </PageHeader>
 
@@ -107,6 +118,15 @@ export function Voices({ data }: { data: DataBundle }) {
               Clear filters
             </button>
           )}
+        </div>
+        <div className="filter-row">
+          <span className="filter-label">Order</span>
+          <Chip active={!byRecent} onClick={() => set({ sort: null })}>
+            By kind
+          </Chip>
+          <Chip active={byRecent} onClick={() => set({ sort: 'recent' })}>
+            Most recently published
+          </Chip>
         </div>
       </div>
 
@@ -145,7 +165,7 @@ export function Voices({ data }: { data: DataBundle }) {
         })
       ) : (
         <div className="card-grid card-grid--voices">
-          {rows.map((voice) => (
+          {ordered.map((voice) => (
             <VoiceCard key={voice.id} voice={voice} />
           ))}
         </div>

@@ -13,6 +13,17 @@ const OUT = process.env.DATA_OUT ? resolve(process.env.DATA_OUT) : join(root, 'p
 const LAYERS = ['identity_access', 'software_cloud', 'exposure_defense', 'data_trust', 'services'];
 const DEAL_TYPES = ['strategic', 'pe', 'merger', 'investment', 'ipo'];
 const DEAL_STATUSES = ['announced', 'closed', 'talks'];
+// How the stated price is known: stated by the companies, reported by the press, a maximum that includes
+// contingent amounts, or a figure that leaves a contingent part out.
+const VALUE_BASES = ['disclosed', 'reported', 'up-to', 'excl-earnout'];
+// The short list of investor themes a report can be filed under.
+const REPORT_THEMES = ['ma-consolidation', 'venture-funding', 'ai-security', 'market-sizing', 'ciso-budgets', 'threat-landscape', 'regulation', 'israel-ecosystem', 'public-sector', 'operating-playbook'];
+// The public address comes from the same .env variable Vite uses for the social preview tags.
+const ENV_FILE = join(root, '.env');
+const ENV_TEXT = existsSync(ENV_FILE) ? readFileSync(ENV_FILE, 'utf8') : '';
+const SITE_URL = (process.env.SITE_URL || /^VITE_SITE_URL\s*=\s*(.+)$/m.exec(ENV_TEXT)?.[1] || 'https://swapnildeshmukh-sec.github.io/cyber-market-pulse')
+  .trim()
+  .replace(/\/?$/, '/');
 const VENDOR_STATUSES = ['public', 'private', 'pe-owned', 'acquired', 'pending'];
 const PUB_TYPES = ['investor', 'analyst', 'government', 'media', 'vendor'];
 const REPORT_KINDS = ['report', 'article', 'grant', 'podcast', 'newsletter'];
@@ -209,6 +220,26 @@ if (Array.isArray(dealsSrc)) {
     const confidence = clean(raw.confidence) || 'medium';
     if (!CONFIDENCE.includes(confidence)) err(`${at}: confidence "${raw.confidence}" must be high or medium`);
 
+    const valueBasis = clean(raw.value_basis) || 'disclosed';
+    if (!VALUE_BASES.includes(valueBasis)) err(`${at}: value_basis "${raw.value_basis}" must be one of ${VALUE_BASES.join(', ')}`);
+    if (valueBasis !== 'disclosed' && valueUsdM === null) err(`${at}: value_basis "${valueBasis}" needs a value_usd_m`);
+    if (raw.security_target !== undefined && typeof raw.security_target !== 'boolean') err(`${at}: security_target must be true or false`);
+    if (raw.value_note !== undefined && typeof raw.value_note !== 'string') err(`${at}: value_note must be text`);
+    let multiple = null;
+    if (raw.multiple != null) {
+      const m = raw.multiple;
+      if (typeof m !== 'object' || typeof m.value !== 'number' || !(m.value > 0) || !isHttpUrl(clean(m.url)) || !['ARR', 'revenue'].includes(clean(m.basis)) || !clean(m.note)) {
+        err(`${at}: multiple needs a positive "value", a "basis" of ARR or revenue, a "note" and a source "url"`);
+      } else {
+        multiple = { value: Math.round(m.value * 10) / 10, basis: clean(m.basis), note: clean(m.note), url: clean(m.url) };
+      }
+    }
+    let corroboration = null;
+    if (raw.corroboration != null) {
+      const c = raw.corroboration;
+      if (typeof c !== 'object' || !isHttpUrl(clean(c.url)) || !clean(c.name) || clean(c.url) === sourceUrl) err(`${at}: corroboration needs a "name" and a source "url" different from source_url`);
+      else corroboration = { name: clean(c.name), url: clean(c.url) };
+    }
     const year = Number(date.slice(0, 4));
     deals.push({
       id: uniq(`d-${date}-${slug(target)}`, ids),
@@ -225,6 +256,11 @@ if (Array.isArray(dealsSrc)) {
       sourceName,
       sourceUrl,
       confidence,
+      valueBasis,
+      valueNote: clean(raw.value_note) || null,
+      securityTarget: raw.security_target !== false,
+      multiple,
+      corroboration,
       srcIndex: i,
     });
   }
@@ -273,6 +309,16 @@ function normalizeReport(raw, i, at, { library = false } = {}) {
     .map((k) => ({ label: clean(k?.label), value: typeof k?.value === 'number' ? String(k.value) : clean(k?.value) }))
     .filter((k) => k.label && k.value);
 
+  const why = clean(raw.why);
+  if (!library && why.length > 190) warn(`${at}: "why" is ${why.length} characters (keep it to one line)`);
+  const themes = [];
+  for (const t of list(raw.themes)) {
+    const theme = clean(t);
+    if (!REPORT_THEMES.includes(theme)) err(`${at}: theme "${t}" must be one of ${REPORT_THEMES.join(', ')}`);
+    else if (!themes.includes(theme)) themes.push(theme);
+  }
+  if (!library && themes.length === 0) warn(`${at}: "${title}" has no theme`);
+
   const summary = clean(raw.summary);
   if (!library && !summary) warn(`${at}: "${title}" has no summary`);
   if (summary.length > 360) warn(`${at}: "${title}" summary is ${summary.length} characters`);
@@ -287,6 +333,8 @@ function normalizeReport(raw, i, at, { library = false } = {}) {
     summary,
     tags,
     keyStats,
+    why,
+    themes,
     library,
     docKind: opt(raw.doc_kind),
     analysts: list(raw.analysts).map((a) => clean(a)).filter(Boolean),
@@ -322,6 +370,8 @@ if (Array.isArray(reportsSrc) || Array.isArray(librarySrc)) {
       date: r.date,
       url: r.url,
       summary: r.summary,
+      why: r.why,
+      themes: r.themes,
       tags: r.tags,
       keyStats: r.keyStats,
       library: r.library,
@@ -352,7 +402,7 @@ if (Array.isArray(reportsSrc) || Array.isArray(librarySrc)) {
       {
         title: raw.title,
         date,
-        summary: `Gartner ${docKind ?? 'research'}${date ? ` published ${REPORT_DATE_FORMAT.format(new Date(`${date}T00:00:00Z`))}` : ''}${authors.length ? `. Analysts: ${authors.join(', ')}.` : ''} Catalogued from a private report library; the document itself is not published here.`,
+        summary: `Gartner ${docKind ?? 'research'}${date ? ` published ${REPORT_DATE_FORMAT.format(new Date(`${date}T00:00:00Z`))}` : ''}${authors.length ? `. Analysts: ${authors.join(', ')}.` : ''} Cataloged from a private report library; the document itself is not published here.`,
         tags: ['gartner', ...(docKind && docKind !== 'Research' ? [docKind.toLowerCase()] : []), ...list(raw.topics).map((t) => clean(t).toLowerCase()).filter(Boolean)],
         doc_kind: docKind,
         analysts: raw.analysts,
@@ -436,7 +486,32 @@ if (Array.isArray(voicesSrc)) {
 }
 voices.sort((a, b) => a.rank - b.rank || a.name.localeCompare(b.name));
 
-// ---------------------------------------------------------------- write
+// ---------------------------------------------------------------- changelog
+const changelogSrc = readJson('changelog.json', { optional: true });
+const changelog = [];
+for (const [i, raw] of (Array.isArray(changelogSrc) ? changelogSrc : []).entries()) {
+  const at = `changelog.json[${i}]`;
+  const entryDate = clean(raw.date);
+  if (!validDate(entryDate)) { err(`${at}: "${raw.date}" is not a real date`); continue; }
+  const added = raw.added ?? {};
+  for (const key of ['deals', 'reports', 'voices', 'vendors']) {
+    if (added[key] !== undefined && !(Number.isInteger(added[key]) && added[key] >= 0)) err(`${at}: added.${key} must be a whole number, zero or more`);
+  }
+  changelog.push({
+    date: entryDate,
+    title: clean(raw.title) || `Edition of ${entryDate}`,
+    summary: clean(raw.summary),
+    added: { deals: added.deals ?? 0, reports: added.reports ?? 0, voices: added.voices ?? 0, vendors: added.vendors ?? 0 },
+    highlights: list(raw.highlights).map((h) => clean(h)).filter(Boolean).slice(0, 8),
+  });
+}
+changelog.sort((a, b) => b.date.localeCompare(a.date));
+if (changelog.length > 1) {
+  for (let i = 1; i < changelog.length; i++) {
+    if (changelog[i].date === changelog[i - 1].date) err(`changelog.json: two editions dated ${changelog[i].date}`);
+  }
+}
+
 if (errors.length) {
   console.error(`\nData build failed with ${errors.length} error${errors.length === 1 ? '' : 's'}:\n`);
   for (const message of errors) console.error(`  ✗ ${message}`);
@@ -467,6 +542,74 @@ write('vendors.json', vendors);
 write('deals.json', deals);
 write('reports.json', reports);
 write('voices.json', voices.map(strip));
+write('changelog.json', changelog);
+
+// One RSS item per edition, so the digest can be followed in any feed reader.
+const escapeXml = (text) => String(text).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]));
+const rssDate = (day) => new Date(`${day}T09:00:00Z`).toUTCString();
+const shortDate = (day) => new Date(`${day}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+
+// Each edition also names the busiest buyers and the voices that published most recently,
+// read from the data as it stood on that edition's date.
+const editionDigest = (editionDate) => {
+  const since = new Date(Date.parse(`${editionDate}T00:00:00Z`) - 90 * 86400000).toISOString().slice(0, 10);
+  const buyers = new Map();
+  let moved = 0;
+  for (const d of deals) {
+    if (d.status === 'talks' || !['strategic', 'pe', 'merger'].includes(d.type) || !d.securityTarget) continue;
+    if (d.date < since || d.date > editionDate) continue;
+    moved += 1;
+    const key = d.acquirer.toLowerCase();
+    buyers.set(key, { name: d.acquirer, count: (buyers.get(key)?.count ?? 0) + 1 });
+  }
+  const busiest = [...buyers.values()].filter((b) => b.count > 1).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)).slice(0, 4);
+  const activeLine = busiest.length
+    ? `Most active buyers in the 90 days to ${shortDate(editionDate)}: ${busiest.map((b) => `${b.name} (${b.count})`).join(', ')}.`
+    : `No buyer made more than one acquisition in the 90 days to ${shortDate(editionDate)}.`;
+  const published = voices
+    .map((v) => ({ name: v.name, firm: v.firm, date: v.recent.map((r) => r.date).filter((date) => date && date <= editionDate).sort().at(-1) }))
+    .filter((v) => v.date)
+    .sort((a, b) => b.date.localeCompare(a.date) || a.name.localeCompare(b.name))
+    .slice(0, 5);
+  return {
+    buyers: moved ? activeLine : '',
+    voices: published.length ? `Recently published: ${published.map((v) => `${v.name} (${v.firm}), ${shortDate(v.date)}`).join('; ')}.` : '',
+  };
+};
+
+const items = changelog.map((e) => {
+  const digest = editionDigest(e.date);
+  // The description is HTML escaped as a whole, as RSS 2.0 requires.
+  const parts = [];
+  const added = Object.entries(e.added).filter(([, n]) => n > 0).map(([key, n]) => `+${n} ${n === 1 ? key.replace(/s$/, '') : key}`);
+  if (added.length) parts.push(added.join(', '));
+  if (e.summary) parts.push(e.summary);
+  if (digest.buyers) parts.push(digest.buyers);
+  if (digest.voices) parts.push(digest.voices);
+  if (e.highlights.length) parts.push(`<ul>${e.highlights.map((h) => `<li>${h}</li>`).join('')}</ul>`);
+  return `    <item>
+      <title>${escapeXml(`${e.title} (${e.date})`)}</title>
+      <link>${SITE_URL}</link>
+      <guid isPermaLink="false">${escapeXml(`cyber-market-pulse-${e.date}`)}</guid>
+      <pubDate>${rssDate(e.date)}</pubDate>
+      <description>${escapeXml(parts.join('<br><br>'))}</description>
+    </item>`;
+});
+writeFileSync(
+  join(OUT, '..', 'digest.xml'),
+  `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Cyber Market Pulse</title>
+    <link>${SITE_URL}</link>
+    <atom:link href="${SITE_URL}digest.xml" rel="self" type="application/rss+xml"/>
+    <description>One item per edition of Cyber Market Pulse: new deals, the most active buyers, new reports and voices.</description>
+    <language>en-us</language>
+${items.join('\n')}
+  </channel>
+</rss>
+`,
+);
 
 for (const message of warnings) console.warn(`  ! ${message}`);
 console.log(

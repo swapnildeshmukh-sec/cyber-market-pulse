@@ -11,14 +11,16 @@ to audit: every number on screen can be traced back to a row in `data-src/`.
 
 | View | What it answers |
 | --- | --- |
-| **Pulse** | How busy is the market? Deal counts and disclosed value by quarter, the busiest segments, the most active buyers, and signals calculated from the data. |
-| **Market Map** | Who plays where? Notable vendors grouped into segments and layers, coloured by ownership (public, private, PE-owned, acquired, sale pending), with M&A heat per segment. |
-| **Deals** | What exactly was done? A sortable, filterable table of acquisitions, buyouts, mergers, rounds and IPOs, with CSV export. |
-| **Reports** | What is being published? Investor reports, analyst research, grant and funding calls, articles, podcasts and newsletters, each with key statistics. |
-| **Voices** | Who should I follow? Venture investors, angels, analysts, operators and journalists who write on the business of security, with their outlets and latest pieces. |
-| **About** | How the numbers are computed, and how far to trust them. |
+| **Pulse** | How busy is the market? Deal counts and disclosed value by quarter, the same figures for all time, the last 12 months and the current quarter, the total with and without its largest deal, the busiest segments, the most active buyers, signals calculated from the data, and what the latest edition changed. |
+| **Market Map** | Who plays where? Notable vendors grouped into segments and layers, colored by ownership (public, private, PE-owned, acquired, sale pending), with M&A heat per segment, a filter for vendors that moved in the last 90 days, a link from each vendor to its deals, and CSV export. |
+| **Deals** | What exactly was done? A sortable, filterable table of acquisitions, buyouts, mergers, rounds and IPOs, with buyer and quarter filters, how each price is known, a price-to-ARR or price-to-revenue multiple where a page states both, a second source where one was found, and CSV export. |
+| **Reports** | What is being published? Investor reports, analyst research, grant and funding calls, articles, podcasts and newsletters, each with key statistics, a one-line reason to read it, and ten investor themes. The Gartner catalog is listed only when asked for. |
+| **Voices** | Who should I follow? Venture investors, angels, analysts, operators and journalists who write on the business of security, with their outlets, when they last published, and their latest pieces. |
+| **About** | How the numbers are computed, how far to trust them, and what each edition added. |
 
-`Ctrl/⌘ K` opens a search palette across everything.
+`Ctrl/⌘ K` opens a search palette across everything. `digest.xml` is an RSS feed with one item
+per edition: what was added, the most active buyers of the preceding 90 days, and who published
+most recently.
 
 ## Quick start
 
@@ -53,14 +55,18 @@ data-src/            Hand-editable source data (the only place you edit data)
   reports.json         Reports, articles, grants, podcasts, newsletters
   library.json         Generated: catalog of the local Gartner library (titles only)
   voices.json          People who publish on the market
+  changelog.json       One entry per edition
 scripts/
-  build-data.mjs       Validator + converter: data-src/ -> public/data/
+  build-data.mjs       Validator + converter: data-src/ -> public/data/, plus digest.xml
   library-catalog.py   Regenerates library.json from PDF first pages
 src/
   views/               One file per page
   components/          Shared UI (top bar, search palette, charts, primitives)
   lib/                 Analytics, routing, formatting, palette, data loading
-public/data/          Generated at build time — do not edit
+public/
+  og.png               Preview image for link unfurls
+  data/                Generated at build time — do not edit
+.env                 Public address of the deployed site (VITE_SITE_URL); committed, no secrets
 server.mjs            Zero-dependency static server for dist/
 Dockerfile            Multi-stage build; serves dist/ as an unprivileged user
 ```
@@ -101,13 +107,18 @@ quarters, sorts the rows and writes `public/data/*.json`.
 | --- | --- |
 | `date` | `YYYY-MM-DD`, the announcement date. A deal counts in the quarter it was announced. |
 | `acquirer`, `target` | Company names as normally written. |
-| `value_usd_m` | Value in **USD millions**, or `null` when undisclosed. Never estimate — undisclosed values are left out of every total. |
+| `value_usd_m` | Value in **USD millions**, or `null` when undisclosed. Never estimate, subtract or convert a figure that no source states — undisclosed values are left out of every total. |
+| `value_basis` | How the price is known. `disclosed` (default), `reported` (from press or sources, not confirmed by the companies), `up-to` (a maximum that includes earnouts or other contingent amounts), `excl-earnout` (a part of the price was left out, where a page states that split). |
+| `value_note` | Optional text shown on hover: what a price includes or leaves out. |
+| `security_target` | `false` when the target's main business is not cybersecurity. The deal stays listed, is flagged, and is kept out of every figure. Default `true`. |
 | `type` | `strategic`, `pe`, `merger`, `investment` (venture or growth round) or `ipo`. |
 | `segment` | The target's segment. |
 | `status` | `closed` only where a completion was reported or the acquired company's own domain now redirects to the buyer; otherwise `announced`. Both are counted in totals. `talks` marks a sale only reported to be under discussion: listed, counted nowhere. |
 | `headline` | One line, up to about 140 characters. |
 | `source_name`, `source_url` | The article that supports the row. |
-| `confidence` | `high`, or `medium` when the source was secondary or terms were reported inconsistently (shown as "verify"). |
+| `corroboration` | Optional `{ name, url }`: a second, independent page that states the deal, usually the buyer's or the target's own announcement. Must differ from `source_url`. Shown as "also …". |
+| `multiple` | Optional `{ value, basis, note, url }`: price over the target's own `ARR` or `revenue`. Use it only where the page at `url` states both the price and that ARR or revenue, and say in `note` what period the figure covers. |
+| `confidence` | `high`, or `medium` when the source was secondary or terms were reported inconsistently. |
 
 ### `reports.json`
 
@@ -115,9 +126,11 @@ quarters, sorts the rows and writes `public/data/*.json`.
 | --- | --- |
 | `title`, `publisher`, `date`, `url` | Bibliographic details. `date` is the publication date. |
 | `publisher_type` | `investor`, `analyst`, `government`, `media` or `vendor`. |
-| `kind` | `report`, `article`, `grant`, `podcast` or `newsletter`. `grant` is used for funding calls and programmes. |
+| `kind` | `report`, `article`, `grant`, `podcast` or `newsletter`. `grant` is used for funding calls and programs. |
 | `summary` | Two or three sentences in your own words. |
-| `tags` | Lower-case topic labels; used by the topic filter. |
+| `why` | One line, up to about 190 characters, on why an investor should read it. Shown on the card. |
+| `themes` | One or more investor themes from this list: `ma-consolidation`, `venture-funding`, `ai-security`, `market-sizing`, `ciso-budgets`, `threat-landscape`, `regulation`, `israel-ecosystem`, `public-sector`, `operating-playbook`. |
+| `tags` | Lower-case topic labels. |
 | `key_stats` | Up to four `{ label, value }` pairs quoted from the source. |
 
 ### `voices.json`
@@ -128,8 +141,21 @@ quarters, sorts the rows and writes `public/data/*.json`.
 | `kind` | `vc`, `angel`, `analyst`, `operator` or `media`. |
 | `focus` | One sentence on what they write about. |
 | `outlets` | `[{ name, url }]` — where they publish. |
-| `recent` | `[{ title, date, url }]` — recent pieces, newest first. |
+| `recent` | `[{ title, date, url }]` — recent pieces, newest first. The newest `date` is shown as "Last published", so date as many pieces as you can. |
 | `source_url` | A page that confirms the person's current role. |
+
+### `changelog.json`
+
+One entry per edition, newest first. The first entry is shown on the Pulse page, all of them on
+the About page, and each becomes one item of the RSS feed `digest.xml`.
+
+| Field | Meaning |
+| --- | --- |
+| `date` | The edition's date, which should be the `dataAsOf` of that edition. |
+| `title` | A short name for the edition. |
+| `summary` | One or two sentences on what it changed. |
+| `added` | `{ deals, reports, voices, vendors }` — how many of each this edition added. |
+| `highlights` | Up to eight one-line notes. The first three are shown on the Pulse page. State figures that changed and say what they were before. |
 
 ### `library.json` (generated)
 
@@ -142,7 +168,7 @@ placed in the app or the repository.
 python3 scripts/library-catalog.py /path/to/report-library data-src/library.json   # needs poppler: brew install poppler
 ```
 
-To keep the catalog out of a build — for a public site, for instance — set `INCLUDE_LIBRARY=0`:
+To leave the catalog out of a build, set `INCLUDE_LIBRARY=0`:
 
 ```bash
 INCLUDE_LIBRARY=0 npm run build
@@ -150,15 +176,20 @@ INCLUDE_LIBRARY=0 npm run build
 
 ## Keeping it current
 
-1. Add or edit rows in `data-src/`. Add a source URL for every new row.
+1. Add or edit rows in `data-src/`. Add a source URL for every new row. For a new deal, look for
+   the buyer's own announcement as well: it goes in `corroboration`.
 2. Update `dataAsOf` in `data-src/meta.json`.
-3. Run `npm run data` and fix anything it reports. It refuses to build if, for example:
+3. Add an entry to `data-src/changelog.json` for the edition. Put any figure that changed in
+   `highlights`, with what it was before.
+4. Run `npm run data` and fix anything it reports. It refuses to build if, for example:
    - a date is not a real date, or falls outside the window;
    - a deal or vendor refers to a segment that does not exist;
    - an acquired, PE-owned or pending vendor has no owner;
    - the same company appears to have changed hands twice (allowed only when a PE buyer sold it on);
+   - a multiple has no source, or a second source repeats the first;
+   - a report is filed under a theme that is not in the list, or two editions share a date;
    - a URL is missing or malformed.
-4. `npm run build`, then deploy `dist/`.
+5. `npm run build`, then deploy `dist/`.
 
 ## Deployment
 
@@ -172,6 +203,11 @@ The app uses hash routing (`/#/deals?…`), so it needs no rewrite rules: any st
 
 Asset paths are relative, so a project site (`https://user.github.io/repo/`) works without
 configuration. To pin an absolute prefix instead, set `BASE_PATH` at build time (`BASE_PATH=/repo/ npm run build`).
+
+The public address itself lives in `.env` as `VITE_SITE_URL` (no trailing slash). It is used for
+the social preview tags, the canonical link and the RSS feed's own address, so change it there if
+you deploy somewhere else. The file is committed on purpose: it holds only that address, and the
+Pages workflow builds from a clean checkout. `.env.local` and similar files stay ignored.
 
 ### Netlify, Vercel, Cloudflare Pages
 
@@ -201,17 +237,27 @@ or nginx in front of it for public hosting.
 
 - Every deal was re-checked against its cited article (parties, value, date), and completion was
   confirmed from a separate report — or from the acquired company's own domain redirecting to the
-  buyer — before a deal was marked closed.
+  buyer — before a deal was marked closed. A deal with no completion report stays `announced`,
+  however old it is.
+- Every price is a figure a cited page states. Where a widely quoted number turned out to be a
+  valuation rather than a price, or a subtraction no page states, it was corrected or left out.
+- A second source is linked only where the page was fetched and names both companies. It is
+  usually the buyer's own announcement, so a reader is never left with a single outlet's word.
+- A multiple is shown only where one page states both the price and the target's own ARR or
+  revenue, and the note on it says which period the figure covers. Where the only figures were
+  estimates, projections, or a stake price set against whole-company revenue, none is shown.
 - Every vendor's ownership was re-checked against its cited page, and the market map was reconciled
   with the deals table: a closed deal makes the vendor acquired, an announced one leaves it sale pending.
 - Report links were re-fetched; key statistics were confirmed to appear on the cited page. Where a
   figure could only be found second-hand or not at all, it was dropped.
-- Each voice's current role was confirmed on a page that names them.
+- Each voice's current role was confirmed on a page that names them. "Last published" is the date
+  of the newest dated piece on their card, so it is a floor: someone who publishes without dates
+  on their pieces will look quieter than they are.
 
 The result is a curated set, not a census. Treat it as a reliable read on direction, not on market
 size, and open the source before citing a figure.
 
-## Licence and disclaimer
+## License and disclaimer
 
 The code is yours to use. The data is compiled from public sources and each row links to its
 origin; respect the terms of those sources. Gartner is a registered trademark of Gartner, Inc. and

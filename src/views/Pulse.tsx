@@ -2,15 +2,20 @@ import { useMemo } from 'react';
 import type { DataBundle } from '../types';
 import {
   MNA_PARAM,
+  addedLabel,
   buildInsights,
   dealsByQuarter,
+  inHeadline,
+  isHeadlineMna,
   isMna,
   isPartialQuarter,
   isTracked,
+  largestDeal,
   samePeriodComparison,
   segmentStats,
   topAcquirers,
   typeShare,
+  windowStats,
   valueStats,
 } from '../lib/analytics';
 import { fmtDate, fmtMoney, fmtPct } from '../lib/format';
@@ -20,10 +25,16 @@ import { QuarterChart, RankChart } from '../components/charts';
 import { Badge, KpiTile, Legend, PageHeader, Panel, SourceLink } from '../components/ui';
 
 export function Pulse({ data }: { data: DataBundle }) {
-  const { deals, segments, vendors, reports, voices, meta } = data;
+  const { deals, segments, vendors, reports, voices, meta, changelog } = data;
 
-  const mna = useMemo(() => deals.filter((d) => isMna(d) && isTracked(d)), [deals]);
+  const mna = useMemo(() => deals.filter(isHeadlineMna), [deals]);
   const trackedDeals = deals.filter(isTracked).length;
+  // Financing events of security companies; acquisitions of non-security targets are neither.
+  const financingEvents = useMemo(() => deals.filter((d) => inHeadline(d) && !isMna(d)).length, [deals]);
+  const largest = useMemo(() => largestDeal(deals), [deals]);
+  const windows = useMemo(() => windowStats(deals, meta.windowStart, meta.dataAsOf), [deals, meta.windowStart, meta.dataAsOf]);
+  const edition = changelog[0];
+  const asOf = fmtDate(meta.dataAsOf);
   const mnaValue = useMemo(() => valueStats(mna), [mna]);
   const share = useMemo(() => typeShare(deals), [deals]);
   const quarters = useMemo(() => dealsByQuarter(deals, meta.windowStart, meta.dataAsOf), [deals, meta]);
@@ -42,9 +53,11 @@ export function Pulse({ data }: { data: DataBundle }) {
     [deals, segments, meta.windowStart, meta.dataAsOf],
   );
   const pace = useMemo(() => samePeriodComparison(deals, meta.dataAsOf), [deals, meta.dataAsOf]);
-  const latest = deals.slice(0, 9);
+  const latest = deals.filter(isTracked).slice(0, 9);
   const maxBuyer = buyers[0]?.count ?? 1;
   const startYear = meta.windowStart.slice(0, 4);
+  const catalogTitles = reports.filter((r) => r.library).length;
+  const openReports = reports.length - catalogTitles;
 
   return (
     <div className="page">
@@ -57,9 +70,10 @@ export function Pulse({ data }: { data: DataBundle }) {
         }
       >
         <p>
-          {trackedDeals} deals, {vendors.length} vendors across {segments.length} segments, {reports.length} reports and{' '}
-          {voices.length} voices to follow — an investor's-eye view of where the market is consolidating and who is
-          paying for it. Every figure links back to its source.
+          {trackedDeals} deals, {vendors.length} vendors across {segments.length} segments, {openReports} reports and{' '}
+          {voices.length} voices to follow
+          {catalogTitles > 0 && `, plus ${catalogTitles} Gartner catalog titles`} — an investor's-eye view of where the
+          market is consolidating and who is paying for it. Every figure links back to its source.
         </p>
       </PageHeader>
 
@@ -67,13 +81,18 @@ export function Pulse({ data }: { data: DataBundle }) {
         <KpiTile
           label="M&A deals tracked"
           value={String(mna.length)}
-          hint={`${trackedDeals - mna.length} financing events also tracked`}
+          hint={`${financingEvents} financing events also tracked`}
           href={href('/deals', { type: MNA_PARAM })}
         />
         <KpiTile
           label="Disclosed M&A value"
           value={fmtMoney(mnaValue.totalUsdM)}
-          hint={`${mnaValue.disclosed} of ${mna.length} deals disclosed a value`}
+          hint={
+            <>
+              {mnaValue.disclosed} of {mna.length} deals disclosed a value
+              {largest?.valueUsdM && `; ${fmtMoney(mnaValue.totalUsdM - largest.valueUsdM)} without ${largest.target}`}
+            </>
+          }
           href={href('/deals', { type: MNA_PARAM })}
         />
         <KpiTile
@@ -97,7 +116,7 @@ export function Pulse({ data }: { data: DataBundle }) {
           value={buyers[0]?.name ?? '—'}
           size="md"
           hint={buyers[0] ? `${buyers[0].count} acquisitions since ${startYear}` : 'No buyers yet'}
-          href={buyers[0] ? href('/deals', { q: buyers[0].name }) : undefined}
+          href={buyers[0] ? href('/deals', { buyer: buyers[0].name }) : undefined}
         />
         <KpiTile
           label="Busiest segment"
@@ -108,13 +127,61 @@ export function Pulse({ data }: { data: DataBundle }) {
         />
       </section>
 
+      <section className="windows" aria-label="Ownership deals by time window">
+        {windows.map((window) => {
+          const to = window.id === 'all' ? href('/deals', { type: MNA_PARAM }) : window.id === 'quarter' ? href('/deals', { type: MNA_PARAM, quarter: partial }) : undefined;
+          const body = (
+            <>
+              <span className="window-label">{window.label}</span>
+              <span className="window-range">{window.range}</span>
+              <span className="window-value">
+                {window.deals} <small>ownership {window.deals === 1 ? 'deal' : 'deals'}</small>
+              </span>
+              <span className="window-sub">{window.disclosedCount ? `${fmtMoney(window.disclosedUsdM)} disclosed across ${window.disclosedCount}` : 'no values disclosed'}</span>
+            </>
+          );
+          return to ? (
+            <a key={window.id} className="window" href={to}>
+              {body}
+            </a>
+          ) : (
+            <div key={window.id} className="window">
+              {body}
+            </div>
+          );
+        })}
+      </section>
+
+      {edition && (
+        <Panel
+          className="edition"
+          title={`Latest edition: ${fmtDate(edition.date)}`}
+          sub={edition.title}
+          actions={
+            <a className="text-link" href={href('/about')}>
+              All editions
+            </a>
+          }
+        >
+          <p className="edition-summary">{edition.summary}</p>
+          <p className="edition-counts">{addedLabel(edition.added)}</p>
+          {edition.highlights.length > 0 && (
+            <ul className="edition-list">
+              {edition.highlights.slice(0, 3).map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          )}
+        </Panel>
+      )}
+
       <div className="grid grid--main">
         <Panel
           className="span-2"
           title="Deals by quarter"
           sub={
             <>
-              All tracked events, {startYear} to {fmtDate(meta.dataAsOf)}
+              Deals that count in the figures, {startYear} to {fmtDate(meta.dataAsOf)}
               {partial && (
                 <>
                   {' '}
@@ -132,7 +199,7 @@ export function Pulse({ data }: { data: DataBundle }) {
 
         <Panel
           title="Deals by segment"
-          sub="Where tracked activity is concentrating"
+          sub={`Where tracked activity is concentrating · as of ${asOf}`}
           actions={
             <a className="text-link" href={href('/map')}>
               Open map
@@ -154,7 +221,7 @@ export function Pulse({ data }: { data: DataBundle }) {
       </div>
 
       <div className="grid grid--main">
-        <Panel title="Signals from the data" sub="Computed from the tracked deals — nothing hand-written">
+        <Panel title="Signals from the data" sub={`Computed from the tracked deals, as of ${asOf} — nothing hand-written`}>
           <ul className="insights">
             {insights.slice(0, 8).map((insight) => (
               <li key={insight.id} className="insight">
@@ -171,7 +238,7 @@ export function Pulse({ data }: { data: DataBundle }) {
 
         <Panel
           title="Most active buyers"
-          sub={`Ownership deals only, ${startYear} to date`}
+          sub={`Ownership deals only, ${startYear} to ${asOf}`}
           actions={
             <a className="text-link" href={href('/deals', { type: MNA_PARAM })}>
               All deals
@@ -183,7 +250,7 @@ export function Pulse({ data }: { data: DataBundle }) {
               <li key={buyer.name} className="rank-item">
                 <span className="rank-index">{String(i + 1).padStart(2, '0')}</span>
                 <div className="rank-main">
-                  <a className="rank-name" href={href('/deals', { q: buyer.name })}>
+                  <a className="rank-name" href={href('/deals', { buyer: buyer.name })}>
                     {buyer.name}
                   </a>
                   <span className="rank-bar" aria-hidden="true">
@@ -233,6 +300,11 @@ export function Pulse({ data }: { data: DataBundle }) {
                   {deal.acquirer}
                 </a>
                 <span className="feed-headline">{deal.headline}</span>
+                {!deal.securityTarget && (
+                  <span className="flag" title="The target's primary business is not cybersecurity. The deal is listed but kept out of every figure.">
+                    non-security target
+                  </span>
+                )}
               </div>
               <a className="feed-segment" href={href('/deals', { segment: deal.segment })} title="Filter to this segment">
                 {segments.find((s) => s.id === deal.segment)?.name ?? deal.segment}

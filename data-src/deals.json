@@ -10,7 +10,11 @@
   "headline": "Method Security raises $140M Series B led by Elad Gil and Thrive Capital at $1.4B valuation",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
-  "confidence": "medium"
+  "confidence": "medium",
+  "corroboration": {
+   "name": "Method Security blog",
+   "url": "https://www.method.security/blog/series-b"
+  }
  },
  {
   "date": "2026-12-04",
@@ -20,10 +24,15 @@
   "type": "strategic",
   "segment": "ai_security",
   "status": "announced",
-  "headline": "F5 to acquire AI agent security firm Zenity for ~$700M; third AI security deal in 15 months",
+  "headline": "F5 to acquire AI agent security firm Zenity for ~$700M plus retention equity; third AI security deal in 15 months",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "F5 announcement",
+   "url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity"
+  },
+  "value_note": "About $700M in purchase consideration, as stated by F5. Retention equity for staff is extra and not quantified by F5; Calcalist says it could take the total past $900M."
  },
  {
   "date": "2026-12-03",
@@ -36,20 +45,36 @@
   "headline": "Aikido Security raises $370M Series C led by PSG Equity at a $4B valuation",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "Aikido Security blog",
+   "url": "https://www.aikido.dev/blog/funding-series-c"
+  }
  },
  {
   "date": "2026-11-30",
   "acquirer": "Megaport",
   "target": "Aryaka Networks",
   "value_usd_m": 84,
+  "value_basis": "up-to",
+  "value_note": "Up to $84M, including up to $10M of earn-out, as announced by Megaport to the ASX. ARR was $92M at June 2026.",
   "type": "strategic",
   "segment": "network_sase",
   "status": "closed",
   "headline": "Megaport to acquire SASE provider Aryaka Networks for $84M; completion reported 15 December 2026",
   "source_name": "SDxCentral",
   "source_url": "https://www.sdxcentral.com/news/megaport-targets-enterprise-edge-as-84m-aryaka-deal-closes/",
-  "confidence": "medium"
+  "confidence": "medium",
+  "multiple": {
+   "value": 0.9,
+   "basis": "ARR",
+   "note": "Up to $84M over $92M of ARR at June 2026 (Megaport's announcement to the ASX)",
+   "url": "https://announcements.asx.com.au/asxpdf/20261130/pdf/07779r9hy8q0ds.pdf"
+  },
+  "corroboration": {
+   "name": "Megaport ASX announcement",
+   "url": "https://announcements.asx.com.au/asxpdf/20261130/pdf/07779r9hy8q0ds.pdf"
+  }
  },
  {
   "date": "2026-11-23",
@@ -62,20 +87,41 @@
   "headline": "CrowdStrike to acquire Zscaler in ~$43.9B all-stock deal (1.135 CRWD per ZS); close seen H2 FY2028",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/crowdstrike-to-acquire-zscaler-in-43-9-billion-deal/",
-  "confidence": "high"
+  "confidence": "high",
+  "multiple": {
+   "value": 11.3,
+   "basis": "ARR",
+   "note": "About 11x: $43.9B over $3.88B of ARR in Zscaler's latest reported quarter (TIKR)",
+   "url": "https://www.tikr.com/blog/crowdstrike-zscaler-acquisition-43-9-billion-stock-deal-shares-fall"
+  },
+  "corroboration": {
+   "name": "CrowdStrike announcement",
+   "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-zscaler-bringing-network-security-and-zero-trust-to-the-falcon-platform/"
+  }
  },
  {
   "date": "2026-11-18",
   "acquirer": "Palo Alto Networks",
   "target": "Applied Compute",
   "value_usd_m": 4500,
+  "security_target": false,
   "type": "strategic",
   "segment": "other",
   "status": "announced",
   "headline": "Palo Alto Networks to buy AI model training platform Applied Compute for $4.5B in stock",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion/",
-  "confidence": "high"
+  "confidence": "high",
+  "multiple": {
+   "value": 45.0,
+   "basis": "revenue",
+   "note": "At least 45x: $4.5B over more than $100M of annualized revenue (Palo Alto Networks earnings call)",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/19/palo-alto-panw-q1-2027-earnings-call-transcript/"
+  },
+  "corroboration": {
+   "name": "Palo Alto Networks announcement",
+   "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise"
+  }
  },
  {
   "date": "2026-11-17",
@@ -88,7 +134,11 @@
   "headline": "Corma raises $125M Series A led by NEA at $1B valuation for defensive cybersecurity AI models",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/corma-receives-125-million-to-train-foundation-models-for-defensive-cybersecurity/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/"
+  }
  },
  {
   "date": "2026-11-12",
@@ -101,33 +151,48 @@
   "headline": "IBM acquires identity security firm AuthMind, integrating it into HashiCorp Vault; terms undisclosed",
   "source_name": "IBM Newsroom",
   "source_url": "https://newsroom.ibm.com/blog-ibm-advances-agent-identity-security-with-new-vault-capabilities",
-  "confidence": "medium"
+  "confidence": "medium",
+  "corroboration": {
+   "name": "AuthMind announcement",
+   "url": "https://www.authmind.com/blogs/authmind-joins-ibm-to-build-the-future-of-agentic-ai-identity-security"
+  }
  },
  {
   "date": "2026-11-09",
   "acquirer": "Vanta",
   "target": "Pillar Security",
-  "value_usd_m": 150,
+  "value_usd_m": null,
   "type": "strategic",
   "segment": "ai_security",
   "status": "announced",
-  "headline": "Vanta to acquire AI security testing firm Pillar Security for reported ~$150M in cash and shares",
+  "headline": "Vanta to acquire AI security testing firm Pillar Security; Calcalist reported ~$150M, which Vanta disputed",
   "source_name": "Calcalist",
   "source_url": "https://www.calcalistech.com/ctechnews/article/hkjzjkjrfl",
-  "confidence": "medium"
+  "confidence": "medium",
+  "corroboration": {
+   "name": "BankInfoSecurity",
+   "url": "https://www.bankinfosecurity.com/vanta-buys-pillar-to-tie-ai-governance-to-real-time-controls-a-33367"
+  },
+  "value_note": "Calcalist reported about $150M in cash and shares; Vanta disputed that figure and declined to disclose the price, so it is not counted."
  },
  {
   "date": "2026-11-03",
   "acquirer": "CrowdStrike",
   "target": "Fiddler AI",
   "value_usd_m": 400,
+  "value_basis": "reported",
+  "value_note": "A further ~$95M was reported for Dreadnode in the same deal.",
   "type": "strategic",
   "segment": "ai_security",
   "status": "announced",
   "headline": "CrowdStrike to acquire AI observability firm Fiddler AI for reported ~$400M (plus ~$95M for Dreadnode)",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/crowdstrike-reportedly-paying-495-million-for-ai-security-firms-fiddler-dreadnode/",
-  "confidence": "medium"
+  "confidence": "medium",
+  "corroboration": {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/crowdstrike-acquires-fiddler-dreadnode-ai-security/"
+  }
  },
  {
   "date": "2026-10-15",
@@ -140,20 +205,30 @@
   "headline": "Thoma Bravo-backed Proofpoint to take Varonis private for ~$6.3B in cash ($49.75/share)",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/proofpoint-inks-6-3-billion-all-cash-deal-to-acquire-varonis/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "Proofpoint announcement",
+   "url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-acquire-varonis-creating-global-leader-data-and-ai-security"
+  }
  },
  {
   "date": "2026-10-12",
   "acquirer": "IonQ",
   "target": "Elisity",
   "value_usd_m": 1300,
+  "value_basis": "up-to",
+  "value_note": "Includes up to $150M of earnouts, contingent on performance; the full amount is the maximum.",
   "type": "strategic",
   "segment": "network_sase",
   "status": "closed",
   "headline": "IonQ to acquire zero-trust firm Elisity in all-stock deal worth up to $1.3B incl. $150M earnouts",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/ionq-to-acquire-zero-trust-firm-elisity-for-up-to-1-3-billion/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "IonQ announcement",
+   "url": "https://www.ionq.com/news/ionq-to-acquire-elisity-to-accelerate-zero-trust-for-the-quantum-era"
+  }
  },
  {
   "date": "2026-09-02",
@@ -166,7 +241,11 @@
   "headline": "NetSPI and Synack agree to merge into an offensive security firm with $200M+ revenue; closed Oct 5, 2026",
   "source_name": "Synack",
   "source_url": "https://www.synack.com/netspi-and-synack/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "NetSPI announcement",
+   "url": "https://www.netspi.com/netspi-and-synack/"
+  }
  },
  {
   "date": "2026-08-17",
@@ -179,7 +258,11 @@
   "headline": "Fortinet acquires AI security company Virtue AI; terms undisclosed",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/fortinet-acquires-ai-security-company-virtue-ai/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "Fortinet announcement",
+   "url": "https://www.fortinet.com/corporate/about-us/newsroom/press-releases/2026/fortinet-advances-continuous-ai-protection-with-the-acquisition-of-virtue-ai"
+  }
  },
  {
   "date": "2026-08-03",
@@ -192,20 +275,35 @@
   "headline": "Visa to acquire behavioral biometrics fraud-prevention firm BioCatch for $2.4B in cash; closed 1 December 2026",
   "source_name": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/technology/ai/articles/key-ai-worry-visa-biocatch-204502345.html",
-  "confidence": "high"
+  "confidence": "high",
+  "multiple": {
+   "value": 13.0,
+   "basis": "ARR",
+   "note": "At least 13x: $2.4B over more than $185M of ARR in 2025 (Biometric Update)",
+   "url": "https://www.biometricupdate.com/202608/visa-acquires-behavioral-biometrics-pioneer-biocatch-amid-fraud-prevention-build-up"
+  },
+  "corroboration": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/08/03/visa-buys-biocatch-fraud-detection.html"
+  }
  },
  {
   "date": "2026-07-30",
   "acquirer": "Okta",
   "target": "Permiso Security",
   "value_usd_m": 200,
+  "value_basis": "reported",
   "type": "strategic",
   "segment": "identity",
-  "status": "announced",
-  "headline": "Okta to acquire identity threat detection firm Permiso Security for about $200M, TechCrunch reports",
+  "status": "closed",
+  "headline": "Okta to acquire identity threat detection firm Permiso Security for about $200M, TechCrunch reports; closed 26 August 2026",
   "source_name": "TechCrunch",
   "source_url": "https://techcrunch.com/2026/07/30/okta-buys-ai-security-startup-permiso-source-says-for-about-200m/",
-  "confidence": "medium"
+  "confidence": "medium",
+  "corroboration": {
+   "name": "Okta announcement",
+   "url": "https://www.okta.com/newsroom/press-releases/okta-signs-definitive-agreement-to-acquire-permiso-security/"
+  }
  },
  {
   "date": "2026-07-28",
@@ -218,7 +316,11 @@
   "headline": "Cyera to acquire non-human identity governance firm Oasis Security for ~$1B",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/cyera-acquiring-oasis-security-in-1-billion-deal/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "Cyera announcement",
+   "url": "https://www.cyera.com/press-releases/cyera-completes-acquisition-of-oasis-security"
+  }
  },
  {
   "date": "2026-06-18",
@@ -231,20 +333,29 @@
   "headline": "Cisco to acquire identity lifecycle security startup WideField Security to boost Splunk Agentic SOC",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/cisco-to-acquire-widefield-security-to-boost-splunks-agentic-soc/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "Cisco announcement",
+   "url": "https://blogs.cisco.com/news/cisco-announces-intent-to-acquire-widefield-security"
+  }
  },
  {
-  "date": "2026-06-18",
+  "date": "2026-06-15",
   "acquirer": "SailPoint",
   "target": "Entro",
   "value_usd_m": 200,
+  "value_basis": "reported",
   "type": "strategic",
   "segment": "identity",
   "status": "closed",
   "headline": "SailPoint to acquire non-human identity security firm Entro for reported ~$200M",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/sailpoint-to-acquire-entro-in-reported-200-million-deal/",
-  "confidence": "medium"
+  "confidence": "medium",
+  "corroboration": {
+   "name": "Calcalist",
+   "url": "https://www.calcalistech.com/ctechnews/article/bjoupwp11fg"
+  }
  },
  {
   "date": "2026-06-18",
@@ -254,36 +365,57 @@
   "type": "strategic",
   "segment": "ot_iot",
   "status": "closed",
-  "headline": "Accenture buys majority of Dragos plus runZero and NetRise for ~$4.175B; Dragos valued at $3.25B",
+  "headline": "Accenture buys majority of Dragos plus runZero and NetRise for ~$4.175B combined enterprise value",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/accenture-to-acquire-majority-stake-in-dragos-all-of-runzero-netrise-in-4-1-billion-ot-cybersecurity-push/",
-  "confidence": "high"
+  "confidence": "high",
+  "multiple": {
+   "value": 20.1,
+   "basis": "ARR",
+   "note": "Combined: $4.175B enterprise value over about $208M of ARR for Dragos, runZero and NetRise together (Accenture)",
+   "url": "https://newsroom.accenture.com/news/2026/accenture-to-strengthen-critical-infrastructure-defense-with-end-to-end-cybersecurity-platform-in-age-of-ai-driven-cyber-threats-and-geopolitical-risk"
+  },
+  "corroboration": {
+   "name": "Accenture announcement",
+   "url": "https://newsroom.accenture.com/news/2026/accenture-to-strengthen-critical-infrastructure-defense-with-end-to-end-cybersecurity-platform-in-age-of-ai-driven-cyber-threats-and-geopolitical-risk"
+  }
  },
  {
-  "date": "2026-06-17",
+  "date": "2026-06-15",
   "acquirer": "1Password",
   "target": "Apono",
   "value_usd_m": 250,
+  "value_basis": "reported",
+  "value_note": "Reported at $250M-$300M; the table uses the low end.",
   "type": "strategic",
   "segment": "privileged_access",
   "status": "closed",
   "headline": "1Password acquires privileged access governance firm Apono for reported $250M-$300M",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/1password-acquires-apono-in-reported-250m-300m-deal/",
-  "confidence": "medium"
+  "confidence": "medium",
+  "corroboration": {
+   "name": "Calcalist",
+   "url": "https://www.calcalistech.com/ctechnews/article/s1bbav611fx"
+  }
  },
  {
   "date": "2026-06-16",
   "acquirer": "Francisco Partners",
   "target": "EfficientIP",
   "value_usd_m": null,
+  "security_target": false,
   "type": "pe",
   "segment": "network_sase",
   "status": "closed",
   "headline": "Francisco Partners acquires DNS, DHCP and IP address management firm EfficientIP; terms undisclosed",
   "source_name": "EfficientIP",
   "source_url": "https://efficientip.com/resources/francisco-partners-acquires-efficientip/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "Francisco Partners announcement",
+   "url": "https://www.franciscopartners.com/media/francisco-partners-acquires-efficientip"
+  }
  },
  {
   "date": "2026-05-14",
@@ -303,6 +435,7 @@
   "acquirer": "Cisco",
   "target": "Astrix Security",
   "value_usd_m": 400,
+  "value_basis": "reported",
   "type": "strategic",
   "segment": "identity",
   "status": "closed",
@@ -329,6 +462,7 @@
   "acquirer": "Palo Alto Networks",
   "target": "Koi",
   "value_usd_m": 400,
+  "value_basis": "reported",
   "type": "strategic",
   "segment": "appsec",
   "status": "closed",
@@ -342,6 +476,7 @@
   "acquirer": "Check Point",
   "target": "Cyata, Cyclops and Rotate",
   "value_usd_m": 150,
+  "value_basis": "reported",
   "type": "strategic",
   "segment": "ai_security",
   "status": "closed",
@@ -368,6 +503,7 @@
   "acquirer": "Varonis",
   "target": "AllTrue.ai",
   "value_usd_m": 150,
+  "value_basis": "reported",
   "type": "strategic",
   "segment": "ai_security",
   "status": "closed",
@@ -413,33 +549,60 @@
   "headline": "ServiceNow to acquire asset intelligence and security firm Armis for $7.75B in cash",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/servicenow-to-acquire-armis-for-7-75-billion-in-cash/",
-  "confidence": "high"
+  "confidence": "high",
+  "multiple": {
+   "value": 22.8,
+   "basis": "ARR",
+   "note": "$7.75B over $340M of ARR (TechCrunch, citing ServiceNow)",
+   "url": "https://techcrunch.com/2025/12/23/servicenow-to-acquire-cybersecurity-startup-armis-for-7-75b/"
+  },
+  "corroboration": {
+   "name": "CRN",
+   "url": "https://www.crn.com/news/security/2025/servicenow-to-acquire-exposure-management-vendor-armis-in-7-75b-all-cash-deal"
+  }
  },
  {
   "date": "2025-12-02",
   "acquirer": "ServiceNow",
   "target": "Veza",
   "value_usd_m": 1000,
+  "value_basis": "reported",
+  "value_note": "Reported at about $1B; the companies did not disclose terms.",
   "type": "strategic",
   "segment": "identity",
   "status": "closed",
   "headline": "ServiceNow to acquire identity security firm Veza for reported ~$1B; closed by August 2026",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/servicenow-to-acquire-identity-security-firm-veza-in-reported-1-billion-deal/",
-  "confidence": "medium"
+  "confidence": "medium",
+  "corroboration": {
+   "name": "SiliconANGLE",
+   "url": "https://siliconangle.com/2025/12/02/servicenow-acquire-veza-move-expand-identity-security-portfolio/"
+  }
  },
  {
   "date": "2025-11-19",
   "acquirer": "Palo Alto Networks",
   "target": "Chronosphere",
   "value_usd_m": 3350,
+  "security_target": false,
   "type": "strategic",
   "segment": "siem_analytics",
   "status": "closed",
   "headline": "Palo Alto Networks to acquire observability platform Chronosphere for $3.35B in cash and equity awards",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/palo-alto-networks-to-acquire-observability-platform-chronosphere-in-3-35-billion-deal/",
-  "confidence": "high"
+  "confidence": "high",
+  "multiple": {
+   "value": 20.9,
+   "basis": "ARR",
+   "note": "At least 20.9x: $3.35B over more than $160M of ARR at September 2025 (announcement release)",
+   "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-chronosphere-next-gen-observability-leader-for-the-ai-era-302620878.html"
+  },
+  "corroboration": {
+   "name": "Palo Alto Networks announcement",
+   "url": "https://www.paloaltonetworks.com/company/press/2025/palo-alto-networks-to-acquire-chronosphere--next-gen-observability-leader--for-the-ai-era"
+  }
  },
  {
   "date": "2025-11-05",
@@ -455,7 +618,7 @@
   "confidence": "high"
  },
  {
-  "date": "2025-10-31",
+  "date": "2025-10-29",
   "acquirer": "Francisco Partners",
   "target": "Jamf",
   "value_usd_m": 2200,
@@ -465,7 +628,17 @@
   "headline": "Francisco Partners to take Apple device management and security firm Jamf private for $2.2B",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/jamf-to-go-private-following-2-2-billion-acquisition-by-francisco-partners/",
-  "confidence": "high"
+  "confidence": "high",
+  "multiple": {
+   "value": 3.0,
+   "basis": "ARR",
+   "note": "About $2.2B over $728.6M of ARR at 30 September 2025 (Financier Worldwide)",
+   "url": "https://www.financierworldwide.com/francisco-partners-in-22bn-take-private-deal-for-jamf"
+  },
+  "corroboration": {
+   "name": "Francisco Partners announcement",
+   "url": "https://www.franciscopartners.com/media/jamf-enters-into-definitive-agreement-to-be-acquired-by-francisco-partners-in-22-billion-transaction"
+  }
  },
  {
   "date": "2025-10-21",
@@ -491,7 +664,11 @@
   "headline": "Veeam to acquire data security posture management firm Securiti AI for $1.725B in cash and stock",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/veeam-to-acquire-data-security-firm-securiti-ai-for-1-7-billion/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "Veeam announcement",
+   "url": "https://www.veeam.com/company/press-release/veeam-acquires-securiti-ai.html"
+  }
  },
  {
   "date": "2025-10-14",
@@ -524,6 +701,7 @@
   "acquirer": "CrowdStrike",
   "target": "Pangea",
   "value_usd_m": 260,
+  "value_basis": "reported",
   "type": "strategic",
   "segment": "ai_security",
   "status": "announced",
@@ -537,6 +715,7 @@
   "acquirer": "Check Point",
   "target": "Lakera",
   "value_usd_m": 300,
+  "value_basis": "reported",
   "type": "strategic",
   "segment": "ai_security",
   "status": "closed",
@@ -589,6 +768,8 @@
   "acquirer": "Cato Networks",
   "target": "Aim Security",
   "value_usd_m": 300,
+  "value_basis": "reported",
+  "value_note": "Reported at $300M-$350M; the table uses the low end.",
   "type": "strategic",
   "segment": "ai_security",
   "status": "closed",
@@ -608,7 +789,11 @@
   "headline": "Palo Alto Networks to acquire CyberArk for ~$25B in cash and stock; closed February 2026",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/palo-alto-networks-to-acquire-cyberark-for-25-billion/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "Palo Alto Networks announcement",
+   "url": "https://www.paloaltonetworks.com/company/press/2025/palo-alto-networks-announces-agreement-to-acquire-cyberark--the-identity-security-leader"
+  }
  },
  {
   "date": "2025-07-01",
@@ -628,6 +813,7 @@
   "acquirer": "Zscaler",
   "target": "Red Canary",
   "value_usd_m": 675,
+  "value_basis": "reported",
   "type": "strategic",
   "segment": "services",
   "status": "closed",
@@ -641,13 +827,25 @@
   "acquirer": "Proofpoint",
   "target": "Hornetsecurity",
   "value_usd_m": 1800,
+  "value_basis": "disclosed",
+  "value_note": "About $1B was reported at the May 2025 announcement; $1.8B was stated by Proofpoint at closing in December 2025.",
   "type": "strategic",
   "segment": "email_collab",
   "status": "closed",
   "headline": "Proofpoint acquires Hornetsecurity; ~$1B reported at May 2025 announcement, $1.8B cited at close",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/proofpoint-completes-1-8-billion-acquisition-of-hornetsecurity/",
-  "confidence": "medium"
+  "confidence": "medium",
+  "multiple": {
+   "value": 9.0,
+   "basis": "ARR",
+   "note": "About 9x: $1.8B over nearly $200M of ARR at completion (Proofpoint)",
+   "url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-hornetsecurity"
+  },
+  "corroboration": {
+   "name": "Proofpoint announcement",
+   "url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-hornetsecurity"
+  }
  },
  {
   "date": "2025-04-28",
@@ -673,7 +871,17 @@
   "headline": "Google to acquire cloud security firm Wiz for $32B in cash; closed March 11, 2026",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/google-to-acquire-cloud-security-giant-wiz-for-32-billion-in-cash/",
-  "confidence": "high"
+  "confidence": "high",
+  "multiple": {
+   "value": 45.7,
+   "basis": "ARR",
+   "note": "$32B over $700M of ARR at announcement (TechCrunch)",
+   "url": "https://techcrunch.com/2025/03/18/google-is-buying-wiz-for-32b-to-beef-up-in-cloud-security/"
+  },
+  "corroboration": {
+   "name": "Google announcement",
+   "url": "https://blog.google/company-news/inside-google/company-announcements/google-agreement-acquire-wiz/"
+  }
  },
  {
   "date": "2025-03-04",
@@ -693,6 +901,8 @@
   "acquirer": "CyberArk",
   "target": "Zilla Security",
   "value_usd_m": 175,
+  "value_basis": "up-to",
+  "value_note": "A maximum; part of the consideration is contingent.",
   "type": "strategic",
   "segment": "identity",
   "status": "closed",
@@ -712,7 +922,11 @@
   "headline": "SailPoint IPO prices at $23/share on Nasdaq (SAIL), raising ~$1.38B (60M shares); ~$12.6B valuation",
   "source_name": "Security InfoWatch",
   "source_url": "https://www.securityinfowatch.com/industry-news/article/55267853/sailpoint-prices-upsized-ipo-at-23-per-share-begins-trading-on-nasdaq-under-sail",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "SailPoint announcement",
+   "url": "https://www.sailpoint.com/press-releases/sailpoint-announces-pricing-of-upsized-initial-public-offering"
+  }
  },
  {
   "date": "2025-02-12",
@@ -728,17 +942,28 @@
   "confidence": "high"
  },
  {
-  "date": "2025-02-10",
+  "date": "2025-02-07",
   "acquirer": "Turn/River Capital",
   "target": "SolarWinds",
   "value_usd_m": 4400,
+  "security_target": false,
   "type": "pe",
   "segment": "other",
   "status": "closed",
   "headline": "Turn/River Capital to take SolarWinds private for ~$4.4B in cash ($18.50/share)",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/solarwinds-taken-private-in-4-4-billion-turn-river-capital-acquisition/",
-  "confidence": "high"
+  "confidence": "high",
+  "multiple": {
+   "value": 6.0,
+   "basis": "ARR",
+   "note": "$4.4B over $729.0M of total ARR, subscription and maintenance (SolarWinds)",
+   "url": "https://www.solarwinds.com/company/newsroom/press-releases/solarwinds-announces-fourth-quarter-and-full-year-2024-results"
+  },
+  "corroboration": {
+   "name": "SolarWinds announcement",
+   "url": "https://www.solarwinds.com/company/newsroom/press-releases/solarwinds-to-be-acquired-by-turn-river-capital"
+  }
  },
  {
   "date": "2025-01-29",
@@ -771,6 +996,7 @@
   "acquirer": "Wiz",
   "target": "Dazz",
   "value_usd_m": 450,
+  "value_basis": "reported",
   "type": "strategic",
   "segment": "cloud_security",
   "status": "closed",
@@ -784,6 +1010,7 @@
   "acquirer": "CrowdStrike",
   "target": "Adaptive Shield",
   "value_usd_m": 300,
+  "value_basis": "reported",
   "type": "strategic",
   "segment": "cloud_security",
   "status": "announced",
@@ -809,14 +1036,24 @@
   "date": "2024-09-12",
   "acquirer": "Mastercard",
   "target": "Recorded Future",
-  "value_usd_m": 2600,
+  "value_usd_m": 2650,
   "type": "strategic",
   "segment": "threat_intel",
   "status": "closed",
-  "headline": "Mastercard to acquire threat intelligence firm Recorded Future for $2.6B from Insight Partners",
+  "headline": "Mastercard to acquire threat intelligence firm Recorded Future for $2.65B from Insight Partners",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/mastercard-to-acquire-threat-intelligence-firm-recorded-future-for-2-6-billion/",
-  "confidence": "high"
+  "confidence": "high",
+  "multiple": {
+   "value": 8.8,
+   "basis": "revenue",
+   "note": "About 9x: $2.65B over about $300M of annual revenue (Payments Dive)",
+   "url": "https://www.paymentsdive.com/news/mastercard-recorded-future-acquisition-cybersecurity-banking-card-payments/726914/"
+  },
+  "corroboration": {
+   "name": "Mastercard announcement",
+   "url": "https://www.recordedfuture.com/newsroom/press-releases/mastercard-to-acquire-recorded-future"
+  }
  },
  {
   "date": "2024-08-07",
@@ -855,7 +1092,11 @@
   "headline": "Hg to acquire audit, compliance and risk management software firm AuditBoard for over $3B",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/private-equity-firm-hg-acquires-auditboard-for-3-billion/",
-  "confidence": "medium"
+  "confidence": "medium",
+  "corroboration": {
+   "name": "Hg announcement",
+   "url": "https://www.hgcapital.com/insights/auditboard-agrees-to-be-acquired-by-hg"
+  }
  },
  {
   "date": "2024-05-20",
@@ -868,20 +1109,37 @@
   "headline": "CyberArk to acquire machine identity firm Venafi from Thoma Bravo for ~$1.54B ($1B cash, $540M stock)",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/cyberark-to-acquire-machine-identity-firm-venafi-for-1-54-billion/",
-  "confidence": "high"
+  "confidence": "high",
+  "multiple": {
+   "value": 10.3,
+   "basis": "ARR",
+   "note": "$1.54B over about $150M of ARR that CyberArk expected the deal to add (CRN)",
+   "url": "https://www.crn.com/news/security/2024/cyberark-to-acquire-machine-identity-firm-venafi-for-1-54b"
+  },
+  "corroboration": {
+   "name": "CyberArk announcement",
+   "url": "https://www.thomabravo.com/press-releases/cyberark-completes-acquisition-of-machine-identity-management-leader-venafi"
+  }
  },
  {
   "date": "2024-05-15",
   "acquirer": "Palo Alto Networks",
   "target": "IBM QRadar SaaS assets",
   "value_usd_m": 500,
+  "value_basis": "reported",
   "type": "strategic",
   "segment": "siem_analytics",
   "status": "closed",
   "headline": "Palo Alto Networks to acquire IBM's QRadar SaaS assets for $500M, migrating customers to Cortex XSIAM; closed September 2024",
   "source_name": "CRN",
   "source_url": "https://www.crn.com/news/security/2025/palo-alto-networks-seeing-very-large-wins-after-ibm-qradar-deal-ceo-nikesh-arora",
-  "confidence": "medium"
+  "confidence": "medium",
+  "multiple": {
+   "value": 5.0,
+   "basis": "revenue",
+   "note": "$500M over about $100M of 2023 revenue (Cybersecurity Dive, citing Palo Alto Networks' CFO)",
+   "url": "https://www.cybersecuritydive.com/news/palo-alto-networks-platform-consolidation/716725/"
+  }
  },
  {
   "date": "2024-05-15",
@@ -907,7 +1165,11 @@
   "headline": "Wiz raises $1B at a $12B valuation led by Andreessen Horowitz, Lightspeed and Thrive Capital",
   "source_name": "Wiz",
   "source_url": "https://www.wiz.io/blog/celebrating-our-1-billion-funding-round-and-12-billion-valuation",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "Calcalist",
+   "url": "https://www.calcalistech.com/ctechnews/article/rjs3pupf0"
+  }
  },
  {
   "date": "2024-05-07",
@@ -927,26 +1189,43 @@
   "acquirer": "Clearlake Capital and Francisco Partners",
   "target": "Synopsys Software Integrity Group (Black Duck)",
   "value_usd_m": 2100,
+  "value_basis": "up-to",
+  "value_note": "A maximum; part of the consideration is contingent.",
   "type": "pe",
   "segment": "appsec",
   "status": "closed",
   "headline": "Synopsys sells its Software Integrity appsec testing unit to Clearlake and Francisco Partners for up to $2.1B",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/synopsys-sells-software-integrity-business-in-2-1-billion-deal/",
-  "confidence": "high"
+  "confidence": "high",
+  "multiple": {
+   "value": 4.0,
+   "basis": "revenue",
+   "note": "Up to $2.1B over $524M of fiscal 2023 revenue (TechTarget)",
+   "url": "https://www.techtarget.com/news/3-reasons-Synopsys-is-selling-its-app-security-business/837189/"
+  },
+  "corroboration": {
+   "name": "Clearlake and Francisco Partners announcement",
+   "url": "https://www.franciscopartners.com/media/clearlake-and-francisco-partners-complete-acquisition-of-black-duck-software-formerly-known-as-synopsys-software-integrity-group"
+  }
  },
  {
   "date": "2024-05-06",
   "acquirer": "Permira",
   "target": "BioCatch",
-  "value_usd_m": 1300,
+  "value_usd_m": null,
   "type": "pe",
   "segment": "fraud_digital_trust",
   "status": "closed",
   "headline": "Permira acquires majority stake in fraud detection firm BioCatch at a $1.3B enterprise valuation; sold to Visa in 2026",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/permira-to-acquire-majority-stake-in-biocatch-at-1-3-billion-valuation/",
-  "confidence": "high"
+  "confidence": "high",
+  "value_note": "The $1.3B is the valuation placed on BioCatch by Permira's majority investment; what Permira paid for its stake was not disclosed.",
+  "corroboration": {
+   "name": "BioCatch announcement",
+   "url": "https://www.biocatch.com/press-release/permira-acquire-majority-position-biocatch-1-3bn-valuation"
+  }
  },
  {
   "date": "2024-04-26",
@@ -959,7 +1238,11 @@
   "headline": "Thoma Bravo to take UK cybersecurity AI firm Darktrace private for ~$5.32B in cash",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/darktrace-to-be-taken-private-in-5-3-billion-sale-to-thoma-bravo/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "Darktrace announcement",
+   "url": "https://www.darktrace.com/news/darktrace-announces-formal-completion-of-its-acquisition-by-thoma-bravo"
+  }
  },
  {
   "date": "2024-04-25",
@@ -979,19 +1262,25 @@
   "acquirer": "IBM",
   "target": "HashiCorp",
   "value_usd_m": 6400,
+  "security_target": false,
   "type": "strategic",
   "segment": "privileged_access",
   "status": "closed",
   "headline": "IBM to acquire HashiCorp (Vault secrets management, Terraform) for $6.4B ($35/share)",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/ibm-acquiring-hashicorp-for-6-4-billion/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "IBM announcement",
+   "url": "https://newsroom.ibm.com/2024-04-24-IBM-to-Acquire-HashiCorp-Inc-Creating-a-Comprehensive-End-to-End-Hybrid-Cloud-Platform"
+  }
  },
  {
   "date": "2024-03-14",
   "acquirer": "Zscaler",
   "target": "Avalor",
   "value_usd_m": 350,
+  "value_basis": "reported",
   "type": "strategic",
   "segment": "exposure_mgmt",
   "status": "closed",
@@ -1031,6 +1320,7 @@
   "acquirer": "Armis",
   "target": "OTORIO",
   "value_usd_m": 120,
+  "value_basis": "reported",
   "type": "strategic",
   "segment": "ot_iot",
   "status": "closed",
@@ -1057,6 +1347,8 @@
   "acquirer": "Varonis",
   "target": "SlashNext",
   "value_usd_m": 150,
+  "value_basis": "up-to",
+  "value_note": "A maximum; part of the consideration is contingent.",
   "type": "strategic",
   "segment": "email_collab",
   "status": "closed",
@@ -1115,7 +1407,11 @@
   "headline": "Spin.AI acquires SaaS data access governance and DLP firm DoControl; terms undisclosed",
   "source_name": "Spin.AI",
   "source_url": "https://spin.ai/news/spin-ai-acquires-docontrol-saas-ai-security/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "DoControl blog",
+   "url": "https://www.docontrol.io/blog/docontrol-joins-spin-ai"
+  }
  },
  {
   "date": "2026-06-18",
@@ -1128,7 +1424,11 @@
   "headline": "Dragos to acquire firmware security firm NetRise in Accenture's ~$4.175B OT deal; closed 21 September 2026",
   "source_name": "Dragos",
   "source_url": "https://www.dragos.com/resources/press-release/dragos-ot-cybersecurity-with-accenture",
-  "confidence": "medium"
+  "confidence": "medium",
+  "corroboration": {
+   "name": "Accenture announcement",
+   "url": "https://newsroom.accenture.com/news/2026/accenture-to-strengthen-critical-infrastructure-defense-with-end-to-end-cybersecurity-platform-in-age-of-ai-driven-cyber-threats-and-geopolitical-risk"
+  }
  },
  {
   "date": "2026-06-18",
@@ -1141,7 +1441,11 @@
   "headline": "Dragos to acquire asset intelligence firm runZero in Accenture's ~$4.175B OT deal; closed 21 September 2026",
   "source_name": "Dragos",
   "source_url": "https://www.dragos.com/resources/press-release/dragos-ot-cybersecurity-with-accenture",
-  "confidence": "medium"
+  "confidence": "medium",
+  "corroboration": {
+   "name": "Accenture announcement",
+   "url": "https://newsroom.accenture.com/news/2026/accenture-to-strengthen-critical-infrastructure-defense-with-end-to-end-cybersecurity-platform-in-age-of-ai-driven-cyber-threats-and-geopolitical-risk"
+  }
  },
  {
   "date": "2026-01-27",
@@ -1167,20 +1471,29 @@
   "headline": "Databricks to acquire SIEM and AI SOC startup Panther Labs; terms undisclosed; now part of Databricks",
   "source_name": "Databricks",
   "source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-agrees-acquire-panther-further-establishing-security",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "Databricks announcement",
+   "url": "https://www.databricks.com/blog/databricks-completes-acquisition-panther-accelerating-security-lakehouse-era"
+  }
  },
  {
   "date": "2024-01-09",
   "acquirer": "Hewlett Packard Enterprise",
   "target": "Juniper Networks",
   "value_usd_m": 14000,
+  "security_target": false,
   "type": "strategic",
   "segment": "network_sase",
   "status": "closed",
   "headline": "HPE to acquire networking vendor Juniper Networks for ~$14B in cash; closed 2 July 2025",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/hewlett-packard-enterprise-to-acquire-juniper-networks-for-14-billion/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2024/01/09/hpe-to-acquire-juniper-networks-for-14-billion.html"
+  }
  },
  {
   "date": "2025-07-21",
@@ -1219,13 +1532,20 @@
   "headline": "Haveli Investments to take external cybersecurity firm ZeroFox private for ~$350M in cash; closed 13 May 2024",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/zerofox-to-be-taken-private-in-350-million-deal/",
-  "confidence": "high"
+  "confidence": "high",
+  "multiple": {
+   "value": 1.9,
+   "basis": "ARR",
+   "note": "About $350M over $188.4M of ARR for the year to January 2024 (ZeroFox results summary)",
+   "url": "https://finance.yahoo.com/news/zerofox-holdings-inc-zfox-reports-133135846.html"
+  }
  },
  {
   "date": "2024-04-10",
   "acquirer": "Wiz",
   "target": "Gem Security",
   "value_usd_m": 350,
+  "value_basis": "reported",
   "type": "strategic",
   "segment": "cloud_security",
   "status": "closed",
@@ -1304,6 +1624,8 @@
   "acquirer": "Palo Alto Networks",
   "target": "Tamnoon",
   "value_usd_m": 70,
+  "value_basis": "reported",
+  "value_note": "Approximately $70M, as reported by Calcalist.",
   "type": "strategic",
   "segment": "cloud_security",
   "status": "closed",
@@ -1343,6 +1665,8 @@
   "acquirer": "Salesforce",
   "target": "Noma Security",
   "value_usd_m": 1700,
+  "value_basis": "up-to",
+  "value_note": "Reported at $1.6-1.7B for a deal that is not signed; counted in no total.",
   "type": "strategic",
   "segment": "ai_security",
   "status": "talks",
@@ -1362,6 +1686,10 @@
   "headline": "Cisco acquires stealth AI security operations startup Crimson Ray; team joins Splunk; terms undisclosed",
   "source_name": "Dealroom",
   "source_url": "https://dealroom.co/news/181240-cisco-buys-stealth-ai-security-startup-crimson-ray-in-fourth-2026-deal/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "CRN",
+   "url": "https://www.crn.com/news/networking/2026/cisco-quietly-acquires-ai-security-startup-crimson-ray-in-fourth-deal-of-2026"
+  }
  }
 ]
