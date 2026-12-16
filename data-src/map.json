@@ -1,0 +1,2373 @@
+{
+ "segments": [
+  {
+   "id": "identity",
+   "name": "Identity & Access Management",
+   "short_name": "Identity & Access",
+   "layer": "identity_access",
+   "summary": "Identity and access management: workforce and customer SSO, MFA, identity governance, identity security and ITDR for human and non-human identities."
+  },
+  {
+   "id": "privileged_access",
+   "name": "Privileged Access & Secrets Management",
+   "short_name": "Privileged Access",
+   "layer": "identity_access",
+   "summary": "Privileged access management, secrets management, machine identity and certificate lifecycle, and non-human identity security for workloads and AI agents."
+  },
+  {
+   "id": "cloud_security",
+   "name": "Cloud Security (CNAPP)",
+   "short_name": "Cloud Security",
+   "layer": "software_cloud",
+   "summary": "Cloud-native application protection: CNAPP and CSPM, container and Kubernetes security, cloud detection and response, and SaaS security posture."
+  },
+  {
+   "id": "appsec",
+   "name": "Application Security & Posture Management",
+   "short_name": "AppSec",
+   "layer": "software_cloud",
+   "summary": "Application security testing (SAST, DAST, SCA), API security, WAF, and application security posture management across web apps, APIs and AI-written code."
+  },
+  {
+   "id": "supply_chain",
+   "name": "Software Supply Chain Security",
+   "short_name": "Software Supply Chain",
+   "layer": "software_cloud",
+   "summary": "Software supply chain security: open-source and dependency risk, SBOM, artifact and code integrity, secrets in code, and CI/CD pipeline protection."
+  },
+  {
+   "id": "network_sase",
+   "name": "Network Security & SASE",
+   "short_name": "Network & SASE",
+   "layer": "software_cloud",
+   "summary": "Network security and secure access service edge: firewalls, secure web gateways, ZTNA, SD-WAN, SSE and zero-trust networking for branches and remote users."
+  },
+  {
+   "id": "ot_iot",
+   "name": "OT / IoT Security",
+   "short_name": "OT / IoT Security",
+   "layer": "software_cloud",
+   "summary": "Operational technology, industrial control and IoT security: asset visibility, OT monitoring, segmentation and zero trust for critical infrastructure and devices."
+  },
+  {
+   "id": "exposure_mgmt",
+   "name": "Vulnerability & Exposure Management",
+   "short_name": "Exposure Mgmt",
+   "layer": "exposure_defense",
+   "summary": "Scanner-based vulnerability management plus exposure validation, prioritization, attack surface and remediation orchestration platforms."
+  },
+  {
+   "id": "threat_intel",
+   "name": "Threat Intelligence",
+   "short_name": "Threat Intel",
+   "layer": "exposure_defense",
+   "summary": "Threat intelligence platforms, dark web and external risk monitoring, and adversary/infrastructure intel providers."
+  },
+  {
+   "id": "detection_response",
+   "name": "Endpoint Detection & Response (EDR/XDR)",
+   "short_name": "EDR / XDR",
+   "layer": "exposure_defense",
+   "summary": "Endpoint protection, EDR and XDR platforms for detecting, investigating and responding to threats across endpoints and beyond."
+  },
+  {
+   "id": "siem_analytics",
+   "name": "SIEM, Security Analytics & SOAR",
+   "short_name": "SIEM & SOAR",
+   "layer": "exposure_defense",
+   "summary": "SIEM, security analytics, log and telemetry pipelines, and SOAR/automation platforms for the security operations center."
+  },
+  {
+   "id": "data_security",
+   "name": "Data Security & Privacy",
+   "short_name": "Data Security",
+   "layer": "data_trust",
+   "summary": "Data discovery, classification, DSPM, privacy management, encryption, tokenization and data access governance across cloud and AI data stores."
+  },
+  {
+   "id": "email_collab",
+   "name": "Email & Collaboration Security",
+   "short_name": "Email & SaaS Security",
+   "layer": "data_trust",
+   "summary": "Email security (gateways, integrated cloud email security) and SaaS/collaboration application security for Microsoft 365, Google Workspace and Slack."
+  },
+  {
+   "id": "grc",
+   "name": "Governance, Risk & Compliance",
+   "short_name": "GRC",
+   "layer": "data_trust",
+   "summary": "GRC platforms, integrated risk management, compliance automation, third-party risk, audit and policy management."
+  },
+  {
+   "id": "fraud_digital_trust",
+   "name": "Fraud, Bot & Digital Trust",
+   "short_name": "Fraud & Bot Defense",
+   "layer": "data_trust",
+   "summary": "Account takeover and payment fraud prevention, behavioral biometrics, bot management and account abuse defense."
+  },
+  {
+   "id": "ai_security",
+   "name": "AI Security",
+   "short_name": "AI Security",
+   "layer": "data_trust",
+   "summary": "AI/ML model and LLM security: red teaming, guardrails, AI-SPM, prompt injection defense and AI governance tooling."
+  },
+  {
+   "id": "services",
+   "name": "Security Services (MSSP / MDR / IR)",
+   "short_name": "Security Services",
+   "layer": "services",
+   "summary": "Managed security services, managed detection and response, and incident response and offensive security testing providers."
+  },
+  {
+   "id": "other",
+   "name": "Cross-platform & Other",
+   "short_name": "Cross-platform",
+   "layer": "services",
+   "summary": "Large platform conglomerates whose security business spans several segments, plus cross-segment outliers."
+  }
+ ],
+ "vendors": [
+  {
+   "name": "Astrix Security",
+   "segment": "identity",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "Cisco",
+   "owner_year": 2026,
+   "source_url": "https://blogs.cisco.com/news/cisco-announces-intent-to-acquire-astrix-security"
+  },
+  {
+   "name": "AuthMind",
+   "segment": "identity",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "IBM",
+   "owner_year": 2026,
+   "source_url": "https://newsroom.ibm.com/blog-ibm-advances-agent-identity-security-with-new-vault-capabilities"
+  },
+  {
+   "name": "Identity Automation",
+   "segment": "identity",
+   "hq": null,
+   "status": "pending",
+   "owner": "Jamf",
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/jamf-to-acquire-identity-automation-for-215-million/"
+  },
+  {
+   "name": "JumpCloud",
+   "segment": "identity",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://siliconangle.com/2021/09/13/cloud-directory-service-jumpcloud-raises-159m-late-stage-round-taking-value-2-56b/"
+  },
+  {
+   "name": "Oasis Security",
+   "segment": "identity",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "Cyera",
+   "owner_year": 2026,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/cyera-completes-acquisition-oasis-security-120000606.html"
+  },
+  {
+   "name": "Okta",
+   "segment": "identity",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/okta-announces-third-quarter-fiscal-210100811.html"
+  },
+  {
+   "name": "Omada Identity",
+   "segment": "identity",
+   "hq": "Denmark",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.omadaidentity.com/"
+  },
+  {
+   "name": "One Identity",
+   "segment": "identity",
+   "hq": "Ireland",
+   "status": "pe-owned",
+   "owner": "Clearlake Capital",
+   "owner_year": 2021,
+   "source_url": "https://www.itpro.com/business/business-strategy/one-identity-spins-out-as-independent-company-relocates-global-hq-to-ireland"
+  },
+  {
+   "name": "Permiso Security",
+   "segment": "identity",
+   "hq": null,
+   "status": "pending",
+   "owner": "Okta",
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2026/07/30/okta-buys-ai-security-startup-permiso-source-says-for-about-200m/"
+  },
+  {
+   "name": "Ping Identity",
+   "segment": "identity",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Thoma Bravo",
+   "owner_year": 2022,
+   "source_url": "https://www.biometricupdate.com/202510/ping-identity-to-save-millions-in-interest-from-thoma-bravo-refinancing-debt"
+  },
+  {
+   "name": "SailPoint",
+   "segment": "identity",
+   "hq": null,
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.securityinfowatch.com/industry-news/article/55267853/sailpoint-prices-upsized-ipo-at-23-per-share-begins-trading-on-nasdaq-under-sail"
+  },
+  {
+   "name": "Saviynt",
+   "segment": "identity",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.prnewswire.com/news-releases/saviynt-raises-700m-at-approximately-3b-valuation-in-kkr-led-round-to-establish-identity-security-as-the-foundation-for-the-ai-era-302636194.html"
+  },
+  {
+   "name": "SGNL",
+   "segment": "identity",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "CrowdStrike",
+   "owner_year": 2026,
+   "source_url": "https://www.sgnl.ai/"
+  },
+  {
+   "name": "Silverfort",
+   "segment": "identity",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.prnewswire.com/news-releases/silverfort-raises-116m-to-deliver-a-unified-layer-of-identity-security-across-all-enterprise-resources-including-previously-unprotectable-ones-302039634.html"
+  },
+  {
+   "name": "Veza",
+   "segment": "identity",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "ServiceNow",
+   "owner_year": 2026,
+   "source_url": "https://siliconangle.com/2026/08/04/servicenow-debuts-six-autonomous-security-products-built-armis-veza/"
+  },
+  {
+   "name": "WideField Security",
+   "segment": "identity",
+   "hq": null,
+   "status": "pending",
+   "owner": "Cisco",
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/cisco-to-acquire-widefield-security-to-boost-splunks-agentic-soc/"
+  },
+  {
+   "name": "Yubico",
+   "segment": "identity",
+   "hq": "Sweden",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://investors.yubico.com/en/"
+  },
+  {
+   "name": "Zilla Security",
+   "segment": "identity",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "CyberArk",
+   "owner_year": 2025,
+   "source_url": "https://cyberscoop.com/cyberark-zilla-security-acquisition/"
+  },
+  {
+   "name": "1Password",
+   "segment": "privileged_access",
+   "hq": "Canada",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.crn.com/news/security/2026/1password-ceo-on-ai-agent-security-push-with-partners-ipo-considerations"
+  },
+  {
+   "name": "Akeyless",
+   "segment": "privileged_access",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.calcalistech.com/ctechnews/article/bjr8ob2gxl"
+  },
+  {
+   "name": "Apono",
+   "segment": "privileged_access",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "1Password",
+   "owner_year": 2026,
+   "source_url": "https://www.securityweek.com/1password-acquires-apono-in-reported-250m-300m-deal/"
+  },
+  {
+   "name": "AppViewX",
+   "segment": "privileged_access",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Haveli Investments",
+   "owner_year": 2025,
+   "source_url": "https://www.privateequityinternational.com/haveli-investments-picks-up-software-firm-appviewx/"
+  },
+  {
+   "name": "BeyondTrust",
+   "segment": "privileged_access",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Francisco Partners",
+   "owner_year": 2018,
+   "source_url": "https://privateequitywire.com/news/francisco-partners-weighs-multi-billion-dollar-sale-of-cybersecurity-firm-beyondtrust"
+  },
+  {
+   "name": "CyberArk",
+   "segment": "privileged_access",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "Palo Alto Networks",
+   "owner_year": 2026,
+   "source_url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-cyberark-to-secure-the-ai-era"
+  },
+  {
+   "name": "Delinea",
+   "segment": "privileged_access",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "TPG",
+   "owner_year": 2021,
+   "source_url": "https://siliconangle.com/2022/02/01/tpg-changes-thycoticcentrifys-name-delinea/"
+  },
+  {
+   "name": "Entro Security",
+   "segment": "privileged_access",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "SailPoint",
+   "owner_year": 2026,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/sailpoint-completes-acquisition-entro-security-130000539.html"
+  },
+  {
+   "name": "Fortra",
+   "segment": "privileged_access",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Harvest Partners & TA Associates",
+   "owner_year": 2019,
+   "source_url": "https://www.fortra.com/about/newsroom/helpsystems-robust-growth-draws-new-investment-harvest-partners-scf-lp"
+  },
+  {
+   "name": "HashiCorp",
+   "segment": "privileged_access",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "IBM",
+   "owner_year": 2025,
+   "source_url": "https://newsroom.ibm.com/2025-02-27-IBM-Completes-Acquisition-of-HashiCorp,-Creates-Comprehensive,-End-to-End-Hybrid-Cloud-Platform"
+  },
+  {
+   "name": "Keyfactor",
+   "segment": "privileged_access",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.prnewswire.com/news-releases/keyfactor-announces-1b-strategic-growth-investment-led-by-summit-partners-to-expand-leadership-in-securing-the-ai-and-post-quantum-enterprise-302818036.html"
+  },
+  {
+   "name": "Semperis",
+   "segment": "privileged_access",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.crn.com/news/security/security-vendor-semperis-lands-200m-funding-round-led-by-kkr"
+  },
+  {
+   "name": "Venafi",
+   "segment": "privileged_access",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "CyberArk",
+   "owner_year": 2024,
+   "source_url": "https://www.securityinfowatch.com/cybersecurity/press-release/55172953/cyberark-cyberark-completes-venafi-acquisition"
+  },
+  {
+   "name": "WALLIX",
+   "segment": "privileged_access",
+   "hq": "France",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.wallix.com/en/investors/"
+  },
+  {
+   "name": "Adaptive Shield",
+   "segment": "cloud_security",
+   "hq": "Israel",
+   "status": "pending",
+   "owner": "CrowdStrike",
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/crowdstrike-to-acquire-adaptive-shield-in-reported-300-million-deal/"
+  },
+  {
+   "name": "Aqua Security",
+   "segment": "cloud_security",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2024/01/03/cloud-native-cybersecurity-startup-aqua-security-raises-60m-and-remains-a-unicorn/"
+  },
+  {
+   "name": "Datadog",
+   "segment": "cloud_security",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/datadog-nasdaq-ddog-exceeds-q3-120650057.html"
+  },
+  {
+   "name": "Dazz",
+   "segment": "cloud_security",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "Wiz",
+   "owner_year": 2024,
+   "source_url": "https://www.dazz.io/"
+  },
+  {
+   "name": "Gem Security",
+   "segment": "cloud_security",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "Wiz",
+   "owner_year": 2024,
+   "source_url": "https://www.calcalistech.com/ctechnews/article/bjbiulexr"
+  },
+  {
+   "name": "Kubescape (ARMO)",
+   "segment": "cloud_security",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2022/04/27/armo-raises-30m-to-build-an-end-to-end-open-source-kubernetes-security-platform/"
+  },
+  {
+   "name": "Lacework",
+   "segment": "cloud_security",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Fortinet",
+   "owner_year": 2024,
+   "source_url": "https://www.crn.com/news/security/2024/fortinet-completes-acquisition-of-former-cloud-security-unicorn-lacework"
+  },
+  {
+   "name": "Orca Security",
+   "segment": "cloud_security",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/cloud-security-company-orca-raises-550-million-extended-series-c-round/"
+  },
+  {
+   "name": "Sysdig",
+   "segment": "cloud_security",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://news.crunchbase.com/venture/sisdig-permira-cloud-container-security-funding/"
+  },
+  {
+   "name": "Tamnoon",
+   "segment": "cloud_security",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Palo Alto Networks",
+   "owner_year": 2026,
+   "source_url": "https://www.calcalistech.com/ctechnews/article/z6pk5lem2"
+  },
+  {
+   "name": "Trend Micro",
+   "segment": "cloud_security",
+   "hq": "Japan",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.trendmicro.com/en_us/about/investor-relations"
+  },
+  {
+   "name": "Upwind",
+   "segment": "cloud_security",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2026/10/28/upwind-raises-400m-after-walking-away-from-datadog-acquisition-offer/"
+  },
+  {
+   "name": "Wiz",
+   "segment": "cloud_security",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Google",
+   "owner_year": 2026,
+   "source_url": "https://www.securityweek.com/google-to-acquire-cloud-security-giant-wiz-for-32-billion-in-cash/"
+  },
+  {
+   "name": "Aikido Security",
+   "segment": "appsec",
+   "hq": "Belgium",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/"
+  },
+  {
+   "name": "Akamai",
+   "segment": "appsec",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://investingnews.com/akamai-reports-third-quarter-2026-financial-results/"
+  },
+  {
+   "name": "Apiiro",
+   "segment": "appsec",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.crn.com/news/security/apiiro-raises-100m-after-palo-alto-networks-reportedly-ends-takeover-talks"
+  },
+  {
+   "name": "Black Duck",
+   "segment": "appsec",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Clearlake & Francisco Partners",
+   "owner_year": 2024,
+   "source_url": "https://www.prnewswire.com/news-releases/clearlake-and-francisco-partners-complete-acquisition-of-black-duck-software-formerly-known-as-synopsys-software-integrity-group-302264926.html"
+  },
+  {
+   "name": "Checkmarx",
+   "segment": "appsec",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Hellman & Friedman",
+   "owner_year": 2020,
+   "source_url": "https://www.privateequityinternational.com/pe-backed-checkmarx-acquires-tech-company-tromzo/"
+  },
+  {
+   "name": "Contrast Security",
+   "segment": "appsec",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://siliconangle.com/2021/11/09/appsec-startup-contrast-security-raises-150m-1b-valuation/"
+  },
+  {
+   "name": "F5",
+   "segment": "appsec",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/f5-900-million-zenity-deal-162729243.html"
+  },
+  {
+   "name": "GitLab",
+   "segment": "appsec",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/gitlab-reports-third-quarter-fiscal-210500415.html"
+  },
+  {
+   "name": "Imperva",
+   "segment": "appsec",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Thales",
+   "owner_year": 2023,
+   "source_url": "https://www.prnewswire.com/news-releases/thoma-bravo-completes-sale-of-imperva-to-thales-302003992.html"
+  },
+  {
+   "name": "Invicti Security",
+   "segment": "appsec",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.summitpartners.com/news/invicti-security-announces-625-million-growth-investment-led-by-summit-partners"
+  },
+  {
+   "name": "Koi",
+   "segment": "appsec",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Palo Alto Networks",
+   "owner_year": 2026,
+   "source_url": "https://www.securityweek.com/palo-alto-networks-to-acquire-koi-in-reported-400-million-transaction/"
+  },
+  {
+   "name": "Noname Security",
+   "segment": "appsec",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "Akamai",
+   "owner_year": 2024,
+   "source_url": "https://www.nonamesecurity.com/"
+  },
+  {
+   "name": "Snyk",
+   "segment": "appsec",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.calcalistech.com/ctechnews/article/s11opqo00zx"
+  },
+  {
+   "name": "Sonar",
+   "segment": "appsec",
+   "hq": "Switzerland",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://siliconangle.com/2026/05/21/ai-code-quality-startup-sonar-buys-ai-code-review-startup-gitar/"
+  },
+  {
+   "name": "Veracode",
+   "segment": "appsec",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "TA Associates",
+   "owner_year": 2022,
+   "source_url": "https://fintech.global/2022/03/16/ta-associates-acquires-majority-stake-in-app-security-platform-veracode/"
+  },
+  {
+   "name": "Chainguard",
+   "segment": "supply_chain",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://cryptobriefing.com/chainguard-raises-800m-open-source-security/"
+  },
+  {
+   "name": "CloudBees",
+   "segment": "supply_chain",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://futurumgroup.com/insights/cloudbees-bets-on-governed-ai-delivery-with-veteran-cto-hire/"
+  },
+  {
+   "name": "Docker",
+   "segment": "supply_chain",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.techtarget.com/news/Docker-Inc-CEO-swap-has-analysts-anticipating-a-sale/858169/"
+  },
+  {
+   "name": "Finite State",
+   "segment": "supply_chain",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/finite-state-raises-27-million-to-secure-software-and-firmware-in-connected-devices/"
+  },
+  {
+   "name": "GitGuardian",
+   "segment": "supply_chain",
+   "hq": "France",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://blog.gitguardian.com/series-c-pr/"
+  },
+  {
+   "name": "Harness",
+   "segment": "supply_chain",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.prnewswire.com/news-releases/harness-and-traceable-complete-merger-creating-worlds-most-advanced-ai-native-devsecops-platform-302392412.html"
+  },
+  {
+   "name": "JFrog",
+   "segment": "supply_chain",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/jfrog-frog-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Legit Security",
+   "segment": "supply_chain",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.helpnetsecurity.com/2026/06/17/legit-security-remediation-agents/"
+  },
+  {
+   "name": "Manifest",
+   "segment": "supply_chain",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/manifest-joins-chainguards-athena-coalition-171500141.html"
+  },
+  {
+   "name": "ReversingLabs",
+   "segment": "supply_chain",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.reversinglabs.com/press-releases/reversinglabs-spectra-assure-wins-2026-top-infosec-innovator-award-for-cutting-edge-software-supply-chain-security"
+  },
+  {
+   "name": "Socket",
+   "segment": "supply_chain",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/socket-raises-60-million-at-1-billion-valuation/"
+  },
+  {
+   "name": "Sonatype",
+   "segment": "supply_chain",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Vista Equity Partners",
+   "owner_year": 2019,
+   "source_url": "https://pulse2.com/vista-equity-partners-sonatype/"
+  },
+  {
+   "name": "Aryaka",
+   "segment": "network_sase",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Megaport",
+   "owner_year": 2026,
+   "source_url": "https://www.sdxcentral.com/news/megaport-targets-enterprise-edge-as-84m-aryaka-deal-closes/"
+  },
+  {
+   "name": "Barracuda",
+   "segment": "network_sase",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "KKR",
+   "owner_year": 2022,
+   "source_url": "https://www.thefastmode.com/solution-vendors-m-a/27023-kkr-completes-acquisition-of-cloud-first-security-vendor-barracuda"
+  },
+  {
+   "name": "Cato Networks",
+   "segment": "network_sase",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.calcalistech.com/ctechnews/article/b1bqq6nrfg"
+  },
+  {
+   "name": "Check Point Software",
+   "segment": "network_sase",
+   "hq": "Israel",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/"
+  },
+  {
+   "name": "Cisco",
+   "segment": "network_sase",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m08/cisco-reports-fourth-quarter-earnings.html"
+  },
+  {
+   "name": "Cloudflare",
+   "segment": "network_sase",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-announces-date-third-quarter-201500479.html"
+  },
+  {
+   "name": "EfficientIP",
+   "segment": "network_sase",
+   "hq": null,
+   "status": "pe-owned",
+   "owner": "Francisco Partners",
+   "owner_year": 2026,
+   "source_url": "https://efficientip.com/resources/francisco-partners-acquires-efficientip/"
+  },
+  {
+   "name": "Elisity",
+   "segment": "network_sase",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "IonQ",
+   "owner_year": 2026,
+   "source_url": "https://www.ionq.com/news/ionq-completes-acquisition-of-elisity-extending-quantum-security-for-enterprises-and-government"
+  },
+  {
+   "name": "Forcepoint",
+   "segment": "network_sase",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Francisco Partners",
+   "owner_year": 2021,
+   "source_url": "https://www.prnewswire.com/news-releases/francisco-partners-completes-acquisition-of-forcepoint-301204835.html"
+  },
+  {
+   "name": "Fortinet",
+   "segment": "network_sase",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/articles/fortinet-reports-strong-third-quarter-200500343.html"
+  },
+  {
+   "name": "Juniper Networks",
+   "segment": "network_sase",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Hewlett Packard Enterprise",
+   "owner_year": 2025,
+   "source_url": "https://www.crn.com/news/networking/2025/hpe-completes-13-4b-juniper-networks-acquisition-ceo-antonio-neri-calls-it-start-of-a-new-era"
+  },
+  {
+   "name": "LayerX",
+   "segment": "network_sase",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Akamai",
+   "owner_year": 2026,
+   "source_url": "https://www.securityweek.com/akamai-to-acquire-ai-and-browser-security-firm-layerx-for-205-million/"
+  },
+  {
+   "name": "Netskope",
+   "segment": "network_sase",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://seekingalpha.com/article/4934792-netskope-not-compelling-yet"
+  },
+  {
+   "name": "Palo Alto Networks",
+   "segment": "network_sase",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-reports-fiscal-fourth-quarter-and-fiscal-year-2026-financial-results"
+  },
+  {
+   "name": "Seraphic Security",
+   "segment": "network_sase",
+   "hq": null,
+   "status": "pending",
+   "owner": "CrowdStrike",
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/crowdstrike-to-acquire-browser-security-firm-seraphic-for-420-million/"
+  },
+  {
+   "name": "SquareX",
+   "segment": "network_sase",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Zscaler",
+   "owner_year": 2026,
+   "source_url": "https://www.securityweek.com/zscaler-acquires-browser-security-firm-squarex/"
+  },
+  {
+   "name": "Versa Networks",
+   "segment": "network_sase",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.helpnetsecurity.com/2026/05/22/versa-extends-zero-trust-principles-to-ai-agents-and-mcp-workflows/"
+  },
+  {
+   "name": "Zscaler",
+   "segment": "network_sase",
+   "hq": "United States",
+   "status": "pending",
+   "owner": "CrowdStrike",
+   "owner_year": null,
+   "source_url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html"
+  },
+  {
+   "name": "Armis",
+   "segment": "ot_iot",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "ServiceNow",
+   "owner_year": 2026,
+   "source_url": "https://finance.yahoo.com/sectors/technology/articles/servicenow-completes-armis-acquisition-closing-201000676.html"
+  },
+  {
+   "name": "Asimily",
+   "segment": "ot_iot",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://memorialcareinnovationfund.com/asimily-leads-all-vendors-in-best-in-klas-2026-healthcare-iot-security-report/"
+  },
+  {
+   "name": "Claroty",
+   "segment": "ot_iot",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/claroty-raises-150-million-in-series-f-funding/"
+  },
+  {
+   "name": "CyberX",
+   "segment": "ot_iot",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Microsoft",
+   "owner_year": 2020,
+   "source_url": "https://blogs.microsoft.com/blog/2020/06/22/microsoft-acquires-cyberx-to-accelerate-and-secure-customers-iot-deployments/"
+  },
+  {
+   "name": "Dragos",
+   "segment": "ot_iot",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Accenture",
+   "owner_year": 2026,
+   "source_url": "https://www.securityweek.com/accenture-to-acquire-majority-stake-in-dragos-all-of-runzero-netrise-in-4-1-billion-ot-cybersecurity-push/"
+  },
+  {
+   "name": "Forescout",
+   "segment": "ot_iot",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Advent International",
+   "owner_year": 2020,
+   "source_url": "https://cyberscoop.com/forescout-advent-international-acquisition/"
+  },
+  {
+   "name": "Mission Secure",
+   "segment": "ot_iot",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "ServiceNow",
+   "owner_year": 2024,
+   "source_url": "https://www.securityweek.com/cybersecurity-ma-roundup-49-deals-announced-in-november-2024/"
+  },
+  {
+   "name": "NetRise",
+   "segment": "ot_iot",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Dragos",
+   "owner_year": 2026,
+   "source_url": "https://www.securityweek.com/dragos-completes-netrise-and-runzero-acquisitions-following-accenture-deal/"
+  },
+  {
+   "name": "Nozomi Networks",
+   "segment": "ot_iot",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Mitsubishi Electric",
+   "owner_year": 2026,
+   "source_url": "https://www.prnewswire.com/news-releases/nozomi-networks-enters-next-phase-of-growth-as-mitsubishi-electric-completes-acquisition-302673652.html"
+  },
+  {
+   "name": "OPSWAT",
+   "segment": "ot_iot",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.prnewswire.com/news-releases/opswat-appoints-bill-carey-as-chief-financial-officer-302674368.html"
+  },
+  {
+   "name": "OTORIO",
+   "segment": "ot_iot",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "Armis",
+   "owner_year": 2025,
+   "source_url": "https://techcrunch.com/2025/03/06/armis-buys-otorio-for-120m-to-beef-up-cybersecurity-in-physical-spaces/"
+  },
+  {
+   "name": "Shift5",
+   "segment": "ot_iot",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.washingtontechnology.com/companies/2025/09/shift5-closes-75m-series-c-round/407897/"
+  },
+  {
+   "name": "Verve Industrial",
+   "segment": "ot_iot",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Rockwell Automation",
+   "owner_year": 2023,
+   "source_url": "https://www.automationworld.com/cybersecurity/article/33015269/rockwell-automation-acquires-cybersecurity-company-verve-industrial-protection"
+  },
+  {
+   "name": "Waterfall Security",
+   "segment": "ot_iot",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://waterfall-security.com/"
+  },
+  {
+   "name": "Xage Security",
+   "segment": "ot_iot",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/"
+  },
+  {
+   "name": "Avalor",
+   "segment": "exposure_mgmt",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Zscaler",
+   "owner_year": 2024,
+   "source_url": "https://www.securityweek.com/zscaler-acquires-avalor-for-350-million/"
+  },
+  {
+   "name": "Brinqa",
+   "segment": "exposure_mgmt",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://pulse2.com/brinqa-acquires-plextrac-creating-3000-customer-exposure-management-platform-used-by-25-of-fortune-500/"
+  },
+  {
+   "name": "Censys",
+   "segment": "exposure_mgmt",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://censys.com/press/censys-raises-70-million-in-strategic-funding-to-expand-its-internet-intelligence-platform/"
+  },
+  {
+   "name": "Horizon3.ai",
+   "segment": "exposure_mgmt",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2026/08/03/horizon3-hits-2-billion-valuation-with-250m-series-e-as-ai-threats-escalate/"
+  },
+  {
+   "name": "Ivanti",
+   "segment": "exposure_mgmt",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Clearlake Capital",
+   "owner_year": 2017,
+   "source_url": "https://finance.yahoo.com/news/ivanti-announces-successful-refinancing-capital-180700567.html"
+  },
+  {
+   "name": "Nucleus Security",
+   "segment": "exposure_mgmt",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/nucleus-raises-20-million-for-exposure-management/"
+  },
+  {
+   "name": "Pentera",
+   "segment": "exposure_mgmt",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2025/03/12/pentera-nabs-60m-at-a-1b-valuation-to-build-simulated-network-attacks-to-train-security-teams/"
+  },
+  {
+   "name": "Picus Security",
+   "segment": "exposure_mgmt",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2024/09/19/picus-security-founded-by-turkish-3-mathematicians-raises-45m-after-simulating-1b-cyberattacks/"
+  },
+  {
+   "name": "Qualys",
+   "segment": "exposure_mgmt",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.finanznachrichten.de/nachrichten-2026-11/70084003-qualys-inc-qualys-announces-third-quarter-2026-financial-results-008.htm"
+  },
+  {
+   "name": "Rapid7",
+   "segment": "exposure_mgmt",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/rapid7-announces-third-quarter-2026-210500245.html"
+  },
+  {
+   "name": "runZero",
+   "segment": "exposure_mgmt",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Dragos",
+   "owner_year": 2026,
+   "source_url": "https://thenextweb.com/news/dragos-netrise-runzero-acquisitions-close-accenture"
+  },
+  {
+   "name": "Tenable",
+   "segment": "exposure_mgmt",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/tenable-tenb-q3-earnings-revenues-223011337.html"
+  },
+  {
+   "name": "Vulcan Cyber",
+   "segment": "exposure_mgmt",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "Tenable",
+   "owner_year": 2025,
+   "source_url": "https://finance.yahoo.com/news/tenable-completes-acquisition-vulcan-cyber-142000557.html"
+  },
+  {
+   "name": "XM Cyber",
+   "segment": "exposure_mgmt",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "Schwarz Group",
+   "owner_year": 2021,
+   "source_url": "https://pulse2.com/crowdstrike-acquires-xm-cyber-ip-and-expands-european-sovereign-cloud-partnership-with-schwarz-digits/"
+  },
+  {
+   "name": "Cybersixgill",
+   "segment": "threat_intel",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "Bitsight",
+   "owner_year": 2024,
+   "source_url": "https://finance.yahoo.com/news/bitsight-completes-acquisition-cyber-threat-140000297.html"
+  },
+  {
+   "name": "Cyble",
+   "segment": "threat_intel",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2023/07/31/threat-intelligence-startup-cyble-lands-24m-investment/"
+  },
+  {
+   "name": "DomainTools",
+   "segment": "threat_intel",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Battery Ventures",
+   "owner_year": 2020,
+   "source_url": "https://www.agcpartners.com/transactions/agc-partners-advises-domaintools-on-its-acquisition-by-battery-ventures"
+  },
+  {
+   "name": "Filigran",
+   "segment": "threat_intel",
+   "hq": "France",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://siliconangle.com/2025/10/06/filigran-raises-58m-expand-ai-driven-threat-management-platform/"
+  },
+  {
+   "name": "Flashpoint",
+   "segment": "threat_intel",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Audax Private Equity",
+   "owner_year": 2021,
+   "source_url": "https://www.helpnetsecurity.com/2021/07/23/audax-private-equity-flashpoint/"
+  },
+  {
+   "name": "Intel 471",
+   "segment": "threat_intel",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/intel-471-names-michael-debolt-110000972.html"
+  },
+  {
+   "name": "Kela",
+   "segment": "threat_intel",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/news/kela-launches-ai-driven-digital-125900865.html"
+  },
+  {
+   "name": "Recorded Future",
+   "segment": "threat_intel",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Mastercard",
+   "owner_year": 2024,
+   "source_url": "https://cybersecurityventures.com/mastercard-goes-deeper-into-cybersecurity-with-2-65b-acquisition-of-recorded-future/"
+  },
+  {
+   "name": "SOCRadar",
+   "segment": "threat_intel",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/socradar-raises-25m-series-b-for-threat-intel-tech/"
+  },
+  {
+   "name": "ThreatConnect",
+   "segment": "threat_intel",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Dataminr",
+   "owner_year": 2025,
+   "source_url": "https://siliconangle.com/2026/03/23/dataminr-launches-dataminr-cyber-defense-agentic-ai-threatconnect-integration/"
+  },
+  {
+   "name": "ThreatQuotient",
+   "segment": "threat_intel",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Securonix",
+   "owner_year": 2025,
+   "source_url": "https://siliconangle.com/2025/06/11/securonix-acquires-threat-intelligence-startup-threatquotient/"
+  },
+  {
+   "name": "VulnCheck",
+   "segment": "threat_intel",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/vulncheck-raises-25-million-in-series-b-funding-to-scale-vulnerability-intelligence/"
+  },
+  {
+   "name": "ZeroFox",
+   "segment": "threat_intel",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Haveli Investments",
+   "owner_year": 2024,
+   "source_url": "https://finance.yahoo.com/news/haveli-investments-completes-acquisition-zerofox-123000989.html"
+  },
+  {
+   "name": "Acronis",
+   "segment": "detection_response",
+   "hq": "Switzerland",
+   "status": "pending",
+   "owner": "EQT",
+   "owner_year": null,
+   "source_url": "https://siliconangle.com/2024/08/07/eqt-acquire-majority-stake-cybersecurity-firm-acronis-3-5b-valuation/"
+  },
+  {
+   "name": "CrowdStrike",
+   "segment": "detection_response",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-reports-third-quarter-fiscal-103000256.html"
+  },
+  {
+   "name": "Cybereason",
+   "segment": "detection_response",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "LevelBlue",
+   "owner_year": 2025,
+   "source_url": "https://finance.yahoo.com/news/levelblue-completes-acquisition-cybereason-expanding-150000080.html"
+  },
+  {
+   "name": "Cylance",
+   "segment": "detection_response",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Arctic Wolf",
+   "owner_year": 2025,
+   "source_url": "https://finance.yahoo.com/news/arctic-wolf-blackberry-announce-closing-220500486.html"
+  },
+  {
+   "name": "Darktrace",
+   "segment": "detection_response",
+   "hq": "United Kingdom",
+   "status": "pe-owned",
+   "owner": "Thoma Bravo",
+   "owner_year": 2024,
+   "source_url": "https://sports.yahoo.com/articles/thoma-bravo-closes-5-3-085430257.html"
+  },
+  {
+   "name": "ESET",
+   "segment": "detection_response",
+   "hq": "Slovakia",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.eset.com/us/about/"
+  },
+  {
+   "name": "Malwarebytes",
+   "segment": "detection_response",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.helpnetsecurity.com/2022/09/22/vector-capital-malwarebytes/"
+  },
+  {
+   "name": "SentinelOne",
+   "segment": "detection_response",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-announces-third-quarter-fiscal-210500930.html"
+  },
+  {
+   "name": "Sophos",
+   "segment": "detection_response",
+   "hq": "United Kingdom",
+   "status": "pe-owned",
+   "owner": "Thoma Bravo",
+   "owner_year": 2020,
+   "source_url": "https://pulse2.com/gtcr-leads-200-million-second-lien-term-loan-for-sophos-refinancing/"
+  },
+  {
+   "name": "Trellix",
+   "segment": "detection_response",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Symphony Technology Group",
+   "owner_year": 2022,
+   "source_url": "https://www.bankinfosecurity.com/vishal-rao-to-pull-double-duty-as-ceo-trellix-skyhigh-a-27357"
+  },
+  {
+   "name": "Coralogix",
+   "segment": "siem_analytics",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2026/06/03/coralogix-raises-200m-in-race-to-build-the-monitoring-layer-for-ai-agents/"
+  },
+  {
+   "name": "Cribl",
+   "segment": "siem_analytics",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2024/08/27/data-infrastructure-startup-cribl-raises-319m-at-a-3-5b-valuation/"
+  },
+  {
+   "name": "Elastic",
+   "segment": "siem_analytics",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/elastic-reports-second-quarter-fiscal-210500160.html"
+  },
+  {
+   "name": "Exabeam",
+   "segment": "siem_analytics",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Thoma Bravo",
+   "owner_year": 2024,
+   "source_url": "https://techcrunch.com/2024/05/16/thoma-bravos-logrhythm-merges-with-exabeam-in-more-cybersecurity-consolidation/"
+  },
+  {
+   "name": "Graylog",
+   "segment": "siem_analytics",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2023/10/31/log-analysis-and-security-firm-graylog-raises-9m-in-equity-30m-in-debt/"
+  },
+  {
+   "name": "Hunters",
+   "segment": "siem_analytics",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2022/01/25/hunters-raises-68m-series-c-for-its-security-operations-platform/"
+  },
+  {
+   "name": "Observo AI",
+   "segment": "siem_analytics",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "SentinelOne",
+   "owner_year": 2025,
+   "source_url": "https://observo.ai/"
+  },
+  {
+   "name": "Panther Labs",
+   "segment": "siem_analytics",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Databricks",
+   "owner_year": 2026,
+   "source_url": "https://siliconangle.com/2026/06/16/databricks-acquires-cyberattack-detection-startup-panther/"
+  },
+  {
+   "name": "Securonix",
+   "segment": "siem_analytics",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073"
+  },
+  {
+   "name": "Splunk",
+   "segment": "siem_analytics",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Cisco",
+   "owner_year": 2024,
+   "source_url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html"
+  },
+  {
+   "name": "Tines",
+   "segment": "siem_analytics",
+   "hq": "Ireland",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2024/04/24/tines-taps-50m-to-expand-its-workflow-automation-beyond-security-teams/"
+  },
+  {
+   "name": "Torq",
+   "segment": "siem_analytics",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://en.globes.co.il/en/article-cybersecurity-co-torq-raises-140m-at-12b-valuation-1001531703"
+  },
+  {
+   "name": "BigID",
+   "segment": "data_security",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/sectors/technology/articles/bigid-recognized-leader-independent-evaluation-141200548.html"
+  },
+  {
+   "name": "Collibra",
+   "segment": "data_security",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/collibra-named-leader-6x-gartner-140000033.html"
+  },
+  {
+   "name": "Cyera",
+   "segment": "data_security",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://siliconangle.com/2026/07/28/cyera-buy-nonhuman-identity-startup-oasis-security-reported-1b/"
+  },
+  {
+   "name": "Cyral",
+   "segment": "data_security",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Varonis",
+   "owner_year": 2025,
+   "source_url": "https://finance.yahoo.com/news/varonis-acquires-cyral-reinvent-database-203000030.html"
+  },
+  {
+   "name": "Fortanix",
+   "segment": "data_security",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/fortanix-recognized-five-2026-gartner-130000861.html"
+  },
+  {
+   "name": "Normalyze",
+   "segment": "data_security",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Proofpoint",
+   "owner_year": 2024,
+   "source_url": "https://www.proofpoint.com/us/normalyze-is-now-proofpoint"
+  },
+  {
+   "name": "OneTrust",
+   "segment": "data_security",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://markets.businessinsider.com/news-release/2026/12/14/3420986/0/en/onetrust-appoints-monne-williams-as-chief-people-officer-99lgp5"
+  },
+  {
+   "name": "Privacera",
+   "segment": "data_security",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.finanznachrichten.de/nachrichten-2026-03/67890857-meet-trust3-ai-the-next-chapter-for-privacera-in-data-and-ai-governance-008.htm"
+  },
+  {
+   "name": "Rubrik",
+   "segment": "data_security",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.stockanalysis.com/stocks/rbrk/"
+  },
+  {
+   "name": "Securiti",
+   "segment": "data_security",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Veeam",
+   "owner_year": 2025,
+   "source_url": "https://campustechnology.com/articles/2026/03/03/veeam-launches-agent-commander-to-help-detect-enterprise-ai-risk.aspx"
+  },
+  {
+   "name": "Sentra",
+   "segment": "data_security",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/sentra-raises-150-million-agentic-123000460.html"
+  },
+  {
+   "name": "Skyflow",
+   "segment": "data_security",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/radisson-hotel-group-deploys-skyflow-120200715.html"
+  },
+  {
+   "name": "Symmetry Systems",
+   "segment": "data_security",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Zscaler",
+   "owner_year": 2026,
+   "source_url": "https://www.zscaler.com/press/ai-announcement"
+  },
+  {
+   "name": "Varonis",
+   "segment": "data_security",
+   "hq": "United States",
+   "status": "pending",
+   "owner": "Proofpoint",
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/proofpoint-inks-6-3-billion-all-cash-deal-to-acquire-varonis/"
+  },
+  {
+   "name": "Abnormal AI (Abnormal Security)",
+   "segment": "email_collab",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/abnormal-ai-named-leader-third-153400285.html"
+  },
+  {
+   "name": "Code42",
+   "segment": "email_collab",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Mimecast",
+   "owner_year": 2024,
+   "source_url": "https://finance.yahoo.com/news/mimecast-announces-acquisition-code42-expands-130000403.html"
+  },
+  {
+   "name": "DoControl",
+   "segment": "email_collab",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "Spin.AI",
+   "owner_year": 2026,
+   "source_url": "https://spin.ai/news/spin-ai-acquires-docontrol-saas-ai-security/"
+  },
+  {
+   "name": "Hornetsecurity",
+   "segment": "email_collab",
+   "hq": "Germany",
+   "status": "acquired",
+   "owner": "Proofpoint",
+   "owner_year": 2025,
+   "source_url": "https://www.securityweek.com/proofpoint-completes-1-8-billion-acquisition-of-hornetsecurity/"
+  },
+  {
+   "name": "IRONSCALES",
+   "segment": "email_collab",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/ironscales-named-2026-inc-5000-130000127.html"
+  },
+  {
+   "name": "Material Security",
+   "segment": "email_collab",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://material.security/about"
+  },
+  {
+   "name": "Mimecast",
+   "segment": "email_collab",
+   "hq": "United Kingdom",
+   "status": "pe-owned",
+   "owner": "Permira",
+   "owner_year": 2022,
+   "source_url": "https://www.permira.com/news-and-insights/announcements/permira-completes-acquisition-of-mimecast"
+  },
+  {
+   "name": "Obsidian Security",
+   "segment": "email_collab",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://thenextweb.com/news/obsidian-security-hits-a-1-1bn-valuation-as-ai-reshapes-the-threat"
+  },
+  {
+   "name": "Proofpoint",
+   "segment": "email_collab",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Thoma Bravo",
+   "owner_year": 2021,
+   "source_url": "https://www.thomabravo.com/portfolio/proofpoint"
+  },
+  {
+   "name": "SlashNext",
+   "segment": "email_collab",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Varonis",
+   "owner_year": 2025,
+   "source_url": "https://finance.yahoo.com/news/varonis-acquires-slashnext-combat-ai-130000834.html"
+  },
+  {
+   "name": "Vade",
+   "segment": "email_collab",
+   "hq": "France",
+   "status": "acquired",
+   "owner": "Hornetsecurity",
+   "owner_year": 2024,
+   "source_url": "https://www.securityinfowatch.com/cybersecurity/news/53098257/hornetsecurity-group-hornetsecurity-group-acquires-french-email-cybersecurity-company-vade"
+  },
+  {
+   "name": "Zivver",
+   "segment": "email_collab",
+   "hq": "Netherlands",
+   "status": "acquired",
+   "owner": "Kiteworks",
+   "owner_year": 2025,
+   "source_url": "https://finance.yahoo.com/news/zivver-joins-kiteworks-offer-broad-130000612.html"
+  },
+  {
+   "name": "Anecdotes",
+   "segment": "grc",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/sectors/technology/articles/anecdotes-named-rising-cyber-2026-130000220.html"
+  },
+  {
+   "name": "Archer",
+   "segment": "grc",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Cinven",
+   "owner_year": 2023,
+   "source_url": "https://www.cinven.com/news-insights/cinven-agrees-to-acquire-archer/"
+  },
+  {
+   "name": "AuditBoard",
+   "segment": "grc",
+   "hq": "United States",
+   "status": "pending",
+   "owner": "Hg",
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/private-equity-firm-hg-acquires-auditboard-for-3-billion/"
+  },
+  {
+   "name": "Diligent",
+   "segment": "grc",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Insight Partners",
+   "owner_year": 2016,
+   "source_url": "https://www.lowenstein.com/news-insights/firm-news/insight-venture-partners-completes-acquisition-of-diligent-corporation"
+  },
+  {
+   "name": "Drata",
+   "segment": "grc",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/drata-research-finds-only-13-130000857.html"
+  },
+  {
+   "name": "Hyperproof",
+   "segment": "grc",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.prnewswire.com/news-releases/hyperproof-launches-ai-guided-experiences-at-rsa-conference-2026-to-transform-compliance-operations-302723168.html"
+  },
+  {
+   "name": "LogicGate",
+   "segment": "grc",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/articles/logicgate-named-2026-deloitte-technology-212300260.html"
+  },
+  {
+   "name": "MetricStream",
+   "segment": "grc",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/news/metricstream-announces-2026-predictions-cyber-140000249.html"
+  },
+  {
+   "name": "NAVEX",
+   "segment": "grc",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Goldman Sachs Alternatives",
+   "owner_year": 2025,
+   "source_url": "https://www.navex.com/en-us/company/press-room/consortium-led-by-goldman-sachs-alternatives-including-blackstone-completes-majority-stake-acquisition-of-navex"
+  },
+  {
+   "name": "Riskonnect",
+   "segment": "grc",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "TA Associates",
+   "owner_year": 2021,
+   "source_url": "https://www.ta.com/news/ta-associates-to-make-growth-investment-in-riskonnect-the-leader-in-integrated-risk-management"
+  },
+  {
+   "name": "SafeBase",
+   "segment": "grc",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Drata",
+   "owner_year": 2025,
+   "source_url": "https://techcrunch.com/2025/02/12/security-compliance-firm-drata-acquires-safebase-for-250m/"
+  },
+  {
+   "name": "Secureframe",
+   "segment": "grc",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://siliconangle.com/2026/03/10/secureframe-unveils-secureframe-defense-cut-defense-cyber-certification-timelines-weeks/"
+  },
+  {
+   "name": "Vanta",
+   "segment": "grc",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.vanta.com/company/about"
+  },
+  {
+   "name": "Workiva",
+   "segment": "grc",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.stockanalysis.com/stocks/wk/"
+  },
+  {
+   "name": "Arkose Labs",
+   "segment": "fraud_digital_trust",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/arkose-labs-named-inc-5000-191200497.html"
+  },
+  {
+   "name": "BioCatch",
+   "segment": "fraud_digital_trust",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "Visa",
+   "owner_year": 2026,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/key-ai-worry-visa-biocatch-204502345.html"
+  },
+  {
+   "name": "Cequence Security",
+   "segment": "fraud_digital_trust",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://markets.businessinsider.com/news/stocks/cequence-security-and-kpmg-collaborate-on-joint-report-examining-how-organizations-can-govern-and-secure-agentic-ai-1036749044"
+  },
+  {
+   "name": "DataDome",
+   "segment": "fraud_digital_trust",
+   "hq": "France",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://siliconangle.com/2026/09/22/datadome-report-finds-bad-bot-traffic-growing-nine-times-faster-than-human-traffic/"
+  },
+  {
+   "name": "Featurespace",
+   "segment": "fraud_digital_trust",
+   "hq": "United Kingdom",
+   "status": "acquired",
+   "owner": "Visa",
+   "owner_year": 2024,
+   "source_url": "https://markets.financialcontent.com/prnews/article/bizwire-2024-12-19-visa-completes-acquisition-of-featurespace"
+  },
+  {
+   "name": "Feedzai",
+   "segment": "fraud_digital_trust",
+   "hq": "Portugal",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/feedzai-ciklum-join-forces-help-140000334.html"
+  },
+  {
+   "name": "Forter",
+   "segment": "fraud_digital_trust",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.forter.com/company/"
+  },
+  {
+   "name": "HUMAN Security",
+   "segment": "fraud_digital_trust",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.humansecurity.com/company/about/"
+  },
+  {
+   "name": "Kasada",
+   "segment": "fraud_digital_trust",
+   "hq": "Australia",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/sectors/technology/articles/independent-research-firm-names-kasada-155200316.html"
+  },
+  {
+   "name": "Sardine",
+   "segment": "fraud_digital_trust",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/markets/crypto/articles/national-bank-canada-partners-sardine-120000778.html"
+  },
+  {
+   "name": "SEON",
+   "segment": "fraud_digital_trust",
+   "hq": "Hungary",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/seon-named-leading-vendor-2026-133400582.html"
+  },
+  {
+   "name": "Sift",
+   "segment": "fraud_digital_trust",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://sift.com/company/"
+  },
+  {
+   "name": "Socure",
+   "segment": "fraud_digital_trust",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://pulse2.com/socure-secures-growth-investment-at-5-2-billion-valuation-and-acquires-fravity-as-arr-reaches-364-million/"
+  },
+  {
+   "name": "TransUnion",
+   "segment": "fraud_digital_trust",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://investors.transunion.com/"
+  },
+  {
+   "name": "Aim Security",
+   "segment": "ai_security",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "Cato Networks",
+   "owner_year": 2025,
+   "source_url": "https://www.securityweek.com/cato-networks-acquires-ai-security-firm-aim-security/"
+  },
+  {
+   "name": "AllTrue.ai",
+   "segment": "ai_security",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Varonis",
+   "owner_year": 2026,
+   "source_url": "https://www.securityweek.com/varonis-acquisition-of-alltrue-ai-valued-at-150-million/"
+  },
+  {
+   "name": "Beacon Security",
+   "segment": "ai_security",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Palo Alto Networks",
+   "owner_year": 2026,
+   "source_url": "https://www.calcalistech.com/ctechnews/article/z6pk5lem2"
+  },
+  {
+   "name": "CalypsoAI",
+   "segment": "ai_security",
+   "hq": "Ireland",
+   "status": "acquired",
+   "owner": "F5",
+   "owner_year": 2025,
+   "source_url": "https://www.frontier-enterprise.com/f5-wraps-up-us180m-acquisition-of-calypsoai"
+  },
+  {
+   "name": "Cranium",
+   "segment": "ai_security",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://cranium.ai/company/"
+  },
+  {
+   "name": "Cyata",
+   "segment": "ai_security",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Check Point",
+   "owner_year": 2026,
+   "source_url": "https://www.securityweek.com/check-point-announces-trio-of-acquisitions-amid-solid-2025-earnings-beat/"
+  },
+  {
+   "name": "Cyclops",
+   "segment": "ai_security",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Check Point",
+   "owner_year": 2026,
+   "source_url": "https://www.securityweek.com/check-point-announces-trio-of-acquisitions-amid-solid-2025-earnings-beat/"
+  },
+  {
+   "name": "Fiddler AI",
+   "segment": "ai_security",
+   "hq": "United States",
+   "status": "pending",
+   "owner": "CrowdStrike",
+   "owner_year": null,
+   "source_url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-fiddler-to-deliver-agent-observability"
+  },
+  {
+   "name": "HiddenLayer",
+   "segment": "ai_security",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://siliconangle.com/2026/09/02/hiddenlayer-raises-100m-and-huskeys-27m-for-ai-security/"
+  },
+  {
+   "name": "Lakera",
+   "segment": "ai_security",
+   "hq": "Switzerland",
+   "status": "acquired",
+   "owner": "Check Point",
+   "owner_year": 2025,
+   "source_url": "https://www.lakera.ai/"
+  },
+  {
+   "name": "Noma Security",
+   "segment": "ai_security",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.calcalistech.com/ctechnews/article/ankmtuatz"
+  },
+  {
+   "name": "Pangea",
+   "segment": "ai_security",
+   "hq": "United States",
+   "status": "pending",
+   "owner": "CrowdStrike",
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/crowdstrike-to-acquire-pangea-to-launch-ai-detection-and-response-aidr/"
+  },
+  {
+   "name": "Pillar Security",
+   "segment": "ai_security",
+   "hq": "Israel",
+   "status": "pending",
+   "owner": "Vanta",
+   "owner_year": null,
+   "source_url": "https://www.calcalistech.com/ctechnews/article/hkjzjkjrfl"
+  },
+  {
+   "name": "Promptfoo",
+   "segment": "ai_security",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "OpenAI",
+   "owner_year": 2026,
+   "source_url": "https://economictimes.indiatimes.com/world/business/before-ai-agents-handle-sensitive-business-data-someone-needs-to-try-to-break-them-meet-the-startup-openai-bought-to-do-exactly-that/articleshow/136390979.cms"
+  },
+  {
+   "name": "Protect AI",
+   "segment": "ai_security",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Palo Alto Networks",
+   "owner_year": 2025,
+   "source_url": "https://www.paloaltonetworks.com/company/press/2025/palo-alto-networks-completes-acquisition-of-protect-ai"
+  },
+  {
+   "name": "Robust Intelligence",
+   "segment": "ai_security",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Cisco",
+   "owner_year": 2024,
+   "source_url": "https://blogs.cisco.com/news/fortifying-the-future-of-security-for-ai-cisco-announces-intent-to-acquire-robust-intelligence"
+  },
+  {
+   "name": "Rotate",
+   "segment": "ai_security",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Check Point",
+   "owner_year": 2026,
+   "source_url": "https://www.securityweek.com/check-point-announces-trio-of-acquisitions-amid-solid-2025-earnings-beat/"
+  },
+  {
+   "name": "Virtue AI",
+   "segment": "ai_security",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Fortinet",
+   "owner_year": 2026,
+   "source_url": "https://www.securityweek.com/fortinet-acquires-ai-security-company-virtue-ai/"
+  },
+  {
+   "name": "Zenity",
+   "segment": "ai_security",
+   "hq": "United States",
+   "status": "pending",
+   "owner": "F5",
+   "owner_year": null,
+   "source_url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity"
+  },
+  {
+   "name": "Alert Logic",
+   "segment": "services",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "LevelBlue",
+   "owner_year": 2026,
+   "source_url": "https://finance.yahoo.com/news/levelblue-fortra-launch-strategic-managed-150000318.html"
+  },
+  {
+   "name": "Arctic Wolf",
+   "segment": "services",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://siliconangle.com/2024/12/16/arctic-wolf-acquires-blackberrys-cylance-endpoint-security-unit-160m/"
+  },
+  {
+   "name": "Binary Defense",
+   "segment": "services",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.helpnetsecurity.com/2022/11/03/binary-defense-funding/"
+  },
+  {
+   "name": "Coalfire",
+   "segment": "services",
+   "hq": "United States",
+   "status": "pe-owned",
+   "owner": "Apax Partners",
+   "owner_year": 2020,
+   "source_url": "https://www.infosecurity-magazine.com/news/apax-funds-to-acquire-coalfire/"
+  },
+  {
+   "name": "Expel",
+   "segment": "services",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2021/11/18/expel-raises-140-3m-series-e-for-its-managed-threat-detection-and-response-platform/"
+  },
+  {
+   "name": "Mandiant",
+   "segment": "services",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Google",
+   "owner_year": 2022,
+   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026"
+  },
+  {
+   "name": "NetSPI + Synack",
+   "segment": "services",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/netspi-synack-merge-forming-leading-210000989.html"
+  },
+  {
+   "name": "Red Canary",
+   "segment": "services",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Zscaler",
+   "owner_year": 2025,
+   "source_url": "https://www.crn.com/news/security/2025/zscaler-completes-red-canary-acquisition-for-major-secops-push"
+  },
+  {
+   "name": "Secureworks",
+   "segment": "services",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Sophos",
+   "owner_year": 2025,
+   "source_url": "https://www.thomabravo.com/press-releases/sophos-completes-secureworks-acquisition"
+  },
+  {
+   "name": "Trustwave",
+   "segment": "services",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "LevelBlue",
+   "owner_year": 2025,
+   "source_url": "https://finance.yahoo.com/news/levelblue-completes-acquisition-trustwave-form-140000969.html"
+  },
+  {
+   "name": "Applied Compute",
+   "segment": "other",
+   "hq": null,
+   "status": "pending",
+   "owner": "Palo Alto Networks",
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion/"
+  },
+  {
+   "name": "AT&T (LevelBlue)",
+   "segment": "other",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://investors.att.com/"
+  },
+  {
+   "name": "Botanica",
+   "segment": "other",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Palo Alto Networks",
+   "owner_year": 2026,
+   "source_url": "https://www.calcalistech.com/ctechnews/article/z6pk5lem2"
+  },
+  {
+   "name": "Broadcom",
+   "segment": "other",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
+  },
+  {
+   "name": "Chronosphere",
+   "segment": "other",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Palo Alto Networks",
+   "owner_year": 2026,
+   "source_url": "https://www.crn.com/news/security/2026/palo-alto-networks-completes-3-3b-acquisition-of-chronosphere-for-ai-observability-push"
+  },
+  {
+   "name": "IBM",
+   "segment": "other",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.ibm.com/investor"
+  },
+  {
+   "name": "Jamf",
+   "segment": "other",
+   "hq": null,
+   "status": "pe-owned",
+   "owner": "Francisco Partners",
+   "owner_year": 2025,
+   "source_url": "https://www.securityweek.com/jamf-to-go-private-following-2-2-billion-acquisition-by-francisco-partners/"
+  },
+  {
+   "name": "Microsoft",
+   "segment": "other",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.microsoft.com/en-us/investor"
+  },
+  {
+   "name": "OpenText",
+   "segment": "other",
+   "hq": "Canada",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/opentext-reports-first-quarter-fiscal-120100152.html"
+  },
+  {
+   "name": "Oracle",
+   "segment": "other",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
+  },
+  {
+   "name": "ServiceNow",
+   "segment": "other",
+   "hq": "United States",
+   "status": "public",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://finance.yahoo.com/technology/articles/servicenow-reports-third-quarter-2026-201000609.html"
+  },
+  {
+   "name": "SolarWinds",
+   "segment": "other",
+   "hq": null,
+   "status": "pe-owned",
+   "owner": "Turn/River Capital",
+   "owner_year": 2025,
+   "source_url": "https://www.securityweek.com/solarwinds-taken-private-in-4-4-billion-turn-river-capital-acquisition/"
+  }
+ ]
+}

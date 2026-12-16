@@ -1,0 +1,1514 @@
+[
+ {
+  "title": "Risky Business (podcast and newsletters)",
+  "publisher": "Risky Business Media",
+  "publisher_type": "media",
+  "kind": "podcast",
+  "date": "2026-12-09",
+  "url": "https://risky.biz/",
+  "summary": "Cybersecurity and intelligence media outlet (since 2007) with podcasts and newsletters, including a 'Risky Business Features' feed of vendor and startup deep dives. Broader news and commentary than pure market analysis, but regular industry coverage.",
+  "tags": [
+   "industry commentary",
+   "news",
+   "podcast"
+  ],
+  "key_stats": [
+   {
+    "label": "Main podcast publishing frequency",
+    "value": "About 1.5 episodes per week"
+   },
+   {
+    "label": "Newsletter editions per week",
+    "value": "4"
+   }
+  ]
+ },
+ {
+  "title": "State of the Cyber Nation 2026 (11th annual)",
+  "publisher": "YL Ventures",
+  "publisher_type": "investor",
+  "kind": "report",
+  "date": "2026-12-08",
+  "url": "https://markets.businessinsider.com/news-release/2026/12/08/3417045/0/en/israeli-cybersecurity-startups-raise-5-1-billion-in-2026-as-investors-concentrate-on-the-next-wave-of-security-and-ai-6xnsa5",
+  "summary": "Eleventh annual YL Ventures review of Israeli cybersecurity fundraising and M&A in 2026. It finds capital concentrating into fewer, larger rounds as the ecosystem reorganizes around security for AI and AI-driven security.",
+  "tags": [
+   "israel",
+   "m&a",
+   "venture funding"
+  ],
+  "key_stats": [
+   {
+    "label": "Raised by Israeli cyber startups in 2026",
+    "value": "$5.1B across 96 rounds"
+   },
+   {
+    "label": "Average seed round in 2026",
+    "value": "$10.8M (from $9.5M in 2025)"
+   },
+   {
+    "label": "New unicorns in 2026",
+    "value": "5 (vs 1 in 2025)"
+   }
+  ]
+ },
+ {
+  "title": "Israeli cyber startups raise $5.1 billion in 2026 as investors concentrate capital among fewer companies",
+  "publisher": "CTech (Calcalist)",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-08",
+  "url": "https://www.calcalistech.com/ctechnews/article/b1cbidsxmx",
+  "summary": "CTech report on YL Ventures' annual 'State of the Cyber Nation' report, showing 2026 funding matching 2025's total with about 30% fewer deals as capital concentrates. Seed rounds fell in number while the average seed size rose.",
+  "tags": [
+   "israel",
+   "seed",
+   "venture funding"
+  ],
+  "key_stats": [
+   {
+    "label": "Raised in 2026",
+    "value": "$5.1B across 96 rounds (136 in 2025)"
+   },
+   {
+    "label": "Average seed round",
+    "value": "$10.8M (from $9.5M)"
+   },
+   {
+    "label": "Seed rounds in 2026",
+    "value": "51 (from 75)"
+   }
+  ]
+ },
+ {
+  "title": "Forgepoint TIPS Book, Volume 2",
+  "publisher": "Forgepoint Capital",
+  "publisher_type": "investor",
+  "kind": "report",
+  "date": "2026-12-08",
+  "url": "https://forgepointcap.com/perspectives/announcing-the-forgepoint-tips-book-volume-2",
+  "summary": "Free downloadable ebook compiling Forgepoint Capital's Threat Intelligence Portfolio Spotlight (TIPS) blog series from January 2025 through August 2026, using an Issue-Impact-Action framework to help security leaders and entrepreneurs address emerging AI and cyber threats.",
+  "tags": [
+   "ebook",
+   "portfolio insights",
+   "threat intelligence"
+  ],
+  "key_stats": [
+   {
+    "label": "TIPS blog posts collected",
+    "value": "18"
+   },
+   {
+    "label": "Contributing experts",
+    "value": "20+"
+   },
+   {
+    "label": "Glossary terms",
+    "value": "180+"
+   }
+  ]
+ },
+ {
+  "title": "The Security Industry (newsletter)",
+  "publisher": "Richard Stiennon / IT-Harvest",
+  "publisher_type": "analyst",
+  "kind": "newsletter",
+  "date": "2026-12-07",
+  "url": "https://stiennon.substack.com/",
+  "summary": "Richard Stiennon's Substack newsletter on the cybersecurity industry, with vendor analysis, market structure and M&A commentary drawn from IT-Harvest research on thousands of vendors.",
+  "tags": [
+   "m&a",
+   "newsletter",
+   "vendor landscape"
+  ],
+  "key_stats": [
+   {
+    "label": "Subscribers",
+    "value": "8,000+"
+   },
+   {
+    "label": "Vendors researched",
+    "value": "3,753+"
+   }
+  ]
+ },
+ {
+  "title": "Return on Security (newsletter)",
+  "publisher": "Return on Security",
+  "publisher_type": "analyst",
+  "kind": "newsletter",
+  "date": "2026-12-07",
+  "url": "https://www.returnonsecurity.com/",
+  "summary": "Weekly five-minute briefing on the cybersecurity market by Mike Privette, tracking venture funding, M&A and category trends through the 'Security, Funded' series, alongside longer deep dives and an annual State of the Cybersecurity Market report.",
+  "tags": [
+   "m&a",
+   "newsletter",
+   "venture funding"
+  ],
+  "key_stats": []
+ },
+ {
+  "title": "Resilient Cyber (podcast)",
+  "publisher": "Resilient Cyber",
+  "publisher_type": "media",
+  "kind": "podcast",
+  "date": "2026-12-07",
+  "url": "https://podcasts.apple.com/us/podcast/id1555928024",
+  "summary": "Weekly podcast hosted by Chris Hughes with CISOs, founders, investors and policy leaders, covering AI and agentic security, AppSec, vulnerability management and supply chain. Includes market-focused episodes such as 'Selling Cyber: Deal Flow and Market Signals' with Momentum Cyber.",
+  "tags": [
+   "interviews",
+   "market signals",
+   "podcast"
+  ],
+  "key_stats": [
+   {
+    "label": "Episodes since 2021",
+    "value": "242"
+   }
+  ]
+ },
+ {
+  "title": "From seed to unicorn in under 100 days: Israeli cyber startups continue to break records",
+  "publisher": "CTech (Calcalist)",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-06",
+  "url": "https://www.calcalistech.com/ctechnews/article/n5ifj1psv",
+  "summary": "CTech article on Israeli-founded cyber companies setting records for speed to unicorn status, led by Corma's 98 days from seed announcement to a $1 billion-valuation Series A. It credits positioning around major platform shifts, now AI-driven security.",
+  "tags": [
+   "israel",
+   "unicorns",
+   "valuations"
+  ],
+  "key_stats": [
+   {
+    "label": "Corma seed round announced August 2026",
+    "value": "$60M"
+   },
+   {
+    "label": "Corma Series A on November 16, 2026",
+    "value": "$125M at a $1B valuation"
+   },
+   {
+    "label": "Days from seed announcement to unicorn",
+    "value": "98"
+   }
+  ]
+ },
+ {
+  "title": "Has the playbook that built Israeli cyber stopped working?",
+  "publisher": "CTech (Calcalist)",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-04",
+  "url": "https://www.calcalistech.com/ctechnews/article/pib0ffynm",
+  "summary": "Opinion piece by YL Ventures VP Shelly Zohar arguing that AI is undermining both enterprise security assumptions and the classic cybersecurity startup playbook, reviving problems like access management and phishing in agent-driven forms.",
+  "tags": [
+   "ai",
+   "israel",
+   "startup playbook"
+  ],
+  "key_stats": [
+   {
+    "label": "Organizations with no defined approach to limiting AI agent access (cited Gartner)",
+    "value": "54%"
+   },
+   {
+    "label": "Organizations that had deployed AI agents (cited Gartner CIO survey)",
+    "value": "17%"
+   }
+  ]
+ },
+ {
+  "title": "DARPA-developed cyber planning tech transitions to U.S. Cyber Command",
+  "publisher": "DARPA",
+  "publisher_type": "government",
+  "kind": "article",
+  "date": "2026-12-04",
+  "url": "https://www.darpa.mil/news/2026/ipto",
+  "summary": "DARPA announcement that a cyber planning platform developed under the Constellation program has transitioned to U.S. Cyber Command as a program of record, replacing older disconnected systems, with agentic capabilities being integrated.",
+  "tags": [
+   "darpa",
+   "tech transition",
+   "uscybercom"
+  ],
+  "key_stats": []
+ },
+ {
+  "title": "The 2027 security outlook: the patch window is gone, and the agents have keys",
+  "publisher": "Security Unscripted",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-03",
+  "url": "https://www.securityunscripted.com/research/security-outlook-2027",
+  "summary": "Security Unscripted's 2027 outlook arguing that attackers now exploit vulnerabilities faster than defenders can patch, and that machine and AI-agent identities are reshaping security spending and consolidation. It also covers post-quantum deadlines and an impending AI SOC shake-out.",
+  "tags": [
+   "2027 outlook",
+   "ai agents",
+   "consolidation"
+  ],
+  "key_stats": [
+   {
+    "label": "Google's acquisition of Wiz (closed March 2026)",
+    "value": "$32 billion"
+   },
+   {
+    "label": "Palo Alto Networks' purchase of CyberArk (completed February 2026)",
+    "value": "About $25 billion"
+   },
+   {
+    "label": "2025 security M&A (citing Momentum Cyber)",
+    "value": "About $96B across ~400 deals"
+   }
+  ]
+ },
+ {
+  "title": "Security Unscripted Brief (newsletter)",
+  "publisher": "Security Unscripted",
+  "publisher_type": "media",
+  "kind": "newsletter",
+  "date": "2026-12-03",
+  "url": "https://www.securityunscripted.com/",
+  "summary": "Editorial cybersecurity publication combining a newsletter (the Security Unscripted Brief), original research and podcasts. Its Market Lens series tracks vendor consolidation, funding and M&A, and states that inclusion is never paid for.",
+  "tags": [
+   "market analysis",
+   "newsletter",
+   "research"
+  ],
+  "key_stats": []
+ },
+ {
+  "title": "Is It a Good Idea for Crowdstrike to Acquire Zscaler?",
+  "publisher": "IT-Harvest",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-11-21",
+  "url": "https://it-harvest.com/insights/is-it-a-good-idea-for-crowdstrike",
+  "summary": "Richard Stiennon argues CrowdStrike should not acquire Zscaler, citing a cybersecurity rule against trying to dominate two major categories (endpoint and network), a strategy that historically failed for McAfee, Symantec and Cisco.",
+  "tags": [
+   "m&a",
+   "platform consolidation",
+   "valuation"
+  ],
+  "key_stats": [
+   {
+    "label": "Zscaler's peak valuation in October",
+    "value": "$52 billion"
+   },
+   {
+    "label": "CrowdStrike's IPO valuation (June 2019)",
+    "value": "$11 billion"
+   },
+   {
+    "label": "Zscaler's IPO valuation (March 2018)",
+    "value": "$3.9 billion"
+   }
+  ]
+ },
+ {
+  "title": "Announcing the Stock Index for Cybersecurity",
+  "publisher": "IT-Harvest",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-11-09",
+  "url": "https://it-harvest.com/insights/announcing-the-stock-index-for-cybersecurity",
+  "summary": "IT-Harvest launched the CyberExchange Index (CX-Index), a market-cap-weighted index tracking 23 cybersecurity vendors and modeled on the S&P 500's methodology. It was baselined at 1,000 on January 1 and has since peaked and fallen back.",
+  "tags": [
+   "benchmark",
+   "index",
+   "public markets"
+  ],
+  "key_stats": [
+   {
+    "label": "Cybersecurity stocks tracked",
+    "value": "23"
+   },
+   {
+    "label": "Combined weight of Palo Alto Networks and CrowdStrike",
+    "value": "60%"
+   },
+   {
+    "label": "CX-Index value at publication",
+    "value": "1,540.66"
+   }
+  ]
+ },
+ {
+  "title": "Ballistic Ventures seeks $490 million for new cybersecurity funds",
+  "publisher": "SC World",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-11-04",
+  "url": "https://www.scworld.com/brief/ballistic-ventures-seeks-490-million-dollars-for-new-cybersecurity-funds",
+  "summary": "SC World brief on Ballistic Ventures filing with the SEC to raise $490 million across two new funds, following its earlier debut and second funds. It comes amid growing investor interest in security startups as AI speeds up attacks.",
+  "tags": [
+   "fundraising",
+   "lps",
+   "venture capital"
+  ],
+  "key_stats": [
+   {
+    "label": "Total fundraising target across two funds",
+    "value": "$490 million"
+   },
+   {
+    "label": "Flagship Fund III",
+    "value": "$360M (plus $130M Fund B)"
+   },
+   {
+    "label": "Raised by U.S. cybersecurity startups in 2025",
+    "value": "$11.5 billion"
+   }
+  ]
+ },
+ {
+  "title": "The New Security Agenda",
+  "publisher": "Andreessen Horowitz (a16z)",
+  "publisher_type": "investor",
+  "kind": "report",
+  "date": "2026-10-28",
+  "url": "https://a16z.com/the-new-security-agenda",
+  "summary": "Survey-based a16z report drawing on 100 CISOs at companies with 1,000+ employees. It maps 2026 spending priorities and looks ahead to 2027 initiatives, arguing AI has reshaped budgets and that startups have an opening in AI security categories where incumbents lag.",
+  "tags": [
+   "ai security",
+   "ciso budgets",
+   "survey"
+  ],
+  "key_stats": [
+   {
+    "label": "CISOs expecting cybersecurity spending to rise",
+    "value": "87%"
+   },
+   {
+    "label": "CISOs reporting production use of AI SOC tools",
+    "value": "18%"
+   },
+   {
+    "label": "Planning a purchase for internal AI agent security within a year",
+    "value": "45%"
+   }
+  ]
+ },
+ {
+  "title": "CISA 2030: Defend, Harden, Prevail (new national cyber defense strategy)",
+  "publisher": "CISA",
+  "publisher_type": "government",
+  "kind": "report",
+  "date": "2026-10-26",
+  "url": "https://www.cisa.gov/news-events/news/cisa-unveils-new-strategy-strengthen-national-cyber-defense-and-critical-infrastructure-security",
+  "summary": "CISA's new strategy, 'CISA 2030: Defend, Harden, Prevail', built on three pillars for national cyber defense, infrastructure security and resilience. It shifts the agency toward an anticipatory stance with milestones for review, implementation and progress reporting.",
+  "tags": [
+   "cisa",
+   "national defense",
+   "strategy"
+  ],
+  "key_stats": [
+   {
+    "label": "Review of core services to begin within",
+    "value": "60 days"
+   },
+   {
+    "label": "Implementation plan due within",
+    "value": "180 days"
+   },
+   {
+    "label": "Progress report due within",
+    "value": "365 days"
+   }
+  ]
+ },
+ {
+  "title": "Horizon Europe Work Programme (2026-27): Cluster 3 - Civil security for society",
+  "publisher": "European Commission",
+  "publisher_type": "government",
+  "kind": "grant",
+  "date": "2026-09-29",
+  "url": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-3-civil-security-society_en",
+  "summary": "EU work programme page for Horizon Europe Cluster 3, which lists cybersecurity as one of three areas of intervention and supports research on securing network and information systems. The latest work programme edition shown is dated 29 September 2026.",
+  "tags": [
+   "eu",
+   "horizon europe",
+   "r&d funding"
+  ],
+  "key_stats": []
+ },
+ {
+  "title": "AI Security Has Passed GRC as the largest Category",
+  "publisher": "IT-Harvest",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-09-28",
+  "url": "https://it-harvest.com/insights/ai-security-has-passed-grc-as-the",
+  "summary": "IT-Harvest reports that AI Security has become cybersecurity's largest category, overtaking GRC in under two years, as enterprises treat security of AI models, applications and agents as a core function.",
+  "tags": [
+   "ai security",
+   "category growth",
+   "vendor landscape"
+  ],
+  "key_stats": [
+   {
+    "label": "Projected AI Security vendors",
+    "value": "657"
+   },
+   {
+    "label": "GRC vendors (now second-largest category)",
+    "value": "618"
+   },
+   {
+    "label": "AI Security vendors in Security Yearbook 2025",
+    "value": "80"
+   }
+  ]
+ },
+ {
+  "title": "State of Cybersecurity 2026",
+  "publisher": "ISACA",
+  "publisher_type": "analyst",
+  "kind": "report",
+  "date": "2026-09-22",
+  "url": "https://www.isaca.org/resources/state-of-cybersecurity",
+  "summary": "ISACA's 12th annual State of Cybersecurity study, based on a survey of over 1,800 cybersecurity professionals. It highlights a strained workforce facing rising attacks amid shrinking budgets and skills gaps, plus low AI readiness.",
+  "tags": [
+   "budgets",
+   "survey",
+   "workforce"
+  ],
+  "key_stats": [
+   {
+    "label": "Teams seeing more attacks than in 2025",
+    "value": "35%"
+   },
+   {
+    "label": "Say half or more of cyber staff transitioned from a different field",
+    "value": "54%"
+   },
+   {
+    "label": "Organizations conducting regular AI-specific response exercises",
+    "value": "8%"
+   }
+  ]
+ },
+ {
+  "title": "ENISA Threat Landscape 2026",
+  "publisher": "ENISA (European Union Agency for Cybersecurity)",
+  "publisher_type": "government",
+  "kind": "report",
+  "date": "2026-09-22",
+  "url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2026",
+  "summary": "The EU Agency for Cybersecurity's annual threat landscape, examining incidents observed from 1 January to 31 December 2025. It finds threats shaped by geopolitical developments and growing digital interconnectedness, with cyber dependencies expanding the attack surface.",
+  "tags": [
+   "annual report",
+   "eu",
+   "threat landscape"
+  ],
+  "key_stats": []
+ },
+ {
+  "title": "CISO Village Survey 2026",
+  "publisher": "Team8",
+  "publisher_type": "investor",
+  "kind": "report",
+  "date": "2026-08-26",
+  "url": "https://team8.vc/report/team8-2026-ciso-village-survey/",
+  "summary": "Team8 survey of 120 CISOs at Fortune 500 and other large enterprises on how AI agents moving from pilots into production are reshaping security priorities, budgets and vendor evaluation around agent visibility, access and accountability.",
+  "tags": [
+   "ai agents",
+   "ciso budgets",
+   "survey"
+  ],
+  "key_stats": [
+   {
+    "label": "CISOs surveyed (Fortune 500 and leading enterprises)",
+    "value": "120"
+   }
+  ]
+ },
+ {
+  "title": "Onyx Security: defining cybersecurity in the agentic era",
+  "publisher": "Bessemer Venture Partners",
+  "publisher_type": "investor",
+  "kind": "article",
+  "date": "2026-07-30",
+  "url": "https://www.bvp.com/news/onyx-security-defining-cybersecurity-in-the-agentic-era",
+  "summary": "Investment memo from Bessemer Venture Partners explaining why it led Onyx Security's $113 million Series B. It argues that securing enterprise AI agents is the fastest platform shift yet in cybersecurity and could produce the industry's largest company.",
+  "tags": [
+   "agents",
+   "ai security",
+   "venture funding"
+  ],
+  "key_stats": [
+   {
+    "label": "Onyx Security Series B led by Bessemer",
+    "value": "$113M"
+   }
+  ]
+ },
+ {
+  "title": "Cost of a Data Breach Report 2026: one in four malicious breaches is AI-enabled",
+  "publisher": "IBM",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-07-29",
+  "url": "https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average",
+  "summary": "IBM's 2026 Cost of a Data Breach Report (research by Ponemon Institute) finds AI-enabled attacks getting cheaper and faster while breaches grow more expensive. Organizations using AI and automation in security operations cut breach costs by nearly $2 million.",
+  "tags": [
+   "ai attacks",
+   "benchmark",
+   "data breach cost"
+  ],
+  "key_stats": [
+   {
+    "label": "Global average cost of a data breach (record high)",
+    "value": "$4.99M (+12% YoY)"
+   },
+   {
+    "label": "Average cost of an AI-enabled breach",
+    "value": "$6M"
+   },
+   {
+    "label": "Rise in AI-enabled malicious breaches YoY",
+    "value": "56%"
+   }
+  ]
+ },
+ {
+  "title": "Momentum Cyber Mid-Year 2026 Review: Cybersecurity M&A on Track for Highest Deal Count Ever Tracked",
+  "publisher": "Momentum Cyber",
+  "publisher_type": "investor",
+  "kind": "report",
+  "date": "2026-07-14",
+  "url": "https://momentumcyber.com/momentum-cyber-mid-year-2026-review-cybersecurity-ma-on-track-for-highest-deal/",
+  "summary": "Mid-year review of cybersecurity M&A and financing activity for H1 2026 from Momentum Cyber. It describes a bifurcated market in which scaled, platform-aligned vendors command premiums while undifferentiated point solutions fade, with AI Security a dominant acquisition category.",
+  "tags": [
+   "h1 2026",
+   "m&a",
+   "market review"
+  ],
+  "key_stats": [
+   {
+    "label": "M&A transactions in H1 2026",
+    "value": "219"
+   },
+   {
+    "label": "Disclosed deal value in H1 2026",
+    "value": "$9.1B"
+   },
+   {
+    "label": "Accenture's June acquisition of Dragos, NetRise and runZero",
+    "value": "$4.175B"
+   }
+  ]
+ },
+ {
+  "title": "Cybersecurity M&A Sees More Deals But Fewer Dollars",
+  "publisher": "Axios Pro",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-07-14",
+  "url": "https://momentumcyber.com/cybersecurity-ma-sees-more-deals-but-fewer-dollars/",
+  "summary": "Axios Pro Deals article on H1 2026 cybersecurity M&A: a record deal count but disclosed deal value under a quarter of the prior year's level, as strategic buyers dominate and private equity retreats over AI-driven disruption concerns. Via Momentum Cyber.",
+  "tags": [
+   "h1 2026",
+   "m&a",
+   "strategic buyers"
+  ],
+  "key_stats": [
+   {
+    "label": "M&A transactions in H1 2026",
+    "value": "219 (record)"
+   },
+   {
+    "label": "Disclosed deal value: H1 2026 vs H1 2025",
+    "value": "$9.1B vs $38.3B"
+   },
+   {
+    "label": "Share of H1 2026 deals that were strategic",
+    "value": "About 90%"
+   }
+  ]
+ },
+ {
+  "title": "Cybersecurity Venture Capital Report (podcast)",
+  "publisher": "Cybercrime Magazine",
+  "publisher_type": "media",
+  "kind": "podcast",
+  "date": "2026-07-01",
+  "url": "https://cybersecurityventures.com/cybersecurity-venture-capital-vc-deals",
+  "summary": "Podcast series from Cybercrime Magazine, sponsored by Evolution Equity Partners, in which Richard Seewald discusses the cybersecurity venture market with founders and emerging players. The latest edition listed is Q3 2026.",
+  "tags": [
+   "market commentary",
+   "podcast",
+   "venture capital"
+  ],
+  "key_stats": []
+ },
+ {
+  "title": "The State of Vulnerability Management Report 2026",
+  "publisher": "Team8",
+  "publisher_type": "investor",
+  "kind": "report",
+  "date": "2026-06-29",
+  "url": "https://team8.vc/report/the-state-of-vulnerability-management-report-2026",
+  "summary": "Team8 x Astelia report arguing that counting CVEs and CVSS scores is inadequate against AI-enabled attackers who chain vulnerabilities into exploit paths. It advocates an exposure-centric model focused on breaking reachable, exploitable attack paths.",
+  "tags": [
+   "exposure management",
+   "vulnerability management"
+  ],
+  "key_stats": []
+ },
+ {
+  "title": "How can you redefine resilience for the next frontier of vulnerabilities? (Global Cybersecurity Leadership Insights Study 2026)",
+  "publisher": "EY",
+  "publisher_type": "analyst",
+  "kind": "report",
+  "date": "2026-06-15",
+  "url": "https://www.ey.com/en_gl/insights/consulting/how-can-you-redefine-resilience-for-the-next-frontier-of-vulnerabilities",
+  "summary": "EY's Global Cybersecurity Leadership Insights Study 2026, based on a March 2026 survey of 840 cybersecurity and C-suite leaders across 128 countries. It examines how frontier AI's ability to find and exploit vulnerabilities exposes underprotected assets and urges action within 12-18 months.",
+  "tags": [
+   "exposure management",
+   "resilience",
+   "survey"
+  ],
+  "key_stats": [
+   {
+    "label": "Share of organizations' assets in the 'vulnerability zone' (average)",
+    "value": "36%"
+   },
+   {
+    "label": "Organizations failing to properly segment environments",
+    "value": "47%"
+   },
+   {
+    "label": "Organizations lacking comprehensive asset telemetry",
+    "value": "59%"
+   }
+  ]
+ },
+ {
+  "title": "Cyber Runway",
+  "publisher": "Plexal",
+  "publisher_type": "government",
+  "kind": "grant",
+  "date": "2026-05-20",
+  "url": "https://plexal.com/cyber-runway/",
+  "summary": "The UK's largest cyber accelerator, funded by DSIT and delivered by Plexal, supporting startups through Launch, Grow, Scale X, Ignite and CNI streams with mentoring, investor introductions and 100% retention of IP and equity.",
+  "tags": [
+   "accelerator",
+   "dsit",
+   "uk"
+  ],
+  "key_stats": [
+   {
+    "label": "Startups supported in Cyber Runway 5",
+    "value": "48"
+   },
+   {
+    "label": "Share of IP and equity retained by members",
+    "value": "100%"
+   }
+  ]
+ },
+ {
+  "title": "Cyber security sectoral analysis 2026",
+  "publisher": "UK Department for Science, Innovation and Technology (DSIT)",
+  "publisher_type": "government",
+  "kind": "report",
+  "date": "2026-05-12",
+  "url": "https://www.gov.uk/government/publications/cyber-security-sectoral-analysis-2026/cyber-security-sectoral-analysis-2026",
+  "summary": "DSIT's annual analysis of the UK cyber security sector: revenue of £14.7 billion, GVA of £9.1 billion and over 2,600 firms. It flags slowing workforce growth and a fall in venture investment, with AI security and public procurement as growth drivers.",
+  "tags": [
+   "market-sizing",
+   "uk",
+   "venture funding"
+  ],
+  "key_stats": [
+   {
+    "label": "UK cyber security sector annual revenue",
+    "value": "£14.7 billion (about 11% up)"
+   },
+   {
+    "label": "Active UK cyber security firms",
+    "value": "2,603 (+438)"
+   },
+   {
+    "label": "Venture investment in the year",
+    "value": "£184 million across 47 deals (-11%)"
+   }
+  ]
+ },
+ {
+  "title": "2026 Data Breach Investigations Report (DBIR)",
+  "publisher": "Verizon",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-05-01",
+  "url": "https://www.verizon.com/business/resources/reports/dbir/",
+  "summary": "Verizon's annual study of breaches and incidents; this edition covers incidents from 1 November 2024 to 31 October 2025. Breaches that start with software vulnerabilities overtook stolen credentials as the top initial access vector, and ransomware's share grew while payouts shrank.",
+  "tags": [
+   "annual report",
+   "data breaches",
+   "third-party risk"
+  ],
+  "key_stats": []
+ },
+ {
+  "title": "$3.6 Billion in Crunchbase funding, $96 Billion in M&A, and 10 Agentic AI security startups Reshaping 2026",
+  "publisher": "Software Strategies Blog (Louis Columbus)",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-03-28",
+  "url": "https://softwarestrategiesblog.com/2026/03/28/agentic-ai-security-startups-funding-mna-rsac-2026",
+  "summary": "Louis Columbus analyzes consolidation across cybersecurity, contrasting record 2025 M&A and large platform deals with agentic AI security as a capital-light gap, especially MCP security. He advises CISOs to plan for acquisition risk in vendor evaluations.",
+  "tags": [
+   "agentic ai security",
+   "funding gap",
+   "m&a"
+  ],
+  "key_stats": [
+   {
+    "label": "Raised by the top 10 agentic AI security startups (per Crunchbase)",
+    "value": "$3.6 billion"
+   },
+   {
+    "label": "2025 cybersecurity M&A (per Momentum Cyber)",
+    "value": "$96B across 400 transactions (+270% YoY)"
+   },
+   {
+    "label": "Announced by six companies around RSAC 2026",
+    "value": "$392 million"
+   }
+  ]
+ },
+ {
+  "title": "M-Trends 2026: Data, Insights, and Strategies From the Frontlines",
+  "publisher": "Mandiant (Google Cloud)",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-03-23",
+  "url": "https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026",
+  "summary": "Mandiant (Google Cloud) report based on more than 500,000 hours of front-line investigations, describing a landscape split between fast-moving cyber crime and espionage groups with extreme persistence, with guidance on Tier-0 assets, virtualization and SaaS.",
+  "tags": [
+   "annual report",
+   "incident response",
+   "threat landscape"
+  ],
+  "key_stats": [
+   {
+    "label": "Global median dwell time",
+    "value": "14 days (from 11)"
+   },
+   {
+    "label": "Exploits as initial infection vector (6th straight year at top)",
+    "value": "32%"
+   },
+   {
+    "label": "Median time from initial access to hand-off to a secondary threat group",
+    "value": "22 seconds in 2025 (8+ hours in 2022)"
+   }
+  ]
+ },
+ {
+  "title": "Google Completes Acquisition of Wiz",
+  "publisher": "Google Cloud",
+  "publisher_type": "vendor",
+  "kind": "article",
+  "date": "2026-03-11",
+  "url": "https://www.googlecloudpresscorner.com/2026-03-11-Google-Completes-Acquisition-of-Wiz",
+  "summary": "Google press release confirming it has completed its acquisition of cloud and AI security firm Wiz, which joins Google Cloud while keeping its brand and working across AWS, Azure and Oracle Cloud, to build a unified multicloud security platform.",
+  "tags": [
+   "cloud security",
+   "google",
+   "m&a"
+  ],
+  "key_stats": [
+   {
+    "label": "Wiz customers among the Fortune 100",
+    "value": "50%"
+   }
+  ]
+ },
+ {
+  "title": "Announcing the 2026 Cyber 150",
+  "publisher": "IT-Harvest",
+  "publisher_type": "analyst",
+  "kind": "report",
+  "date": "2026-03-09",
+  "url": "https://it-harvest.com/insights/announcing-the-2026-cyber-150",
+  "summary": "IT-Harvest's annual list of the 150 fastest-growing midsize cybersecurity vendors, selected from dashboard data on head count growth with no vendor involvement. AI Security led all categories and the US topped country rankings, ahead of Israel and the UK.",
+  "tags": [
+   "benchmark",
+   "growth companies",
+   "vendor landscape"
+  ],
+  "key_stats": [
+   {
+    "label": "Fastest-growing midsize vendors selected",
+    "value": "150"
+   },
+   {
+    "label": "Qualifying vendors considered",
+    "value": "767"
+   },
+   {
+    "label": "Minimum growth among winners",
+    "value": "25%"
+   }
+  ]
+ },
+ {
+  "title": "2026 Cyber Forecasts (The Current, Issue 12)",
+  "publisher": "Deloitte",
+  "publisher_type": "analyst",
+  "kind": "report",
+  "date": "2026-03-04",
+  "url": "https://www.deloitte.com/us/en/services/consulting/articles/cybersecurity-forecast-for-2026.html",
+  "summary": "Deloitte US's annual cyber forecast (The Current, Issue 12) outlining four priorities for security leaders: Cyber AI, platformization, identity security, and defense and resilience, including governing autonomous AI agents and an 'Agentic SOC'.",
+  "tags": [
+   "2026 outlook",
+   "identity",
+   "platformization"
+  ],
+  "key_stats": []
+ },
+ {
+  "title": "2026 CrowdStrike Global Threat Report: AI Accelerates Adversaries and Reshapes the Attack Surface",
+  "publisher": "CrowdStrike",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-02-24",
+  "url": "https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/",
+  "summary": "CrowdStrike's annual Global Threat Report on 2025 adversary activity, showing AI accelerating attacks and creating a new attack surface with faster breakouts and more cross-domain, edge-device and cloud intrusions, plus defensive guidance.",
+  "tags": [
+   "ai attacks",
+   "annual report",
+   "threat landscape"
+  ],
+  "key_stats": [
+   {
+    "label": "Surge in AI-enabled attacks",
+    "value": "89%"
+   },
+   {
+    "label": "Breakout time",
+    "value": "29 minutes"
+   },
+   {
+    "label": "Fastest recorded eCrime breakout time",
+    "value": "27 seconds"
+   }
+  ]
+ },
+ {
+  "title": "Bridging the Divide: 2026 State of Cybersecurity Report",
+  "publisher": "Ivanti",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-02-12",
+  "url": "https://www.ivanti.com/resources/research-reports/state-of-cybersecurity-report",
+  "summary": "Ivanti's survey of 1,215 security professionals finds a widening 'preparedness gap' across every tracked threat type as attackers weaponize AI. Despite growing budgets and leadership support, teams face AI adoption barriers and exposure-management execution gaps.",
+  "tags": [
+   "preparedness gap",
+   "ransomware",
+   "survey"
+  ],
+  "key_stats": [
+   {
+    "label": "Ransomware preparedness gap",
+    "value": "33 points (63% high/critical risk vs 30% very prepared)"
+   },
+   {
+    "label": "Click-through rate: AI-generated vs human-written phishing",
+    "value": "54% vs 12%"
+   },
+   {
+    "label": "Would or probably would pay a ransomware demand",
+    "value": "54%"
+   }
+  ]
+ },
+ {
+  "title": "Cyber Security Academic Startup Accelerator Programme - Y10 Phase 1",
+  "publisher": "Innovate UK",
+  "publisher_type": "government",
+  "kind": "grant",
+  "date": "2026-02-11",
+  "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2376/overview/1b9b9265-ca4b-4f8c-a0c2-577cb8713642",
+  "summary": "Innovate UK competition, funded by DSIT, that pays for commercialisation of cyber security ideas from UK academic institutions: value proposition development and market validation over short phases, with industry expert support. It closed on 11 February 2026.",
+  "tags": [
+   "accelerator",
+   "research commercialisation",
+   "uk"
+  ],
+  "key_stats": [
+   {
+    "label": "Total budget",
+    "value": "Up to £800,000"
+   },
+   {
+    "label": "Eligible costs per project",
+    "value": "£5,000 to £32,000 (max £16,000 per phase)"
+   }
+  ]
+ },
+ {
+  "title": "2025 State of the Cybersecurity Market: $25B Funding, $76B M&A, and What's Next",
+  "publisher": "Return on Security",
+  "publisher_type": "analyst",
+  "kind": "report",
+  "date": "2026-02-06",
+  "url": "https://www.returnonsecurity.com/p/2025-state-of-the-cybersecurity-market",
+  "summary": "Return on Security's fourth annual market report analyzing 2025 cybersecurity venture funding, M&A, geographic capital flows and public market performance. It grades prior predictions and forecasts 2026, including IPO window closure and services-sector consolidation.",
+  "tags": [
+   "m&a",
+   "venture funding",
+   "year in review"
+  ],
+  "key_stats": [
+   {
+    "label": "2025 cybersecurity venture funding",
+    "value": "$25.1B across 743 deals (+59% YoY)"
+   },
+   {
+    "label": "2025 cybersecurity M&A",
+    "value": "$76.4B across 320 deals"
+   },
+   {
+    "label": "Share of 2025 funding going to AI security",
+    "value": "2.6%"
+   }
+  ]
+ },
+ {
+  "title": "NEW Special Report: Cyber Leaders on 2025 Trends and 2026 Outlook",
+  "publisher": "NightDragon",
+  "publisher_type": "investor",
+  "kind": "report",
+  "date": "2026-01-29",
+  "url": "https://www.nightdragon.com/insights/new-special-report-cyber-leaders-on-2025-trends-and-2026-outlook",
+  "summary": "Fourth annual NightDragon survey of its Advisor Council of CISOs and cyber leaders, tracking 2025 budgets, priorities and risk perceptions and the 2026 outlook. AI emerges as the dominant theme for both investment and risk, alongside identity, insider threat and supply chain concerns.",
+  "tags": [
+   "2026 outlook",
+   "ciso budgets",
+   "survey"
+  ],
+  "key_stats": [
+   {
+    "label": "CISOs whose budgets increased in 2025",
+    "value": "72% (from 64%)"
+   },
+   {
+    "label": "Expecting budget increases in 2026",
+    "value": "56%"
+   },
+   {
+    "label": "Did not decrease cyber spending in any area",
+    "value": "84%"
+   }
+  ]
+ },
+ {
+  "title": "Cyber Security Report 2026",
+  "publisher": "Check Point Research",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-01-28",
+  "url": "https://research.checkpoint.com/2026/cyber-security-report-2026",
+  "summary": "Check Point's annual Security Report finds AI accelerating attacks through faster reconnaissance and social engineering, while ransomware operations fragment into smaller groups using data-only extortion and edge devices become prime entry points.",
+  "tags": [
+   "ai attacks",
+   "annual report",
+   "threat landscape"
+  ],
+  "key_stats": [
+   {
+    "label": "Rise in risky AI prompts in 2025",
+    "value": "97%"
+   },
+   {
+    "label": "Analyzed Model Context Protocols found vulnerable",
+    "value": "40%"
+   }
+  ]
+ },
+ {
+  "title": "State of the Cyber Nation 2025",
+  "publisher": "YL Ventures",
+  "publisher_type": "investor",
+  "kind": "report",
+  "date": "2026-01-12",
+  "url": "https://www.ylventures.com/wp-content/uploads/2026/01/State-of-the-Cyber-Nation-Full-Report.pdf",
+  "summary": "Annual YL Ventures report on the Israeli cybersecurity ecosystem covering 2025 funding rounds, early-stage activity and exits. It is the year-ago edition of the same series as the 2026 report. The document is a PDF and no figures are quoted here.",
+  "tags": [
+   "annual report",
+   "israel",
+   "venture funding"
+  ],
+  "key_stats": []
+ },
+ {
+  "title": "Global Cybersecurity Outlook 2026",
+  "publisher": "World Economic Forum",
+  "publisher_type": "analyst",
+  "kind": "report",
+  "date": "2026-01-12",
+  "url": "https://www.weforum.org/publications/global-cybersecurity-outlook-2026",
+  "summary": "Annual outlook from the World Economic Forum Centre for Cybersecurity, written with Accenture and based on its global executive survey. It finds AI supercharging the cyber arms race, geopolitics shaping how organizations mitigate risk, and cyber-enabled fraud reaching most respondents personally.",
+  "tags": [
+   "2026 outlook",
+   "annual report",
+   "global risks"
+  ],
+  "key_stats": [
+   {
+    "label": "Say AI is the biggest driver of change",
+    "value": "94%"
+   },
+   {
+    "label": "See AI-related vulnerabilities as the fastest-growing risk",
+    "value": "87%"
+   },
+   {
+    "label": "Assess the security of AI tools",
+    "value": "64% (from 37%)"
+   },
+   {
+    "label": "Have been hit by cyber-enabled fraud",
+    "value": "73%"
+   }
+  ]
+ },
+ {
+  "title": "Momentum Cyber's Almanac",
+  "publisher": "Richard Stiennon / IT-Harvest",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-01-08",
+  "url": "https://stiennon.substack.com/p/momentum-cybers-almanac",
+  "summary": "Richard Stiennon reviews Momentum Cyber's Cybersecurity Almanac, documenting 2025's record-breaking cybersecurity M&A, including Google's $32B Wiz acquisition, and investment levels, with a revamped vendor taxonomy covering roughly 1,000 companies.",
+  "tags": [
+   "commentary",
+   "m&a",
+   "year in review"
+  ],
+  "key_stats": [
+   {
+    "label": "2025 cybersecurity M&A",
+    "value": "$96B across 400 transactions (both records)"
+   },
+   {
+    "label": "Deal value growth in 2025",
+    "value": "270%"
+   },
+   {
+    "label": "Invested in cybersecurity in 2025",
+    "value": "$20.7B"
+   }
+  ]
+ },
+ {
+  "title": "Cybersecurity Almanac (Sixth Annual): 2025 Year-End Report",
+  "publisher": "Momentum Cyber",
+  "publisher_type": "investor",
+  "kind": "report",
+  "date": "2026-01-07",
+  "url": "https://momentumcyber.com/momentum-cyber-releases-2025-cybersecurity-almanac/",
+  "summary": "Sixth annual Cybersecurity Almanac: Momentum Cyber's year-end review of 2025 M&A, venture funding, valuations and investor appetite, framing a new capital super-cycle driven by AI and an emerging two-tier market, with the CYBERscape vendor map. The figures quoted are as summarised in Richard Stiennon's review.",
+  "tags": [
+   "m&a",
+   "venture funding",
+   "year in review"
+  ],
+  "key_stats": [
+   {
+    "label": "Cybersecurity M&A in 2025",
+    "value": "$96B across 400 transactions"
+   },
+   {
+    "label": "Deal value growth in 2025",
+    "value": "270%"
+   },
+   {
+    "label": "Invested in cybersecurity in 2025",
+    "value": "$20.7B"
+   }
+  ]
+ },
+ {
+  "title": "What to Expect in 2026 with Cyber, Defense, Quantum and More",
+  "publisher": "NightDragon",
+  "publisher_type": "investor",
+  "kind": "article",
+  "date": "2025-12-23",
+  "url": "https://www.nightdragon.com/insights/what-to-expect-in-2026-with-cyber-defense-quantum-and-more",
+  "summary": "NightDragon portfolio CEOs' predictions for 2026 across cyber, defense and quantum, including production-ready autonomous defense systems, threat intelligence and quantum moving into enterprise workflows, plus risks such as attacks on enterprise applications.",
+  "tags": [
+   "2026 outlook",
+   "defense tech",
+   "predictions"
+  ],
+  "key_stats": [
+   {
+    "label": "Reported increase in agentic traffic in 2025",
+    "value": "6,900%"
+   },
+   {
+    "label": "Share of internet traffic that is machine-based",
+    "value": "More than 50%"
+   }
+  ]
+ },
+ {
+  "title": "Big Ideas 2026: Part 1",
+  "publisher": "Andreessen Horowitz (a16z)",
+  "publisher_type": "investor",
+  "kind": "article",
+  "date": "2025-12-09",
+  "url": "https://a16z.com/newsletter/big-ideas-2026-part-1",
+  "summary": "a16z's annual Big Ideas outlook for 2026, a collection of theses from across the firm. Cybersecurity-relevant predictions include AI closing the cybersecurity hiring gap by automating tier-1 work and agent-native infrastructure becoming table stakes.",
+  "tags": [
+   "2026 outlook",
+   "predictions",
+   "workforce"
+  ],
+  "key_stats": []
+ },
+ {
+  "title": "Six Key Insights from Forgepoint's 2025 Advisory Council",
+  "publisher": "Forgepoint Capital",
+  "publisher_type": "investor",
+  "kind": "article",
+  "date": "2025-12-08",
+  "url": "https://forgepointcap.com/perspectives/ai-security-identity-and-geopolitics-six-key-insights-from-forgepoints-2025-advisory-council-meeting-and-dinner",
+  "summary": "Six takeaways from Forgepoint's Fall 2025 Advisory Council meeting: AI as the key differentiator in a strong cyber market, shifting CISO priorities toward AI governance and non-human identities, 'shadow AI' risk and an IPO window expected to reopen in 2026.",
+  "tags": [
+   "ai",
+   "ciso priorities",
+   "ipo window"
+  ],
+  "key_stats": [
+   {
+    "label": "Stakeholders at the Nov 18, 2025 event",
+    "value": "180+"
+   },
+   {
+    "label": "Companies that have adopted GenAI (cited McKinsey)",
+    "value": "Nearly 80%"
+   }
+  ]
+ },
+ {
+  "title": "NightDragon Market Report: Autonomous Defense",
+  "publisher": "NightDragon",
+  "publisher_type": "investor",
+  "kind": "report",
+  "date": "2025-11-13",
+  "url": "https://www.nightdragon.com/insights/research/nightdragon-market-report-autonomous-defense/",
+  "summary": "NightDragon market report arguing that autonomous systems are turning defense into a faster, cheaper, technology-driven endeavor, with autonomy framed as a 'Sixth Domain' of warfare. It covers ecosystem momentum and the infrastructure needed to scale autonomy safely.",
+  "tags": [
+   "autonomy",
+   "defense tech",
+   "market report"
+  ],
+  "key_stats": [
+   {
+    "label": "NightDragon strategic investments in the space",
+    "value": "4"
+   }
+  ]
+ },
+ {
+  "title": "State of Cyber Q3 2025",
+  "publisher": "IT-Harvest",
+  "publisher_type": "analyst",
+  "kind": "report",
+  "date": "2025-10-02",
+  "url": "https://it-harvest.com/insights/state-of-cyber-q3-2025",
+  "summary": "IT-Harvest's quarterly read on the cybersecurity industry, tracking hiring, funding and M&A from its vendor dashboard. Q3 2025 saw a modest hiring slowdown, while investment and M&A stayed strong and AI Security grew to overtake IoT security in vendor count.",
+  "tags": [
+   "ai security",
+   "m&a",
+   "venture funding"
+  ],
+  "key_stats": [
+   {
+    "label": "Funding year-to-date",
+    "value": "$12.9 billion (2024 total: $16 billion)"
+   },
+   {
+    "label": "Active cybersecurity companies tracked",
+    "value": "3,952"
+   },
+   {
+    "label": "AI Security vendors tracked",
+    "value": "172"
+   }
+  ]
+ },
+ {
+  "title": "AI Cyber Challenge (AIxCC)",
+  "publisher": "DARPA",
+  "publisher_type": "government",
+  "kind": "grant",
+  "date": "2025-08-01",
+  "url": "https://www.darpa.mil/research/programs/ai-cyber",
+  "summary": "DARPA's two-year AI Cyber Challenge (2023-2025), run with ARPA-H and AI companies, to build AI-driven cyber reasoning systems that find and fix vulnerabilities in critical open-source software. Finals were held at DEF CON 2025; the program is now complete.",
+  "tags": [
+   "ai security",
+   "darpa",
+   "prize challenge"
+  ],
+  "key_stats": [
+   {
+    "label": "Cumulative prizes",
+    "value": "$29.5 million"
+   },
+   {
+    "label": "Top prize at the final competition",
+    "value": "$4 million"
+   }
+  ]
+ },
+ {
+  "title": "Security for Agents and Agents for Security: The Next Cybersecurity Frontier",
+  "publisher": "Menlo Ventures",
+  "publisher_type": "investor",
+  "kind": "article",
+  "date": "2025-07-29",
+  "url": "https://menlovc.com/perspective/security-for-agents-and-agents-for-security-the-next-cybersecurity-frontier",
+  "summary": "Menlo Ventures thesis that AI agents break traditional security models by acting autonomously with broad system access, requiring a new 'security for agents' framework, while agents also power autonomous defense that addresses the cyber labor shortage.",
+  "tags": [
+   "ai agents",
+   "market thesis",
+   "workforce"
+  ],
+  "key_stats": [
+   {
+    "label": "Unfilled cybersecurity positions worldwide (cited)",
+    "value": "3.5 million"
+   },
+   {
+    "label": "Boost to data accessed and threat volumes from AI agents",
+    "value": "100x"
+   },
+   {
+    "label": "Security leaders saying organizations aren't ready for AI-powered threats",
+    "value": "60%"
+   }
+  ]
+ },
+ {
+  "title": "AI, Risk, and the Road Ahead: Key Findings from the 2025 CISO Village Survey",
+  "publisher": "Team8",
+  "publisher_type": "investor",
+  "kind": "report",
+  "date": "2025-07-17",
+  "url": "https://team8.vc/ciso-village-survey-2025",
+  "summary": "Survey of 110+ enterprise security leaders on how AI is reshaping security priorities, risks and budgets in 2025, covering AI-driven attacks, AI agent adoption, workforce disruption, tooling preferences and budget trends.",
+  "tags": [
+   "ai",
+   "ciso budgets",
+   "survey"
+  ],
+  "key_stats": [
+   {
+    "label": "CISOs reporting an AI-generated attack in the past year",
+    "value": "1 in 4"
+   },
+   {
+    "label": "CISOs who believe SOC analysts will be the first roles replaced by AI",
+    "value": "77%"
+   },
+   {
+    "label": "CISOs preferring best-of-breed over platform consolidation",
+    "value": "60%"
+   }
+  ]
+ },
+ {
+  "title": "The race to secure enterprise AI",
+  "publisher": "Insight Partners",
+  "publisher_type": "investor",
+  "kind": "article",
+  "date": "2025-07-16",
+  "url": "https://www.insightpartners.com/ideas/securing-ai",
+  "summary": "First in an Insight Partners series on AI's impact on cybersecurity, mapping near-term momentum in AI firewall capabilities (guardrails, prompt filtering, threat detection) and longer-term opportunity in securing AI agents, model development and the AI supply chain.",
+  "tags": [
+   "ai security",
+   "consolidation",
+   "market thesis"
+  ],
+  "key_stats": [
+   {
+    "label": "Rise in genAI-related traffic through 2024 (citing Palo Alto Networks)",
+    "value": "890%"
+   }
+  ]
+ },
+ {
+  "title": "State of Cybersecurity Resilience 2025",
+  "publisher": "Accenture",
+  "publisher_type": "analyst",
+  "kind": "report",
+  "date": "2025-06-25",
+  "url": "https://www.accenture.com/en/insights/security/state-cybersecurity-2025",
+  "summary": "Accenture's State of Cybersecurity Resilience 2025 finds AI-enabled threats outpacing most organizations' defenses, with only a small minority strong in both cyber strategy and capability. It recommends fit-for-purpose governance and embedding AI security by design.",
+  "tags": [
+   "ai",
+   "maturity",
+   "resilience"
+  ],
+  "key_stats": [
+   {
+    "label": "Companies lacking the maturity to counter AI-enabled threats",
+    "value": "90%"
+   },
+   {
+    "label": "Organizations in the Reinvention-Ready Zone",
+    "value": "10%"
+   },
+   {
+    "label": "Organizations in the Exposed Zone",
+    "value": "63%"
+   }
+  ]
+ },
+ {
+  "title": "Cybercrime To Cost The World $12.2 Trillion Annually By 2031 (Official Cybercrime Report)",
+  "publisher": "Cybersecurity Ventures",
+  "publisher_type": "analyst",
+  "kind": "report",
+  "date": "2025-05-28",
+  "url": "https://cybersecurityventures.com/official-cybercrime-report-2025/",
+  "summary": "Cybersecurity Ventures' official cybercrime forecast, framing global cybercrime as the world's third-largest economy ('Cyber Rica') driven by Russian and Chinese actors, cryptocrime and AI-enhanced attacks. It urges proactive defenses and post-quantum preparation.",
+  "tags": [
+   "cybercrime",
+   "forecast",
+   "market-sizing"
+  ],
+  "key_stats": [
+   {
+    "label": "Forecast global cybercrime cost in 2025",
+    "value": "$10.5 trillion"
+   },
+   {
+    "label": "Forecast annual cybercrime cost by 2031",
+    "value": "$12.2 trillion"
+   },
+   {
+    "label": "Cybercrime growth rate through 2031",
+    "value": "2.5% annually"
+   }
+  ]
+ },
+ {
+  "title": "The Next $100B Cybersecurity Opportunity",
+  "publisher": "Menlo Ventures",
+  "publisher_type": "investor",
+  "kind": "article",
+  "date": "2025-03-19",
+  "url": "https://menlovc.com/perspective/the-next-100b-cybersecurity-opportunity",
+  "summary": "Menlo Ventures essay published after Google announced its acquisition of Wiz, arguing AI is the next platform shift in cybersecurity. It identifies markets that will compound into $100B+ opportunities and new $10B+ categories such as AI guardrails and AI-driven code security.",
+  "tags": [
+   "ai security",
+   "m&a",
+   "market-sizing"
+  ],
+  "key_stats": [
+   {
+    "label": "Google's announced acquisition of Wiz",
+    "value": "$33B"
+   },
+   {
+    "label": "Estimated unfilled cybersecurity positions worldwide",
+    "value": "3.4 million"
+   },
+   {
+    "label": "Share of new code generated with AI assistance at some enterprises",
+    "value": "Up to 80%"
+   }
+  ]
+ },
+ {
+  "title": "Special Report: Israeli Cyber Startups M&A Landscape 2024",
+  "publisher": "NightDragon",
+  "publisher_type": "investor",
+  "kind": "report",
+  "date": "2025-03-12",
+  "url": "https://www.nightdragon.com/insights/research/special-report-israeli-cyber-startups-ma-landscape-2024/",
+  "summary": "NightDragon analysis of exits by VC-backed Israeli cyber startups, finding companies acquired for more money in less time, with most $100M+ exits occurring after a seed or Series A round. It predicts continued M&A strength in Security for AI and unified remediation.",
+  "tags": [
+   "exits",
+   "israel",
+   "m&a"
+  ],
+  "key_stats": [
+   {
+    "label": "Acquisitions of VC-backed Israeli cyber companies over six years",
+    "value": "116"
+   },
+   {
+    "label": "Combined exit value over six years",
+    "value": "More than $23B"
+   },
+   {
+    "label": "Exits at or above $100M",
+    "value": "51 (44%)"
+   }
+  ]
+ },
+ {
+  "title": "NightDragon Special Report: Cyber Leaders on 2024 Trends and 2025 Outlook",
+  "publisher": "NightDragon",
+  "publisher_type": "investor",
+  "kind": "report",
+  "date": "2025-03-11",
+  "url": "https://www.nightdragon.com/insights/research/nightdragon-special-report-cyber-leaders-on-2024-trends-and-2025-outlook/",
+  "summary": "Third annual anonymous survey of NightDragon's Advisor Council (100 CISOs and cyber leaders) on budgets heading into 2025. It finds most maintaining or increasing spending while vendors are pushed to show measurable business value.",
+  "tags": [
+   "2025 outlook",
+   "ciso budgets",
+   "survey"
+  ],
+  "key_stats": [
+   {
+    "label": "CISOs reporting a decrease in cyber spending for 2025",
+    "value": "29%"
+   },
+   {
+    "label": "Anticipating budget growth in 2025",
+    "value": "50%"
+   },
+   {
+    "label": "CISOs and cyber leaders surveyed",
+    "value": "100"
+   }
+  ]
+ },
+ {
+  "title": "Cybersecurity Innovation for Cyberinfrastructure (CICI), NSF 25-531",
+  "publisher": "U.S. National Science Foundation",
+  "publisher_type": "government",
+  "kind": "grant",
+  "date": "2025-01-03",
+  "url": "https://www.nsf.gov/funding/opportunities/cici-cybersecurity-innovation-cyberinfrastructure",
+  "summary": "NSF funding program for developing, deploying and integrating advanced cybersecurity solutions into scientific cyberinfrastructure, across four areas including reference security datasets and integrity of AI-ready data. Recurring annual deadline; next due January 20, 2027.",
+  "tags": [
+   "cyberinfrastructure",
+   "nsf",
+   "research funding"
+  ],
+  "key_stats": [
+   {
+    "label": "Total program funding",
+    "value": "$8M to $12M"
+   },
+   {
+    "label": "Estimated awards",
+    "value": "12 to 20"
+   },
+   {
+    "label": "Next proposal deadline",
+    "value": "January 20, 2027"
+   }
+  ]
+ }
+]

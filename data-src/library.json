@@ -1,0 +1,1196 @@
+[
+ {
+  "title": "Gartner’s Top Strategic Technology Trends for 2027: Autonomous Exposure Remediation",
+  "published": "2026-10-16",
+  "doc_kind": "Strategic Technology Trends",
+  "analysts": [
+   "AI",
+   "Cybersecurity Insights Team"
+  ],
+  "topics": [
+   "emerging technology adoption"
+  ],
+  "gartner_id": "G00855973",
+  "minutes": 10,
+  "url": "https://www.gartner.com/document-reader/document/8476545",
+  "file": "Gartner’s Top Strategic Technology Trends for 2027_ Autonomous Exposure Remediation.pdf"
+ },
+ {
+  "title": "Prioritize and Compensate: Exposure Management for the AI Era",
+  "published": "2026-10-14",
+  "doc_kind": "AI Reality Check",
+  "analysts": [
+   "Craig Lawson",
+   "Mitchell Schneider",
+   "+1 more"
+  ],
+  "topics": [
+   "security operations"
+  ],
+  "gartner_id": "G00845597",
+  "minutes": 18,
+  "url": "https://www.gartner.com/document-reader/document/8507777",
+  "file": "Prioritize and Compensate_ Exposure Management for the AI Era.pdf"
+ },
+ {
+  "title": "Toolkit: DevSecOps Policy and Standard Templates",
+  "published": "2026-08-27",
+  "doc_kind": "Toolkit",
+  "analysts": [
+   "Angela Zhao",
+   "Jason Gross",
+   "+1 more"
+  ],
+  "topics": [
+   "application security"
+  ],
+  "gartner_id": "G00858379",
+  "minutes": 3,
+  "url": "https://www.gartner.com/document-reader/document/8313553",
+  "file": "Toolkit_ DevSecOps Policy and Standard Templates.pdf"
+ },
+ {
+  "title": "Use Policy as Code to Operationalize Data Governance",
+  "published": "2026-08-17",
+  "doc_kind": "Research",
+  "analysts": [
+   "Michael Simone",
+   "Thornton Craig",
+   "Anurag Raj"
+  ],
+  "topics": [
+   "building ai and agentic foundations",
+   "evolving governance for ai speed"
+  ],
+  "gartner_id": "G00849024",
+  "minutes": 11,
+  "url": null,
+  "file": "Use Policy as Code to Operationalize Data Governance.pdf"
+ },
+ {
+  "title": "Magic Quadrant for AI Applications in IT Service Management",
+  "published": "2026-08-17",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Chris Matchett",
+   "Luis Fernandez",
+   "+1 more"
+  ],
+  "topics": [
+   "it operations optimization"
+  ],
+  "gartner_id": "G00841606",
+  "minutes": 35,
+  "url": "https://www.gartner.com/document-reader/document/8270821",
+  "file": "Magic Quadrant for AI Applications in IT Service Management.pdf"
+ },
+ {
+  "title": "Cybersecurity Trend: Frontier AI Models Are Transforming Vulnerability Management Strategies",
+  "published": "2026-08-06",
+  "doc_kind": "Cybersecurity Trend",
+  "analysts": [
+   "Rob McMillan",
+   "Alex Michaels"
+  ],
+  "topics": [
+   "cyber risk"
+  ],
+  "gartner_id": "G00859901",
+  "minutes": 10,
+  "url": "https://www.gartner.com/document-reader/document/8236693",
+  "file": "Cybersecurity Trend_ Frontier AI Models Are Transforming Vulnerability Management Strategies.pdf"
+ },
+ {
+  "title": "Magic Quadrant for IT Service Management Platforms",
+  "published": "2026-07-27",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Rich Doheny",
+   "Jen Lichucki"
+  ],
+  "topics": [
+   "it operations optimization"
+  ],
+  "gartner_id": "G00841605",
+  "minutes": 47,
+  "url": "https://www.gartner.com/document-reader/document/8168829",
+  "file": "Magic Quadrant for IT Service Management Platforms.pdf"
+ },
+ {
+  "title": "Critical Capabilities for IT Service Management Platforms",
+  "published": "2026-07-27",
+  "doc_kind": "Critical Capabilities",
+  "analysts": [
+   "Jen Lichucki",
+   "Rich Doheny"
+  ],
+  "topics": [
+   "it operations optimization"
+  ],
+  "gartner_id": "G00847064",
+  "minutes": 32,
+  "url": "https://www.gartner.com/document-reader/document/8177929",
+  "file": "Critical Capabilities for IT Service Management Platforms.pdf"
+ },
+ {
+  "title": "Emerging Tech: Autonomous Remediation Is the Next Frontier of Exposure Management",
+  "published": "2026-07-23",
+  "doc_kind": "Emerging Tech",
+  "analysts": [
+   "Elizabeth Kim",
+   "Charanpal Bhogal"
+  ],
+  "topics": [],
+  "gartner_id": "G00846747",
+  "minutes": 10,
+  "url": "https://www.gartner.com/document-reader/document/8162429",
+  "file": "Emerging Tech_ Autonomous Remediation Is the Next Frontier of Exposure Management.pdf"
+ },
+ {
+  "title": "Hype Cycle for Application Security, 2026",
+  "published": "2026-07-21",
+  "doc_kind": "Hype Cycle",
+  "analysts": [
+   "Dionisio Zumerle"
+  ],
+  "topics": [
+   "scaling secure-by-design",
+   "cxo leadership",
+   "modernizing cybersecurity architecture and technology"
+  ],
+  "gartner_id": "G00846821",
+  "minutes": 97,
+  "url": null,
+  "file": "Hype Cycle for Application Security, 2026.pdf"
+ },
+ {
+  "title": "Magic Quadrant for Observability Platforms",
+  "published": "2026-07-13",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Padraig Byrne",
+   "Martin Caren",
+   "D.B. Cummings",
+   "Neil Young"
+  ],
+  "topics": [],
+  "gartner_id": "G00840178",
+  "minutes": 49,
+  "url": null,
+  "file": "Magic Quadrant for Observability Platforms.pdf"
+ },
+ {
+  "title": "Critical Capabilities for Observability Platforms",
+  "published": "2026-07-13",
+  "doc_kind": "Critical Capabilities",
+  "analysts": [
+   "Martin Caren",
+   "Padraig Byrne",
+   "D.B. Cummings",
+   "Neil Young"
+  ],
+  "topics": [],
+  "gartner_id": "G00840254",
+  "minutes": 39,
+  "url": null,
+  "file": "Critical Capabilities for Observability Platforms.pdf"
+ },
+ {
+  "title": "Accelerate Patching of AI-Discovered Vulnerabilities Without Disrupting Employees",
+  "published": "2026-06-20",
+  "doc_kind": "AI Reality Check",
+  "analysts": [
+   "Robin Milton-Schonemann",
+   "Todd Larivee",
+   "+1 more"
+  ],
+  "topics": [
+   "digital workplace platforms"
+  ],
+  "gartner_id": "G00855016",
+  "minutes": 12,
+  "url": "https://www.gartner.com/document-reader/document/8027601",
+  "file": "Accelerate Patching of AI-Discovered Vulnerabilities Without Disrupting Employees.pdf"
+ },
+ {
+  "title": "Magic Quadrant for Software Supply Chain Security",
+  "published": "2026-06-17",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Aaron Lord",
+   "Johnny Walters",
+   "+1 more"
+  ],
+  "topics": [
+   "software engineering technologies and ai solutions"
+  ],
+  "gartner_id": "G00843814",
+  "minutes": 45,
+  "url": "https://www.gartner.com/document-reader/document/8014069",
+  "file": "Magic Quadrant for Software Supply Chain Security.pdf"
+ },
+ {
+  "title": "Critical Capabilities for AI Governance Platforms",
+  "published": "2026-06-17",
+  "doc_kind": "Critical Capabilities",
+  "analysts": [
+   "Sumit Agarwal",
+   "Lauren Kornutick",
+   "+3 more"
+  ],
+  "topics": [
+   "ai, agents and analytics"
+  ],
+  "gartner_id": "G00845612",
+  "minutes": 41,
+  "url": "https://www.gartner.com/document-reader/document/8012669",
+  "file": "Critical Capabilities for AI Governance Platforms.pdf"
+ },
+ {
+  "title": "Magic Quadrant for AI Governance Platforms",
+  "published": "2026-06-16",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Lauren Kornutick",
+   "Sumit Agarwal",
+   "+3 more"
+  ],
+  "topics": [
+   "ai, agents and analytics"
+  ],
+  "gartner_id": "G00841467",
+  "minutes": 52,
+  "url": "https://www.gartner.com/document-reader/document/8006369",
+  "file": "Magic Quadrant for AI Governance Platforms.pdf"
+ },
+ {
+  "title": "Magic Quadrant for DevSecOps Platforms",
+  "published": "2026-06-15",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Keith Mann",
+   "Thomas Murphy",
+   "+1 more"
+  ],
+  "topics": [
+   "software engineering technologies and ai solutions"
+  ],
+  "gartner_id": "G00841436",
+  "minutes": 34,
+  "url": "https://www.gartner.com/document-reader/document/7995637",
+  "file": "Magic Quadrant for DevSecOps Platforms.pdf"
+ },
+ {
+  "title": "Beyond Mythos: Weathering the Hype and Reality of the “AI Vulnerability Storm”",
+  "published": "2026-06-08",
+  "doc_kind": "AI Reality Check",
+  "analysts": [
+   "Mark Cooper"
+  ],
+  "topics": [
+   "business architecture investment"
+  ],
+  "gartner_id": "G00854910",
+  "minutes": 10,
+  "url": "https://www.gartner.com/document-reader/document/7971937",
+  "file": "Beyond Mythos_ Weathering the Hype and Reality of the “AI Vulnerability Storm”.pdf"
+ },
+ {
+  "title": "Hype Cycle for Security Operations, 2026",
+  "published": "2026-06-05",
+  "doc_kind": "Hype Cycle",
+  "analysts": [
+   "Darren Livingstone",
+   "Jonathan Nunez"
+  ],
+  "topics": [
+   "security operations"
+  ],
+  "gartner_id": "G00846365",
+  "minutes": 116,
+  "url": "https://www.gartner.com/document-reader/document/7962373",
+  "file": "Hype Cycle for Security Operations, 2026.pdf"
+ },
+ {
+  "title": "Hype Cycle for Risk, Compliance and Audit Technologies, 2026",
+  "published": "2026-06-04",
+  "doc_kind": "Hype Cycle",
+  "analysts": [
+   "Nicholas Sworek",
+   "Antonia Donaldson",
+   "+2 more"
+  ],
+  "topics": [],
+  "gartner_id": "G00854642",
+  "minutes": 105,
+  "url": "https://www.gartner.com/document-reader/document/7957873",
+  "file": "Hype Cycle for Risk, Compliance and Audit Technologies, 2026.pdf"
+ },
+ {
+  "title": "Cybersecurity Threat: Software Supply Chain Risks",
+  "published": "2026-05-28",
+  "doc_kind": "Cybersecurity Threat",
+  "analysts": [
+   "Jason Gross",
+   "Oscar Isaka",
+   "+2 more"
+  ],
+  "topics": [
+   "application security"
+  ],
+  "gartner_id": "G00855026",
+  "minutes": 9,
+  "url": "https://www.gartner.com/document-reader/document/7852981",
+  "file": "Cybersecurity Threat_ Software Supply Chain Risks.pdf"
+ },
+ {
+  "title": "Maximize Security Controls With Continuous IT Vendor Risk Detection",
+  "published": "2026-05-20",
+  "doc_kind": "Research",
+  "analysts": [
+   "Andrea Lanzavecchia"
+  ],
+  "topics": [
+   "preparing it procurement for disruption"
+  ],
+  "gartner_id": "G00845869",
+  "minutes": 6,
+  "url": null,
+  "file": "Maximize Security Controls With Continuous IT Vendor Risk Detection.pdf"
+ },
+ {
+  "title": "Magic Quadrant for Technical Debt Management Tools",
+  "published": "2026-05-20",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Tigran Egiazarov",
+   "Howard Dodd",
+   "Aaron Harrison"
+  ],
+  "topics": [
+   "change the conversation on technical debt management",
+   "establish foundations for ai-ready software engineering technology",
+   "modernize enterprise applications"
+  ],
+  "gartner_id": "G00841444",
+  "minutes": 35,
+  "url": null,
+  "file": "Magic Quadrant for Technical Debt Management Tools.pdf"
+ },
+ {
+  "title": "Magic Quadrant for Enterprise AI Coding Agents",
+  "published": "2026-05-20",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Philip Walsh",
+   "Keith Holloway",
+   "+3 more"
+  ],
+  "topics": [
+   "software engineering technologies and ai solutions"
+  ],
+  "gartner_id": "G00841434",
+  "minutes": 53,
+  "url": "https://www.gartner.com/document-reader/document/7879277",
+  "file": "Magic Quadrant for Enterprise AI Coding Agents.pdf"
+ },
+ {
+  "title": "Critical Capabilities for Enterprise AI Coding Agents",
+  "published": "2026-05-20",
+  "doc_kind": "Critical Capabilities",
+  "analysts": [
+   "Nitish Tyagi",
+   "Matt Brasier",
+   "+2 more"
+  ],
+  "topics": [
+   "software engineering technologies and ai solutions"
+  ],
+  "gartner_id": "G00843520",
+  "minutes": 36,
+  "url": "https://www.gartner.com/document-reader/document/7882777",
+  "file": "Critical Capabilities for Enterprise AI Coding Agents.pdf"
+ },
+ {
+  "title": "Keys to DevSecOps Success",
+  "published": "2026-05-15",
+  "doc_kind": "AI Reality Check",
+  "analysts": [
+   "Bill Holz"
+  ],
+  "topics": [],
+  "gartner_id": "G00848018",
+  "minutes": 36,
+  "url": "https://www.gartner.com/document-reader/document/7865181",
+  "file": "Keys to DevSecOps Success.pdf"
+ },
+ {
+  "title": "Pivotal Moment: Capitalize on Mythos Hype to Fix Your Exposure and Vulnerability Management",
+  "published": "2026-05-13",
+  "doc_kind": "Pivotal Moment",
+  "analysts": [
+   "Dhivya Poole",
+   "Jonathan Nunez",
+   "+2 more"
+  ],
+  "topics": [
+   "security operations"
+  ],
+  "gartner_id": "G00854786",
+  "minutes": 6,
+  "url": "https://www.gartner.com/document-reader/document/7851581",
+  "file": "Pivotal Moment_ Capitalize on Mythos Hype to Fix Your Exposure and Vulnerability Management.pdf"
+ },
+ {
+  "title": "Critical Capabilities for Process Intelligence Platforms",
+  "published": "2026-05-12",
+  "doc_kind": "Critical Capabilities",
+  "analysts": [
+   "David Sugden",
+   "Tushar Srivastava",
+   "+1 more"
+  ],
+  "topics": [
+   "ai, automation and emerging technology management"
+  ],
+  "gartner_id": "G00840853",
+  "minutes": 57,
+  "url": "https://www.gartner.com/document-reader/document/7843781",
+  "file": "Critical Capabilities for Process Intelligence Platforms.pdf"
+ },
+ {
+  "title": "Magic Quadrant for Process Intelligence Platforms",
+  "published": "2026-05-05",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Tushar Srivastava",
+   "David Sugden",
+   "+1 more"
+  ],
+  "topics": [
+   "ai, automation and emerging technology management"
+  ],
+  "gartner_id": "G00840852",
+  "minutes": 55,
+  "url": "https://www.gartner.com/document-reader/document/7810417",
+  "file": "Magic Quadrant for Process Intelligence Platforms.pdf"
+ },
+ {
+  "title": "Magic Quadrant for Cyberthreat Intelligence Technologies",
+  "published": "2026-05-04",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Jonathan Nunez",
+   "Carlos De Sola Caraballo",
+   "Jaime Anderson"
+  ],
+  "topics": [
+   "defending against accelerating cyberthreats"
+  ],
+  "gartner_id": "G00839252",
+  "minutes": 69,
+  "url": null,
+  "file": "Magic Quadrant for Cyberthreat Intelligence Technologies.pdf"
+ },
+ {
+  "title": "Tool: Map Cybersecurity ODMs to Cybersecurity Frameworks",
+  "published": "2026-05-01",
+  "doc_kind": "Tool",
+  "analysts": [
+   "Paul Furtado",
+   "Lisa Neubauer"
+  ],
+  "topics": [
+   "technology and data management"
+  ],
+  "gartner_id": "G00853881",
+  "minutes": 1,
+  "url": "https://www.gartner.com/document-reader/document/7798253",
+  "file": "Tool_ Map Cybersecurity ODMs to Cybersecurity Frameworks.pdf"
+ },
+ {
+  "title": "Hype Cycle for Cyber-Risk Management, 2026",
+  "published": "2026-04-27",
+  "doc_kind": "Hype Cycle",
+  "analysts": [
+   "Deepti Gopal",
+   "Pedro Pablo Perea de Duenas"
+  ],
+  "topics": [
+   "cyber risk"
+  ],
+  "gartner_id": "G00846807",
+  "minutes": 93,
+  "url": "https://www.gartner.com/document-reader/document/7772353",
+  "file": "Hype Cycle for Cyber-Risk Management, 2026.pdf"
+ },
+ {
+  "title": "Magic Quadrant for Third-Party Risk Management Tools for Assurance Leaders",
+  "published": "2026-04-06",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Antonia Donaldson",
+   "Nicholas Sworek"
+  ],
+  "topics": [],
+  "gartner_id": "G00839681",
+  "minutes": 36,
+  "url": "https://www.gartner.com/document-reader/document/7674561",
+  "file": "Magic Quadrant for Third-Party Risk Management Tools for Assurance Leaders.pdf"
+ },
+ {
+  "title": "Reference Architecture Brief: Application Security",
+  "published": "2026-03-27",
+  "doc_kind": "Reference Architecture Brief",
+  "analysts": [
+   "Greg Harris"
+  ],
+  "topics": [],
+  "gartner_id": "G00846362",
+  "minutes": 21,
+  "url": "https://www.gartner.com/document-reader/document/7645929",
+  "file": "Reference Architecture Brief_ Application Security.pdf"
+ },
+ {
+  "title": "Journey Guide to Applying AI to DevSecOps",
+  "published": "2026-03-25",
+  "doc_kind": "Journey Guide",
+  "analysts": [
+   "Sarah Baumunk",
+   "Manjunath Bhat",
+   "+2 more"
+  ],
+  "topics": [
+   "software engineering practices and delivery"
+  ],
+  "gartner_id": "G00842473",
+  "minutes": 18,
+  "url": "https://www.gartner.com/document-reader/document/7633632",
+  "file": "Journey Guide to Applying AI to DevSecOps.pdf"
+ },
+ {
+  "title": "Market Guide for Adversarial Exposure Validation",
+  "published": "2026-03-24",
+  "doc_kind": "Market Guide",
+  "analysts": [
+   "Dhivya Poole",
+   "Mitchell Schneider",
+   "+1 more"
+  ],
+  "topics": [
+   "security operations"
+  ],
+  "gartner_id": "G00834008",
+  "minutes": 22,
+  "url": "https://www.gartner.com/document-reader/document/7630529",
+  "file": "Market Guide for Adversarial Exposure Validation.pdf"
+ },
+ {
+  "title": "Critical Capabilities for Integration Platform as a Service",
+  "published": "2026-03-17",
+  "doc_kind": "Critical Capabilities",
+  "analysts": [
+   "Shrey Pasricha",
+   "Andrew Humphreys",
+   "+2 more"
+  ],
+  "topics": [
+   "software engineering technologies and ai solutions"
+  ],
+  "gartner_id": "G00836354",
+  "minutes": 38,
+  "url": "https://www.gartner.com/document-reader/document/7597565",
+  "file": "Critical Capabilities for Integration Platform as a Service.pdf"
+ },
+ {
+  "title": "Magic Quadrant for Integration Platform as a Service",
+  "published": "2026-03-16",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Andrew Humphreys",
+   "Keith Guttridge",
+   "+2 more"
+  ],
+  "topics": [
+   "software engineering technologies and ai solutions"
+  ],
+  "gartner_id": "G00836353",
+  "minutes": 57,
+  "url": "https://www.gartner.com/document-reader/document/7591233",
+  "file": "Magic Quadrant for Integration Platform as a Service.pdf"
+ },
+ {
+  "title": "Market Guide for DevOps Continuous Compliance Automation Tools",
+  "published": "2026-03-02",
+  "doc_kind": "Market Guide",
+  "analysts": [
+   "Daniel Betts",
+   "George Spafford",
+   "+2 more"
+  ],
+  "topics": [
+   "it operations optimization"
+  ],
+  "gartner_id": "G00847350",
+  "minutes": 14,
+  "url": "https://www.gartner.com/document-reader/document/7517953",
+  "file": "Market Guide for DevOps Continuous Compliance Automation Tools.pdf"
+ },
+ {
+  "title": "Market Guide for Guardian Agents",
+  "published": "2026-02-25",
+  "doc_kind": "Market Guide",
+  "analysts": [
+   "Avivah Litan",
+   "Daryl Plummer",
+   "+5 more"
+  ],
+  "topics": [
+   "ai engineering and operations"
+  ],
+  "gartner_id": "G00836388",
+  "minutes": 35,
+  "url": "https://www.gartner.com/document-reader/document/7509053",
+  "file": "Market Guide for Guardian Agents.pdf"
+ },
+ {
+  "title": "Emerging Tech: The Future of Exposure Management Will Be Preemptive — Driven by Autonomous Interdiction",
+  "published": "2026-02-13",
+  "doc_kind": "Emerging Tech",
+  "analysts": [
+   "Elizabeth Kim",
+   "Luis Castillo",
+   "+2 more"
+  ],
+  "topics": [],
+  "gartner_id": "G00845340",
+  "minutes": 13,
+  "url": "https://www.gartner.com/document-reader/document/7438562",
+  "file": "Emerging Tech_ The Future of Exposure Management Will Be Preemptive — Driven by Autonomous Interdiction.pdf"
+ },
+ {
+  "title": "Reference Architecture Brief: DevSecOps Platform",
+  "published": "2026-02-12",
+  "doc_kind": "Reference Architecture Brief",
+  "analysts": [
+   "Bill Holz",
+   "Chris Saunderson",
+   "+1 more"
+  ],
+  "topics": [],
+  "gartner_id": "G00845955",
+  "minutes": 35,
+  "url": "https://www.gartner.com/document-reader/document/7432262",
+  "file": "Reference Architecture Brief_ DevSecOps Platform.pdf"
+ },
+ {
+  "title": "Critical Capabilities for Decision Intelligence Platforms",
+  "published": "2026-01-27",
+  "doc_kind": "Critical Capabilities",
+  "analysts": [
+   "Carlie Idoine",
+   "David Pidsley",
+   "+3 more"
+  ],
+  "topics": [
+   "ai, agents and analytics"
+  ],
+  "gartner_id": "G00827620",
+  "minutes": 52,
+  "url": "https://www.gartner.com/document-reader/document/7367030",
+  "file": "Critical Capabilities for Decision Intelligence Platforms.pdf"
+ },
+ {
+  "title": "Magic Quadrant for Decision Intelligence Platforms",
+  "published": "2026-01-26",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "David Pidsley",
+   "Carlie Idoine",
+   "+3 more"
+  ],
+  "topics": [
+   "ai, agents and analytics"
+  ],
+  "gartner_id": "G00827619",
+  "minutes": 60,
+  "url": "https://www.gartner.com/document-reader/document/7363830",
+  "file": "Magic Quadrant for Decision Intelligence Platforms.pdf"
+ },
+ {
+  "title": "Consult the Board: Cyber Risk Management and Quantification",
+  "published": "2026-01-07",
+  "doc_kind": "Consult the Board",
+  "analysts": [
+   "Consult the Board Research Team"
+  ],
+  "topics": [],
+  "gartner_id": "G00845426",
+  "minutes": 27,
+  "url": "https://www.gartner.com/document-reader/document/7320230",
+  "file": "Consult the Board_ Cyber Risk Management and Quantification.pdf"
+ },
+ {
+  "title": "Magic Quadrant for Exposure Assessment Platforms",
+  "published": "2025-11-10",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Mitchell Schneider",
+   "Dhivya Poole",
+   "+1 more"
+  ],
+  "topics": [
+   "security operations"
+  ],
+  "gartner_id": "G00808226",
+  "minutes": 64,
+  "url": "https://www.gartner.com/document-reader/document/7159430",
+  "file": "Magic Quadrant for Exposure Assessment Platforms.pdf"
+ },
+ {
+  "title": "Market Guide for AI Governance Platforms",
+  "published": "2025-11-04",
+  "doc_kind": "Market Guide",
+  "analysts": [
+   "Lauren Kornutick",
+   "Sumit Agarwal",
+   "+4 more"
+  ],
+  "topics": [
+   "ai, agents and analytics"
+  ],
+  "gartner_id": "G00837249",
+  "minutes": 34,
+  "url": "https://www.gartner.com/document-reader/document/7145930",
+  "file": "Market Guide for AI Governance Platforms.pdf"
+ },
+ {
+  "title": "Critical Capabilities for Governance, Risk and Compliance Tools, Assurance Leaders",
+  "published": "2025-10-28",
+  "doc_kind": "Critical Capabilities",
+  "analysts": [
+   "Devanshu Mehrotra",
+   "Joel Backaler",
+   "+2 more"
+  ],
+  "topics": [],
+  "gartner_id": "G00827841",
+  "minutes": 33,
+  "url": "https://www.gartner.com/document-reader/document/7116930",
+  "file": "Critical Capabilities for Governance, Risk and Compliance Tools, Assurance Leaders.pdf"
+ },
+ {
+  "title": "Magic Quadrant for Governance, Risk and Compliance Tools, Assurance Leaders",
+  "published": "2025-10-27",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Joel Backaler",
+   "Devanshu Mehrotra",
+   "+2 more"
+  ],
+  "topics": [],
+  "gartner_id": "G00801545",
+  "minutes": 52,
+  "url": "https://www.gartner.com/document-reader/document/7111830",
+  "file": "Magic Quadrant for Governance, Risk and Compliance Tools, Assurance Leaders.pdf"
+ },
+ {
+  "title": "Magic Quadrant for Business Orchestration and Automation Technologies",
+  "published": "2025-10-15",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Saikat Ray",
+   "Tushar Srivastava",
+   "+4 more"
+  ],
+  "topics": [
+   "ai, automation and emerging technology management"
+  ],
+  "gartner_id": "G00828060",
+  "minutes": 57,
+  "url": "https://www.gartner.com/document-reader/document/7072898",
+  "file": "Magic Quadrant for Business Orchestration and Automation Technologies.pdf"
+ },
+ {
+  "title": "Critical Capabilities for Business Orchestration and Automation Technologies",
+  "published": "2025-10-15",
+  "doc_kind": "Critical Capabilities",
+  "analysts": [
+   "Arthur Villa",
+   "Marc Kerremans",
+   "+4 more"
+  ],
+  "topics": [
+   "ai, automation and emerging technology management"
+  ],
+  "gartner_id": "G00828743",
+  "minutes": 33,
+  "url": "https://www.gartner.com/document-reader/document/7075098",
+  "file": "Critical Capabilities for Business Orchestration and Automation Technologies.pdf"
+ },
+ {
+  "title": "Critical Capabilities for Security Information and Event Management",
+  "published": "2025-10-13",
+  "doc_kind": "Critical Capabilities",
+  "analysts": [
+   "Eric Ahlm",
+   "Andrew Davies",
+   "Angel Berrios",
+   "Darren Livingstone"
+  ],
+  "topics": [],
+  "gartner_id": "G00822920",
+  "minutes": 47,
+  "url": null,
+  "file": "Critical Capabilities for Security Information and Event Management.pdf"
+ },
+ {
+  "title": "Critical Capabilities for Application Security Testing",
+  "published": "2025-10-13",
+  "doc_kind": "Critical Capabilities",
+  "analysts": [
+   "Mark Horvath",
+   "Jason Gross",
+   "+2 more"
+  ],
+  "topics": [
+   "application security"
+  ],
+  "gartner_id": "G00795985",
+  "minutes": 45,
+  "url": "https://www.gartner.com/document-reader/document/7052698",
+  "file": "Critical Capabilities for Application Security Testing.pdf"
+ },
+ {
+  "title": "Magic Quadrant for Security Information and Event Management",
+  "published": "2025-10-08",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Andrew Davies",
+   "Eric Ahlm",
+   "Angel Berrios",
+   "Darren Livingstone"
+  ],
+  "topics": [],
+  "gartner_id": "G00822919",
+  "minutes": 50,
+  "url": null,
+  "file": "Magic Quadrant for Security Information and Event Management.pdf"
+ },
+ {
+  "title": "Innovation Insight for SBOMs",
+  "published": "2025-10-08",
+  "doc_kind": "Innovation Insight",
+  "analysts": [
+   "Jason Gross",
+   "Manjunath Bhat",
+   "Aaron Lord"
+  ],
+  "topics": [],
+  "gartner_id": "G00838686",
+  "minutes": 20,
+  "url": null,
+  "file": "Innovation Insight for SBOMs.pdf"
+ },
+ {
+  "title": "Magic Quadrant for Application Security Testing",
+  "published": "2025-10-06",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Jason Gross",
+   "Mark Horvath",
+   "+4 more"
+  ],
+  "topics": [
+   "application security"
+  ],
+  "gartner_id": "G00795930",
+  "minutes": 49,
+  "url": "https://www.gartner.com/document-reader/document/7027498",
+  "file": "Magic Quadrant for Application Security Testing.pdf"
+ },
+ {
+  "title": "Magic Quadrant for AI-Augmented Software Testing Tools",
+  "published": "2025-10-06",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Joachim Herschmann",
+   "Sushant Singhal",
+   "+2 more"
+  ],
+  "topics": [
+   "software engineering technologies and ai solutions"
+  ],
+  "gartner_id": "G00828088",
+  "minutes": 51,
+  "url": "https://www.gartner.com/document-reader/document/7017598",
+  "file": "Magic Quadrant for AI-Augmented Software Testing Tools.pdf"
+ },
+ {
+  "title": "Critical Capabilities for AI-Augmented Software Testing Tools",
+  "published": "2025-10-06",
+  "doc_kind": "Critical Capabilities",
+  "analysts": [
+   "Ross Power",
+   "Sushant Singhal",
+   "+2 more"
+  ],
+  "topics": [
+   "software engineering technologies and ai solutions"
+  ],
+  "gartner_id": "G00827879",
+  "minutes": 36,
+  "url": "https://www.gartner.com/document-reader/document/7022898",
+  "file": "Critical Capabilities for AI-Augmented Software Testing Tools.pdf"
+ },
+ {
+  "title": "Innovation Insight: Penetration Testing as a Service",
+  "published": "2025-10-03",
+  "doc_kind": "Innovation Insight",
+  "analysts": [
+   "Mitchell Schneider",
+   "Dhivya Poole",
+   "Carlos De Sola Caraballo",
+   "William Dupre",
+   "Eric Ahlm"
+  ],
+  "topics": [],
+  "gartner_id": "G00825820",
+  "minutes": 15,
+  "url": null,
+  "file": "Innovation Insight_ Penetration Testing as a Service.pdf"
+ },
+ {
+  "title": "Magic Quadrant for DevOps Platforms",
+  "published": "2025-09-22",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Keith Mann",
+   "George Spafford",
+   "+2 more"
+  ],
+  "topics": [
+   "software engineering technologies and ai solutions"
+  ],
+  "gartner_id": "G00822727",
+  "minutes": 31,
+  "url": "https://www.gartner.com/document-reader/document/6977166",
+  "file": "Magic Quadrant for DevOps Platforms.pdf"
+ },
+ {
+  "title": "Critical Capabilities for DevOps Platforms",
+  "published": "2025-09-22",
+  "doc_kind": "Critical Capabilities",
+  "analysts": [
+   "Thomas Murphy",
+   "Keith Mann",
+   "+2 more"
+  ],
+  "topics": [
+   "software engineering technologies and ai solutions"
+  ],
+  "gartner_id": "G00822726",
+  "minutes": 34,
+  "url": "https://www.gartner.com/document-reader/document/6982166",
+  "file": "Critical Capabilities for DevOps Platforms.pdf"
+ },
+ {
+  "title": "Critical Capabilities for AI Applications in IT Service Management",
+  "published": "2025-09-03",
+  "doc_kind": "Critical Capabilities",
+  "analysts": [
+   "Rich Doheny",
+   "Chris Matchett",
+   "+2 more"
+  ],
+  "topics": [
+   "it operations optimization"
+  ],
+  "gartner_id": "G00823159",
+  "minutes": 37,
+  "url": "https://www.gartner.com/document-reader/document/6911466",
+  "file": "Critical Capabilities for AI Applications in IT Service Management.pdf"
+ },
+ {
+  "title": "Magic Quadrant for Service Orchestration and Automation Platforms",
+  "published": "2025-08-26",
+  "doc_kind": "Magic Quadrant",
+  "analysts": [
+   "Hassan Ennaciri",
+   "Daniel Betts",
+   "+2 more"
+  ],
+  "topics": [
+   "it operations optimization"
+  ],
+  "gartner_id": "G00822654",
+  "minutes": 41,
+  "url": "https://www.gartner.com/document-reader/document/6881466",
+  "file": "Magic Quadrant for Service Orchestration and Automation Platforms.pdf"
+ },
+ {
+  "title": "Critical Capabilities for Service Orchestration and Automation Platforms",
+  "published": "2025-08-26",
+  "doc_kind": "Critical Capabilities",
+  "analysts": [
+   "Chris Saunderson",
+   "Cameron Haight",
+   "+2 more"
+  ],
+  "topics": [
+   "it operations optimization"
+  ],
+  "gartner_id": "G00822663",
+  "minutes": 31,
+  "url": "https://www.gartner.com/document-reader/document/6886166",
+  "file": "Critical Capabilities for Service Orchestration and Automation Platforms.pdf"
+ },
+ {
+  "title": "Exposure Management Vendors Must Get Preemptive or Perish",
+  "published": "2025-06-30",
+  "doc_kind": "AI Reality Check",
+  "analysts": [
+   "Frank Marsala",
+   "Neil MacDonald"
+  ],
+  "topics": [],
+  "gartner_id": "G00835620",
+  "minutes": 10,
+  "url": "https://www.gartner.com/document-reader/document/6664234",
+  "file": "Exposure Management Vendors Must Get Preemptive or Perish.pdf"
+ },
+ {
+  "title": "Reference Architecture Brief: Exposure Management",
+  "published": "2025-06-23",
+  "doc_kind": "Reference Architecture Brief",
+  "analysts": [
+   "Alex Tytarenko",
+   "Steve Santos",
+   "+1 more"
+  ],
+  "topics": [],
+  "gartner_id": "G00832001",
+  "minutes": 35,
+  "url": "https://www.gartner.com/document-reader/document/6630934",
+  "file": "Reference Architecture Brief_ Exposure Management.pdf"
+ },
+ {
+  "title": "Improve Application Security With Posture Management Tooling",
+  "published": "2025-03-04",
+  "doc_kind": "AI Reality Check",
+  "analysts": [
+   "Greg Harris"
+  ],
+  "topics": [],
+  "gartner_id": "G00800542",
+  "minutes": 21,
+  "url": "https://www.gartner.com/document-reader/document/6231919",
+  "file": "Improve Application Security With Posture Management Tooling.pdf"
+ },
+ {
+  "title": "Market Guide for AI Trust, Risk and Security Management",
+  "published": "2025-02-18",
+  "doc_kind": "Market Guide",
+  "analysts": [
+   "Avivah Litan",
+   "Max Goss",
+   "+4 more"
+  ],
+  "topics": [
+   "ai strategy and business transformation"
+  ],
+  "gartner_id": "G00785960",
+  "minutes": 58,
+  "url": "https://www.gartner.com/document-reader/document/6185655",
+  "file": "Market Guide for AI Trust, Risk and Security Management.pdf"
+ },
+ {
+  "title": "Tool: Cybersecurity Assessment Template Using Outcome-Driven Metrics",
+  "published": "2025-02-04",
+  "doc_kind": "Tool",
+  "analysts": [
+   "Paul Furtado"
+  ],
+  "topics": [
+   "cybersecurity, risk and resilience"
+  ],
+  "gartner_id": "G00821415",
+  "minutes": 3,
+  "url": "https://www.gartner.com/document-reader/document/6148791",
+  "file": "Tool_ Cybersecurity Assessment Template Using Outcome-Driven Metrics.pdf"
+ },
+ {
+  "title": "Innovation Insight: Application Security Posture Management",
+  "published": "2025-01-09",
+  "doc_kind": "Innovation Insight",
+  "analysts": [
+   "Giles Williams",
+   "Aaron Lord",
+   "+1 more"
+  ],
+  "topics": [
+   "application security"
+  ],
+  "gartner_id": "G00811656",
+  "minutes": 17,
+  "url": "https://www.gartner.com/document-reader/document/6069963",
+  "file": "Innovation Insight_ Application Security Posture Management.pdf"
+ },
+ {
+  "title": "How to Grow Vulnerability Management Into Exposure Management",
+  "published": "2024-11-08",
+  "doc_kind": "Research",
+  "analysts": [
+   "Mitchell Schneider",
+   "Jeremy D'Hoinne",
+   "+2 more"
+  ],
+  "topics": [],
+  "gartner_id": "G00787032",
+  "minutes": 17,
+  "url": null,
+  "file": "Gartner-VM-To-CTEM.pdf"
+ },
+ {
+  "title": "Voice of the Customer for Application Security Posture Management Tools",
+  "published": "2024-09-27",
+  "doc_kind": "Voice of the Customer",
+  "analysts": [
+   "Peer Community Contributor"
+  ],
+  "topics": [],
+  "gartner_id": "G00821014",
+  "minutes": 6,
+  "url": "https://www.gartner.com/document-reader/document/5801815",
+  "file": "Voice of the Customer for Application Security Posture Management Tools.pdf"
+ },
+ {
+  "title": "Innovation Insight: Automated Security Control Assessment",
+  "published": "2024-08-29",
+  "doc_kind": "Innovation Insight",
+  "analysts": [
+   "Evgeny Mirolyubov"
+  ],
+  "topics": [
+   "infrastructure cybersecurity"
+  ],
+  "gartner_id": "G00812073",
+  "minutes": 12,
+  "url": "https://www.gartner.com/document-reader/document/5718951",
+  "file": "Innovation Insight_ Automated Security Control Assessment.pdf"
+ },
+ {
+  "title": "Simplify Cybersecurity With a Platform Consolidation Framework",
+  "published": "2024-03-26",
+  "doc_kind": "Research",
+  "analysts": [
+   "Dionisio Zumerle",
+   "John Watts"
+  ],
+  "topics": [],
+  "gartner_id": "G00781423",
+  "minutes": 13,
+  "url": null,
+  "file": "Simplify Cybersecurity With a Platform Consolidation Framework.pdf"
+ }
+]

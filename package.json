@@ -1,0 +1,28 @@
+{
+  "name": "cyber-market-pulse",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "An investor's pulse on the cybersecurity market: market map, M&A and consolidation, reports, grants and the voices that cover it.",
+  "scripts": {
+    "dev": "vite",
+    "data": "node scripts/build-data.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build": "npm run data && npm run typecheck && vite build",
+    "preview": "vite preview",
+    "serve": "node server.mjs",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}
