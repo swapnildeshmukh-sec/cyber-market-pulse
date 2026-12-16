@@ -150,10 +150,10 @@
    "name": "Identity Automation",
    "segment": "identity",
    "hq": null,
-   "status": "pending",
+   "status": "acquired",
    "owner": "Jamf",
-   "owner_year": null,
-   "source_url": "https://www.securityweek.com/jamf-to-acquire-identity-automation-for-215-million/"
+   "owner_year": 2025,
+   "source_url": "https://www.jamf.com/resources/press-releases/jamf-completes-acquisition-of-identity-automation/"
   },
   {
    "name": "JumpCloud",
@@ -267,10 +267,10 @@
    "name": "WideField Security",
    "segment": "identity",
    "hq": null,
-   "status": "pending",
+   "status": "acquired",
    "owner": "Cisco",
-   "owner_year": null,
-   "source_url": "https://www.securityweek.com/cisco-to-acquire-widefield-security-to-boost-splunks-agentic-soc/"
+   "owner_year": 2026,
+   "source_url": "https://blogs.cisco.com/news/cisco-announces-intent-to-acquire-widefield-security"
   },
   {
    "name": "Yubico",
@@ -420,10 +420,10 @@
    "name": "Adaptive Shield",
    "segment": "cloud_security",
    "hq": "Israel",
-   "status": "pending",
+   "status": "acquired",
    "owner": "CrowdStrike",
-   "owner_year": null,
-   "source_url": "https://www.securityweek.com/crowdstrike-to-acquire-adaptive-shield-in-reported-300-million-deal/"
+   "owner_year": 2024,
+   "source_url": "https://www.crowdstrike.com/en-us/press-releases/adaptive-shield-named-frost-radar-leader-in-sspm/"
   },
   {
    "name": "Aqua Security",
@@ -906,10 +906,10 @@
    "name": "Seraphic Security",
    "segment": "network_sase",
    "hq": null,
-   "status": "pending",
+   "status": "acquired",
    "owner": "CrowdStrike",
-   "owner_year": null,
-   "source_url": "https://www.securityweek.com/crowdstrike-to-acquire-browser-security-firm-seraphic-for-420-million/"
+   "owner_year": 2026,
+   "source_url": "https://seraphic.ai/"
   },
   {
    "name": "SquareX",
@@ -1320,10 +1320,10 @@
    "name": "Acronis",
    "segment": "detection_response",
    "hq": "Switzerland",
-   "status": "pending",
+   "status": "pe-owned",
    "owner": "EQT",
-   "owner_year": null,
-   "source_url": "https://siliconangle.com/2024/08/07/eqt-acquire-majority-stake-cybersecurity-firm-acronis-3-5b-valuation/"
+   "owner_year": 2025,
+   "source_url": "https://www.nextgov.com/cybersecurity/2026/11/us-order-purge-acronis-tied-years-scrutiny-over-russian-ties/416970/"
   },
   {
    "name": "CrowdStrike",
@@ -1779,10 +1779,10 @@
    "name": "AuditBoard",
    "segment": "grc",
    "hq": "United States",
-   "status": "pending",
+   "status": "pe-owned",
    "owner": "Hg",
-   "owner_year": null,
-   "source_url": "https://www.securityweek.com/private-equity-firm-hg-acquires-auditboard-for-3-billion/"
+   "owner_year": 2024,
+   "source_url": "https://optro.ai/blog/customer-faq-for-hg-acquisition-of-auditboard"
   },
   {
    "name": "Diligent",
@@ -2112,10 +2112,10 @@
    "name": "Pangea",
    "segment": "ai_security",
    "hq": "United States",
-   "status": "pending",
+   "status": "acquired",
    "owner": "CrowdStrike",
-   "owner_year": null,
-   "source_url": "https://www.securityweek.com/crowdstrike-to-acquire-pangea-to-launch-ai-detection-and-response-aidr/"
+   "owner_year": 2025,
+   "source_url": "https://x.com/CrowdStrike/status/1971643593409597466"
   },
   {
    "name": "Pillar Security",

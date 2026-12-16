@@ -329,8 +329,8 @@
   "value_usd_m": null,
   "type": "strategic",
   "segment": "identity",
-  "status": "announced",
-  "headline": "Cisco to acquire identity lifecycle security startup WideField Security to boost Splunk Agentic SOC",
+  "status": "closed",
+  "headline": "Cisco acquires identity lifecycle security startup WideField Security to boost Splunk Agentic SOC; completed 31 July 2026",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/cisco-to-acquire-widefield-security-to-boost-splunks-agentic-soc/",
   "confidence": "high",
@@ -519,11 +519,15 @@
   "value_usd_m": 420,
   "type": "strategic",
   "segment": "network_sase",
-  "status": "announced",
-  "headline": "CrowdStrike to acquire browser security firm Seraphic for ~$420M, predominantly in cash",
+  "status": "closed",
+  "headline": "CrowdStrike acquires browser security firm Seraphic for ~$420M, predominantly in cash",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/crowdstrike-to-acquire-browser-security-firm-seraphic-for-420-million/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "seraphic.ai now opens CrowdStrike",
+   "url": "https://seraphic.ai/"
+  }
  },
  {
   "date": "2026-01-08",
@@ -704,11 +708,15 @@
   "value_basis": "reported",
   "type": "strategic",
   "segment": "ai_security",
-  "status": "announced",
-  "headline": "CrowdStrike to acquire AI security firm Pangea for reported ~$260M",
+  "status": "closed",
+  "headline": "CrowdStrike acquires AI security firm Pangea for reported ~$260M; completed 26 September 2025",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/crowdstrike-to-acquire-pangea-to-launch-ai-detection-and-response-aidr/",
-  "confidence": "medium"
+  "confidence": "medium",
+  "corroboration": {
+   "name": "CrowdStrike on X",
+   "url": "https://x.com/CrowdStrike/status/1971643593409597466"
+  }
  },
  {
   "date": "2025-09-16",
@@ -890,11 +898,15 @@
   "value_usd_m": 215,
   "type": "strategic",
   "segment": "identity",
-  "status": "announced",
-  "headline": "Jamf to acquire identity and access management firm Identity Automation for $215M",
+  "status": "closed",
+  "headline": "Jamf acquires identity and access management firm Identity Automation for $215M; completed 1 April 2025",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/jamf-to-acquire-identity-automation-for-215-million/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "Jamf announcement",
+   "url": "https://www.jamf.com/resources/press-releases/jamf-completes-acquisition-of-identity-automation/"
+  }
  },
  {
   "date": "2025-02-13",
@@ -1013,11 +1025,15 @@
   "value_basis": "reported",
   "type": "strategic",
   "segment": "cloud_security",
-  "status": "announced",
-  "headline": "CrowdStrike to acquire SaaS security firm Adaptive Shield for reported ~$300M",
+  "status": "closed",
+  "headline": "CrowdStrike acquires SaaS security firm Adaptive Shield for reported ~$300M; closed by December 2024",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/crowdstrike-to-acquire-adaptive-shield-in-reported-300-million-deal/",
-  "confidence": "medium"
+  "confidence": "medium",
+  "corroboration": {
+   "name": "CrowdStrike announcement",
+   "url": "https://www.crowdstrike.com/en-us/press-releases/adaptive-shield-named-frost-radar-leader-in-sspm/"
+  }
  },
  {
   "date": "2024-10-21",
@@ -1062,11 +1078,15 @@
   "value_usd_m": null,
   "type": "pe",
   "segment": "other",
-  "status": "announced",
-  "headline": "EQT to acquire majority stake in cyber protection firm Acronis; terms undisclosed",
+  "status": "closed",
+  "headline": "EQT acquires a majority stake in cyber protection firm Acronis; terms undisclosed; completed 15 May 2025",
   "source_name": "Acronis",
   "source_url": "https://www.acronis.com/en-us/blog/posts/eqt-to-acquire-a-majority-stake-in-acronis/",
-  "confidence": "high"
+  "confidence": "high",
+  "corroboration": {
+   "name": "Nextgov/FCW",
+   "url": "https://www.nextgov.com/cybersecurity/2026/11/us-order-purge-acronis-tied-years-scrutiny-over-russian-ties/416970/"
+  }
  },
  {
   "date": "2024-06-10",
@@ -1088,14 +1108,14 @@
   "value_usd_m": 3000,
   "type": "pe",
   "segment": "grc",
-  "status": "announced",
-  "headline": "Hg to acquire audit, compliance and risk management software firm AuditBoard for over $3B",
+  "status": "closed",
+  "headline": "Hg acquires audit, compliance and risk management software firm AuditBoard for over $3B; completed July 2024",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/private-equity-firm-hg-acquires-auditboard-for-3-billion/",
   "confidence": "medium",
   "corroboration": {
-   "name": "Hg announcement",
-   "url": "https://www.hgcapital.com/insights/auditboard-agrees-to-be-acquired-by-hg"
+   "name": "AuditBoard announcement",
+   "url": "https://optro.ai/blog/customer-faq-for-hg-acquisition-of-auditboard"
   }
  },
  {
