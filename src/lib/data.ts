@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import type { ChangelogEntry, DataBundle, Deal, Meta, Report, Segment, Vendor, Voice } from '../types';
+import type { ChangelogEntry, DataBundle, Deal, EventItem, Meta, Report, Segment, Vendor, Voice } from '../types';
 
 const BASE: string = import.meta.env.BASE_URL;
 
@@ -30,7 +30,7 @@ export function useData(): DataState {
     let alive = true;
     (async () => {
       try {
-        const [meta, segments, vendors, deals, reports, voices, changelog] = await Promise.all([
+        const [meta, segments, vendors, deals, reports, voices, changelog, events] = await Promise.all([
           get<Meta>('meta.json'),
           get<Segment[]>('segments.json'),
           get<Vendor[]>('vendors.json'),
@@ -38,6 +38,7 @@ export function useData(): DataState {
           get<Report[]>('reports.json'),
           get<Voice[]>('voices.json'),
           get<ChangelogEntry[]>('changelog.json', true),
+          get<EventItem[]>('events.json', true),
         ]);
         for (const [name, value] of [
           ['segments', segments],
@@ -49,7 +50,8 @@ export function useData(): DataState {
           assertArray(name, value);
         }
         if (!Array.isArray(changelog)) throw new Error('data/changelog.json is not a list — the file looks malformed.');
-        if (alive) setState({ data: { meta, segments, vendors, deals, reports, voices, changelog }, error: null });
+        assertArray('events', events);
+        if (alive) setState({ data: { meta, segments, vendors, deals, reports, voices, changelog, events }, error: null });
       } catch (err) {
         if (!alive) return;
         setState({ data: null, error: err instanceof Error ? err.message : String(err) });

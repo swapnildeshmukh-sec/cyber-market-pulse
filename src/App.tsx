@@ -10,6 +10,7 @@ import { MarketMap } from './views/MarketMap';
 import { Deals } from './views/Deals';
 import { Reports } from './views/Reports';
 import { Voices } from './views/Voices';
+import { Events } from './views/Events';
 import { About } from './views/About';
 import type { DataBundle } from './types';
 
@@ -19,6 +20,7 @@ const TITLES: Record<string, string> = {
   '/deals': 'Deals',
   '/reports': 'Reports',
   '/voices': 'Voices',
+  '/events': 'Events',
   '/about': 'About',
 };
 
@@ -34,6 +36,8 @@ function viewFor(path: string, data: DataBundle): ReactNode {
       return <Reports data={data} />;
     case '/voices':
       return <Voices data={data} />;
+    case '/events':
+      return <Events data={data} />;
     case '/about':
       return <About data={data} />;
     default:

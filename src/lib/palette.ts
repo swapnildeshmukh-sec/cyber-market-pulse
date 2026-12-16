@@ -1,4 +1,15 @@
-import type { DealType, LayerId, PublisherType, ReportKind, VendorStatus, VoiceKind } from '../types';
+import type {
+  DealType,
+  EventCost,
+  EventFormat,
+  EventKind,
+  EventRegion,
+  LayerId,
+  PublisherType,
+  ReportKind,
+  VendorStatus,
+  VoiceKind,
+} from '../types';
 
 export interface Meta {
   label: string;
@@ -66,6 +77,36 @@ export const VOICE_META: Record<VoiceKind, { label: string; singular: string; co
   media: { label: 'Media & newsletters', singular: 'Media', color: '#7C3AED' },
 };
 export const VOICE_KINDS: VoiceKind[] = ['vc', 'angel', 'analyst', 'operator', 'media'];
+
+export const EVENT_META: Record<EventKind, { label: string; short: string; color: string }> = {
+  conference: { label: 'Conference', short: 'Conference', color: '#1D4ED8' },
+  investor: { label: 'Investor / start-up', short: 'Investor', color: '#0F6E56' },
+  community: { label: 'Community meetup', short: 'Meetup', color: '#C2410C' },
+  vendor: { label: 'Vendor event', short: 'Vendor', color: '#78716C' },
+  government: { label: 'Government / policy', short: 'Policy', color: '#7C3AED' },
+};
+export const EVENT_KINDS: EventKind[] = ['conference', 'investor', 'community', 'vendor', 'government'];
+export const EVENT_FORMATS: EventFormat[] = ['in-person', 'hybrid', 'virtual'];
+export const EVENT_FORMAT_LABEL: Record<EventFormat, string> = { 'in-person': 'In person', hybrid: 'Hybrid', virtual: 'Online' };
+export const EVENT_COSTS: EventCost[] = ['free', 'paid', 'invite'];
+export const EVENT_COST_LABEL: Record<EventCost, string> = {
+  free: 'Free',
+  paid: 'Paid',
+  invite: 'Invitation or application',
+  unknown: 'Tickets not checked',
+};
+export const EVENT_REGIONS: EventRegion[] = ['north-america', 'europe', 'middle-east', 'asia-pacific', 'latin-america', 'africa', 'other', 'online'];
+export const EVENT_REGION_LABEL: Record<EventRegion, string> = {
+  'north-america': 'North America',
+  europe: 'Europe',
+  'middle-east': 'Middle East',
+  'asia-pacific': 'Asia-Pacific',
+  'latin-america': 'Latin America',
+  africa: 'Africa',
+  other: 'Elsewhere',
+  online: 'Online',
+};
+export const EVENT_PLATFORM_LABEL: Record<string, string> = { luma: 'Luma', partiful: 'Partiful', eventbrite: 'Eventbrite', meetup: 'Meetup' };
 
 /** Tinted chip background from a solid hue. */
 export function tint(color: string, amount = 13): string {

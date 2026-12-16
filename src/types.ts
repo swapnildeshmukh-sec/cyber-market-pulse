@@ -16,6 +16,13 @@ export type ReportKind = 'report' | 'article' | 'grant' | 'podcast' | 'newslette
 
 export type VoiceKind = 'vc' | 'angel' | 'analyst' | 'operator' | 'media';
 
+/** What an event is for: an industry conference, a start-up or investor summit, a vendor's own gathering, a government
+ *  or policy meeting, or a community meetup (for example one listed on Luma). */
+export type EventKind = 'conference' | 'investor' | 'vendor' | 'government' | 'community';
+export type EventFormat = 'in-person' | 'virtual' | 'hybrid';
+export type EventCost = 'free' | 'paid' | 'invite' | 'unknown';
+export type EventRegion = 'north-america' | 'europe' | 'middle-east' | 'asia-pacific' | 'latin-america' | 'africa' | 'other' | 'online';
+
 export interface Deal {
   id: string;
   date: string;
@@ -129,6 +136,7 @@ export interface Meta {
     reports: number;
     voices: number;
     library: number;
+    events: number;
   };
 }
 
@@ -136,8 +144,35 @@ export interface ChangelogEntry {
   date: string;
   title: string;
   summary: string;
-  added: { deals: number; reports: number; voices: number; vendors: number };
+  added: { deals: number; reports: number; voices: number; vendors: number; events: number };
   highlights: string[];
+}
+
+/** A conference, summit or meetup worth attending. Dates are as the organiser's page states them. */
+export interface EventItem {
+  id: string;
+  name: string;
+  organizer: string;
+  kind: EventKind;
+  format: EventFormat;
+  startDate: string;
+  /** Null for a one-day event. */
+  endDate: string | null;
+  city: string | null;
+  country: string | null;
+  region: EventRegion;
+  /** Who it is for, in a few words. */
+  audience: string;
+  /** One line on why it is worth going to. */
+  why: string;
+  cost: EventCost;
+  /** A registration or application deadline stated on the organiser's page. */
+  deadline: string | null;
+  deadlineNote: string | null;
+  /** The listing platform the event is on, such as "luma". */
+  platform: string | null;
+  url: string;
+  sourceName: string;
 }
 
 export interface DataBundle {
@@ -148,4 +183,5 @@ export interface DataBundle {
   reports: Report[];
   voices: Voice[];
   changelog: ChangelogEntry[];
+  events: EventItem[];
 }

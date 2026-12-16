@@ -59,6 +59,13 @@ export function fmtMonth(iso: string | null | undefined): string {
   return m[2] ? `${MONTHS[Number(m[2]) - 1]} ${m[1]}` : m[1];
 }
 
+/** '2026-03-14' -> 'Mar 14', for lists that already say the year in a heading. */
+export function fmtDay(iso: string): string {
+  const p = parts(iso);
+  if (!p) return iso;
+  return `${MONTHS[p[1] - 1]} ${p[2]}`;
+}
+
 /** '2026-03-14' -> '14 March 2026', for prose. */
 export function fmtDateLong(iso: string): string {
   const p = parts(iso);

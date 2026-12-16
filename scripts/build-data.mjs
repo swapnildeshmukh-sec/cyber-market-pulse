@@ -29,6 +29,21 @@ const PUB_TYPES = ['investor', 'analyst', 'government', 'media', 'vendor'];
 const REPORT_KINDS = ['report', 'article', 'grant', 'podcast', 'newsletter'];
 const VOICE_KINDS = ['vc', 'angel', 'analyst', 'operator', 'media'];
 const CONFIDENCE = ['high', 'medium'];
+const EVENT_KINDS = ['conference', 'investor', 'vendor', 'government', 'community'];
+const EVENT_FORMATS = ['in-person', 'virtual', 'hybrid'];
+const EVENT_COSTS = ['free', 'paid', 'invite', 'unknown'];
+const EVENT_PLATFORMS = ['luma', 'partiful', 'eventbrite', 'meetup'];
+// The place filter works by region; each event only names its country.
+const REGION_OF = Object.fromEntries(
+  [
+    ['north-america', ['United States', 'Canada', 'Mexico']],
+    ['europe', ['United Kingdom', 'Germany', 'France', 'Netherlands', 'Belgium', 'Spain', 'Portugal', 'Ireland', 'Switzerland', 'Italy', 'Austria', 'Poland', 'Sweden', 'Denmark', 'Norway', 'Finland', 'Czechia', 'Estonia', 'Luxembourg', 'Monaco', 'Greece', 'Romania', 'Hungary']],
+    ['middle-east', ['Israel', 'United Arab Emirates', 'Saudi Arabia', 'Qatar', 'Turkey']],
+    ['asia-pacific', ['Singapore', 'India', 'Japan', 'Australia', 'South Korea', 'Hong Kong', 'Taiwan', 'Indonesia', 'Thailand', 'Vietnam', 'Malaysia', 'New Zealand', 'Philippines']],
+    ['latin-america', ['Brazil', 'Argentina', 'Chile', 'Colombia']],
+    ['africa', ['South Africa', 'Kenya', 'Nigeria', 'Morocco', 'Egypt']],
+  ].flatMap(([region, countries]) => countries.map((country) => [country, region])),
+);
 
 const errors = [];
 const warnings = [];
@@ -486,6 +501,85 @@ if (Array.isArray(voicesSrc)) {
 }
 voices.sort((a, b) => a.rank - b.rank || a.name.localeCompare(b.name));
 
+// ---------------------------------------------------------------- events
+// Optional: a build without events.json simply ships an empty calendar.
+const eventsSrc = readJson('events.json', { optional: true });
+const events = [];
+if (eventsSrc !== null && !Array.isArray(eventsSrc)) err('events.json must be a list');
+{
+  const ids = new Set();
+  const urls = new Map();
+  for (const [i, raw] of (Array.isArray(eventsSrc) ? eventsSrc : []).entries()) {
+    const at = `events.json[${i}]`;
+    if (!raw || typeof raw !== 'object') {
+      err(`${at}: entry is not an object`);
+      continue;
+    }
+    const name = clean(raw.name);
+    const organizer = clean(raw.organizer);
+    const kind = clean(raw.kind);
+    const format = clean(raw.format) || 'in-person';
+    const startDate = clean(raw.start_date);
+    const endDate = opt(raw.end_date);
+    const url = clean(raw.url);
+    const cost = clean(raw.cost) || 'unknown';
+    const platform = opt(raw.platform);
+    const deadline = opt(raw.deadline);
+    const why = clean(raw.why);
+    if (!name) err(`${at}: "name" is required`);
+    if (!organizer) err(`${at}: "${name || 'event'}" needs an "organizer"`);
+    if (!EVENT_KINDS.includes(kind)) err(`${at}: kind "${raw.kind}" must be one of ${EVENT_KINDS.join(', ')}`);
+    if (!EVENT_FORMATS.includes(format)) err(`${at}: format "${raw.format}" must be one of ${EVENT_FORMATS.join(', ')}`);
+    if (!EVENT_COSTS.includes(cost)) err(`${at}: cost "${raw.cost}" must be one of ${EVENT_COSTS.join(', ')}`);
+    if (platform && !EVENT_PLATFORMS.includes(platform)) err(`${at}: platform "${raw.platform}" must be one of ${EVENT_PLATFORMS.join(', ')}`);
+    if (!validDate(startDate)) err(`${at}: "start_date" "${raw.start_date}" is not a real date`);
+    if (endDate !== null && !validDate(endDate)) err(`${at}: "end_date" "${raw.end_date}" is not a real date`);
+    if (validDate(startDate) && endDate !== null && validDate(endDate) && endDate < startDate) err(`${at}: "end_date" is before "start_date"`);
+    if (deadline !== null && !validDate(deadline)) err(`${at}: "deadline" "${raw.deadline}" is not a real date`);
+    if (!isHttpUrl(url)) err(`${at}: url must be an http(s) URL (got "${raw.url}")`);
+    if (!why) warn(`${at}: "${name}" has no "why"`);
+    if (why.length > 190) warn(`${at}: "why" is ${why.length} characters (keep it to one line)`);
+    if (deadline !== null && validDate(deadline) && deadline < dataAsOf) warn(`${at}: "${name}" has a "deadline" before dataAsOf ${dataAsOf}; drop it or update it`);
+    // An event that ended before the as-of date is stale: the page hides it as past, so it only misleads the counts.
+    if (validDate(startDate) && (validDate(endDate ?? '') ? endDate : startDate) < dataAsOf) {
+      warn(`${at}: "${name}" ended before dataAsOf ${dataAsOf}; remove it`);
+    }
+    // One page can announce several events, such as an organiser's upcoming-events list; the same page and the same start day is a double entry.
+    if (url) {
+      const days = urls.get(url) ?? new Set();
+      if (days.has(startDate)) warn(`${at}: "${name}" repeats the URL and start date of an earlier event`);
+      days.add(startDate);
+      urls.set(url, days);
+    }
+    if (!name || !validDate(startDate) || !EVENT_KINDS.includes(kind) || !isHttpUrl(url)) continue;
+
+    const country = opt(raw.country);
+    const region = format === 'virtual' || !country ? 'online' : (REGION_OF[country] ?? 'other');
+    if (country && region === 'other') warn(`${at}: "${name}" is in "${country}", which is not in the region list; it is filed under Elsewhere`);
+    events.push({
+      id: uniq(`e-${startDate}-${slug(name)}`, ids),
+      name,
+      organizer,
+      kind,
+      format,
+      startDate,
+      endDate,
+      city: opt(raw.city),
+      country,
+      region,
+      audience: clean(raw.audience),
+      why,
+      cost,
+      deadline,
+      deadlineNote: opt(raw.deadline_note),
+      platform,
+      url,
+      sourceName: clean(raw.source_name) || host(url),
+    });
+  }
+}
+events.sort((a, b) => a.startDate.localeCompare(b.startDate) || a.name.localeCompare(b.name));
+
 // ---------------------------------------------------------------- changelog
 const changelogSrc = readJson('changelog.json', { optional: true });
 const changelog = [];
@@ -494,14 +588,14 @@ for (const [i, raw] of (Array.isArray(changelogSrc) ? changelogSrc : []).entries
   const entryDate = clean(raw.date);
   if (!validDate(entryDate)) { err(`${at}: "${raw.date}" is not a real date`); continue; }
   const added = raw.added ?? {};
-  for (const key of ['deals', 'reports', 'voices', 'vendors']) {
+  for (const key of ['deals', 'reports', 'voices', 'vendors', 'events']) {
     if (added[key] !== undefined && !(Number.isInteger(added[key]) && added[key] >= 0)) err(`${at}: added.${key} must be a whole number, zero or more`);
   }
   changelog.push({
     date: entryDate,
     title: clean(raw.title) || `Edition of ${entryDate}`,
     summary: clean(raw.summary),
-    added: { deals: added.deals ?? 0, reports: added.reports ?? 0, voices: added.voices ?? 0, vendors: added.vendors ?? 0 },
+    added: { deals: added.deals ?? 0, reports: added.reports ?? 0, voices: added.voices ?? 0, vendors: added.vendors ?? 0, events: added.events ?? 0 },
     highlights: list(raw.highlights).map((h) => clean(h)).filter(Boolean).slice(0, 8),
   });
 }
@@ -534,6 +628,7 @@ const meta = {
     reports: reports.length,
     voices: voices.length,
     library: reports.filter((r) => r.library).length,
+    events: events.length,
   },
 };
 write('meta.json', meta);
@@ -543,6 +638,7 @@ write('deals.json', deals);
 write('reports.json', reports);
 write('voices.json', voices.map(strip));
 write('changelog.json', changelog);
+write('events.json', events);
 
 // One RSS item per edition, so the digest can be followed in any feed reader.
 const escapeXml = (text) => String(text).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]));
@@ -613,6 +709,6 @@ ${items.join('\n')}
 
 for (const message of warnings) console.warn(`  ! ${message}`);
 console.log(
-  `Data built: ${meta.counts.deals} deals (${deals.at(-1)?.date ?? '—'} to ${deals[0]?.date ?? '—'}), ${meta.counts.vendors} vendors across ${meta.counts.segments} segments, ${meta.counts.reports} reports (${meta.counts.library} from the library), ${meta.counts.voices} voices. As of ${dataAsOf}.`,
+  `Data built: ${meta.counts.deals} deals (${deals.at(-1)?.date ?? '—'} to ${deals[0]?.date ?? '—'}), ${meta.counts.vendors} vendors across ${meta.counts.segments} segments, ${meta.counts.reports} reports (${meta.counts.library} from the library), ${meta.counts.voices} voices, ${meta.counts.events} events. As of ${dataAsOf}.`,
 );
 console.log(`${warnings.length} warning${warnings.length === 1 ? '' : 's'}.`);

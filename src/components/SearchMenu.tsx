@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboa
 import type { DataBundle } from '../types';
 import { href } from '../lib/router';
 import { fmtDate, fmtMoney } from '../lib/format';
-import { LAYER_META, PUB_META, STATUS_META, TYPE_META, VOICE_META } from '../lib/palette';
+import { EVENT_META, LAYER_META, PUB_META, STATUS_META, TYPE_META, VOICE_META } from '../lib/palette';
 import { Empty } from './ui';
 
 interface Result {
@@ -83,6 +83,19 @@ function searchAll(data: DataBundle, raw: string): Group[] {
         sub: `${v.role}, ${v.firm}`,
         href: href('/voices', { q: v.name }),
         badge: { label: VOICE_META[v.kind].singular, color: VOICE_META[v.kind].color },
+      }),
+    ),
+  });
+  groups.push({
+    name: 'Events',
+    items: take(
+      data.events.filter((e) => has(e.name, e.organizer, e.city)),
+      (e) => ({
+        key: e.id,
+        title: e.name,
+        sub: `${fmtDate(e.startDate)} · ${e.organizer}`,
+        href: href('/events', { q: e.name }),
+        badge: { label: EVENT_META[e.kind].short, color: EVENT_META[e.kind].color },
       }),
     ),
   });
@@ -167,7 +180,7 @@ export function SearchMenu({ open, onClose, data }: { open: boolean; onClose: ()
               setActive(0);
             }}
             onKeyDown={onKey}
-            placeholder="Search vendors, segments, deals, reports, people…"
+            placeholder="Search vendors, segments, deals, reports, people, events…"
             aria-label="Search everything"
             autoComplete="off"
             spellCheck={false}
@@ -177,7 +190,7 @@ export function SearchMenu({ open, onClose, data }: { open: boolean; onClose: ()
         <div className="palette-results" ref={listRef}>
           {!showing && (
             <p className="palette-hint">
-              Try a vendor (Wiz), a buyer (Palo Alto), a segment (identity), a firm (a16z) or a report title.
+              Try a vendor (Wiz), a buyer (Palo Alto), a segment (identity), a firm (a16z), a report title or an event (RSA).
             </p>
           )}
           {showing && flat.length === 0 && <Empty title="Nothing matches" hint="Try a shorter or different term." />}

@@ -18,8 +18,9 @@ import {
   windowStats,
   valueStats,
 } from '../lib/analytics';
+import { deadlineLabel, deadlineShort, eventPlace, isPast, todayIso, whenLabel } from '../lib/events';
 import { fmtDate, fmtMoney, fmtPct } from '../lib/format';
-import { DEAL_TYPES, LAYER_META, LAYER_ORDER, TYPE_META } from '../lib/palette';
+import { DEAL_TYPES, EVENT_META, LAYER_META, LAYER_ORDER, TYPE_META } from '../lib/palette';
 import { href } from '../lib/router';
 import { QuarterChart, RankChart } from '../components/charts';
 import { Badge, KpiTile, Legend, PageHeader, Panel, SourceLink } from '../components/ui';
@@ -54,6 +55,22 @@ export function Pulse({ data }: { data: DataBundle }) {
   );
   const pace = useMemo(() => samePeriodComparison(deals, meta.dataAsOf), [deals, meta.dataAsOf]);
   const latest = deals.filter(isTracked).slice(0, 9);
+  const today = todayIso();
+  // The headline panel carries conferences and investor events; meetups and vendor nights are on the Events page.
+  const nextEvents = useMemo(
+    () => data.events.filter((event) => !isPast(event, today) && (event.kind === 'conference' || event.kind === 'investor')),
+    [data.events, today],
+  );
+  const upcomingEvents = useMemo(() => data.events.filter((event) => !isPast(event, today)).length, [data.events, today]);
+  // Whatever is on soon, a price rise or a ballot that closes first is what the reader has to act on this week.
+  const nextDeadlines = useMemo(
+    () =>
+      data.events
+        .filter((event) => event.deadline !== null && event.deadline >= today && !isPast(event, today))
+        .sort((a, b) => (a.deadline ?? '').localeCompare(b.deadline ?? ''))
+        .slice(0, 4),
+    [data.events, today],
+  );
   const maxBuyer = buyers[0]?.count ?? 1;
   const startYear = meta.windowStart.slice(0, 4);
   const catalogTitles = reports.filter((r) => r.library).length;
@@ -70,8 +87,9 @@ export function Pulse({ data }: { data: DataBundle }) {
         }
       >
         <p>
-          {trackedDeals} deals, {vendors.length} vendors across {segments.length} segments, {openReports} reports and{' '}
+          {trackedDeals} deals, {vendors.length} vendors across {segments.length} segments, {openReports} reports,{' '}
           {voices.length} voices to follow
+          {upcomingEvents > 0 && ` and ${upcomingEvents} events to attend`}
           {catalogTitles > 0 && `, plus ${catalogTitles} Gartner catalog titles`} — an investor's-eye view of where the
           market is consolidating and who is paying for it. Every figure links back to its source.
         </p>
@@ -274,6 +292,55 @@ export function Pulse({ data }: { data: DataBundle }) {
           </ol>
         </Panel>
       </div>
+
+      {nextEvents.length > 0 && (
+        <Panel
+          title="On the calendar"
+          sub={`The next conferences and investor events · dates checked ${asOf}`}
+          actions={
+            <a className="text-link" href={href('/events')}>
+              All events
+            </a>
+          }
+          flush
+        >
+          <ul className="feed">
+            {nextEvents.slice(0, 6).map((event) => (
+              <li key={event.id} className="feed-item">
+                <span className="feed-date">{fmtDate(event.startDate)}</span>
+                <Badge color={EVENT_META[event.kind].color} title={EVENT_META[event.kind].label}>
+                  {EVENT_META[event.kind].short}
+                </Badge>
+                <div className="feed-text">
+                  <a className="feed-title" href={event.url} target="_blank" rel="noopener noreferrer">
+                    <strong>{event.name}</strong>
+                  </a>
+                  <span className="feed-headline">
+                    {event.organizer}
+                    {event.deadline && event.deadline >= today && <span className="feed-deadline"> · {deadlineLabel(event)}</span>}
+                  </span>
+                </div>
+                <span className="feed-segment">{eventPlace(event)}</span>
+                <span className={`feed-value ${isPast(event, today) ? 'is-muted' : ''}`}>{whenLabel(event, today)}</span>
+                <SourceLink url={event.url} name="Open" />
+              </li>
+            ))}
+          </ul>
+          {nextDeadlines.length > 0 && (
+            <p className="calendar-deadlines">
+              <span>Registration deadlines</span>
+              {nextDeadlines.map((event) => (
+                <span key={event.id} className="calendar-deadline">
+                  <a href={event.url} target="_blank" rel="noopener noreferrer">
+                    <strong>{event.name}</strong>
+                  </a>{' — '}
+                  {deadlineShort(event)}
+                </span>
+              ))}
+            </p>
+          )}
+        </Panel>
+      )}
 
       <Panel
         title="Latest activity"

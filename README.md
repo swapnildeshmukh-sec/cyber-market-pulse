@@ -16,6 +16,7 @@ to audit: every number on screen can be traced back to a row in `data-src/`.
 | **Deals** | What exactly was done? A sortable, filterable table of acquisitions, buyouts, mergers, rounds and IPOs, with buyer and quarter filters, how each price is known, a price-to-ARR or price-to-revenue multiple where a page states both, a second source where one was found, and CSV export. |
 | **Reports** | What is being published? Investor reports, analyst research, grant and funding calls, articles, podcasts and newsletters, each with key statistics, a one-line reason to read it, and ten investor themes. The Gartner catalog is listed only when asked for. |
 | **Voices** | Who should I follow? Venture investors, angels, analysts, operators and journalists who write on the business of security, with their outlets, when they last published, and their latest pieces. |
+| **Events** | Where should I be? Conferences, investor and start-up events, vendor events and community meetups (Luma listings included) worth attending, month by month, with the place, what it costs, any deadline, and filters for type, timing, region, format and cost. |
 | **About** | How the numbers are computed, how far to trust them, and what each edition added. |
 
 `Ctrl/⌘ K` opens a search palette across everything. `digest.xml` is an RSS feed with one item
@@ -55,6 +56,7 @@ data-src/            Hand-editable source data (the only place you edit data)
   reports.json         Reports, articles, grants, podcasts, newsletters
   library.json         Generated: catalog of the local Gartner library (titles only)
   voices.json          People who publish on the market
+  events.json          Conferences, summits and meetups worth attending
   changelog.json       One entry per edition
 scripts/
   build-data.mjs       Validator + converter: data-src/ -> public/data/, plus digest.xml
@@ -154,8 +156,30 @@ the About page, and each becomes one item of the RSS feed `digest.xml`.
 | `date` | The edition's date, which should be the `dataAsOf` of that edition. |
 | `title` | A short name for the edition. |
 | `summary` | One or two sentences on what it changed. |
-| `added` | `{ deals, reports, voices, vendors }` — how many of each this edition added. |
+| `added` | `{ deals, reports, voices, vendors, events }` — how many of each this edition added. |
 | `highlights` | Up to eight one-line notes. The first three are shown on the Pulse page. State figures that changed and say what they were before. |
+
+### `events.json`
+
+Security conferences, investor and start-up events, vendor events, policy meetings and meetups worth attending; general
+technology and fintech conferences are left out. The page hides anything that has already ended and
+judges "upcoming" against the day the site is opened, so remove past events when you refresh the data.
+The build warns about an event that ended before `dataAsOf`, a deadline that has passed, the same page
+used for two events starting the same day, or a country that is not in its region list.
+
+| Field | Meaning |
+| --- | --- |
+| `name`, `organizer` | The event and who runs it. |
+| `kind` | `conference`, `investor` (start-up and investor events), `vendor` (run by a vendor: its summit or a meetup it hosts), `government` (policy and standards meetings) or `community` (meetups, including Luma listings). |
+| `format` | `in-person`, `virtual` or `hybrid`. Defaults to `in-person`. |
+| `start_date`, `end_date` | `YYYY-MM-DD`. Leave `end_date` null for a one-day event. |
+| `city`, `country` | Where it is. The region filter is derived from `country`; for an online event use the city `Online` and no country. |
+| `audience` | Who it is for, in a few words. |
+| `why` | One line, up to about 190 characters, on why it is worth going to. Say "calls itself" where a claim about size is the organiser's own. |
+| `cost` | `free`, `paid`, `invite` (invitation or application only) or `unknown`. Only what the organiser's page states. Where an edition has not published prices, the registration or FAQ page of the previous one is accepted and nothing else. |
+| `deadline`, `deadline_note` | Optional: the next date a reader has to act on — a price rise, a ballot or a registration close — as stated on the page, and what it is (for example "Early-bird pricing ends"). Call-for-papers dates are not listed. |
+| `platform` | Optional: `luma`, `partiful`, `eventbrite` or `meetup` when the event is listed there. |
+| `url`, `source_name` | The organiser's own page for the event, which must state the dates: the event page, its registration page, or the organiser's announcements page when no event page exists yet. |
 
 ### `library.json` (generated)
 
@@ -177,7 +201,8 @@ INCLUDE_LIBRARY=0 npm run build
 ## Keeping it current
 
 1. Add or edit rows in `data-src/`. Add a source URL for every new row. For a new deal, look for
-   the buyer's own announcement as well: it goes in `corroboration`.
+   the buyer's own announcement as well: it goes in `corroboration`. For `events.json`, take the
+   dates from the organiser's own page and delete events that have ended.
 2. Update `dataAsOf` in `data-src/meta.json`.
 3. Add an entry to `data-src/changelog.json` for the edition. Put any figure that changed in
    `highlights`, with what it was before.
@@ -253,6 +278,11 @@ or nginx in front of it for public hosting.
 - Each voice's current role was confirmed on a page that names them. "Last published" is the date
   of the newest dated piece on their card, so it is a floor: someone who publishes without dates
   on their pieces will look quieter than they are.
+- Each event's dates and place were read on the organiser's own page, and that page was fetched
+  again before the event was listed. Cost, deadlines and each line of description were checked the
+  same way, and a claim the organiser makes about itself is marked "calls itself". Only price rises,
+  ballots and registration closes are listed as deadlines, not call-for-papers dates. Where the next
+  edition's dates were not yet published, the event was left out rather than guessed.
 
 The result is a curated set, not a census. Treat it as a reliable read on direction, not on market
 size, and open the source before citing a figure.

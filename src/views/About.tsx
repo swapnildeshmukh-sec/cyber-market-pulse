@@ -56,6 +56,14 @@ export function About({ data }: { data: DataBundle }) {
               pieces that could be verified.
             </dd>
           </div>
+          <div>
+            <dt>Events</dt>
+            <dd>
+              {meta.counts.events} security conferences, investor and vendor events, policy meetings and community meetups
+              worth a security founder's or investor's time, each with its date, place and ticket terms as the organiser's
+              page states them. Past events are hidden.
+            </dd>
+          </div>
         </dl>
       </Panel>
 
@@ -85,8 +93,8 @@ export function About({ data }: { data: DataBundle }) {
               Only deal values that were disclosed are summed, and each is counted once. Undisclosed deals are never estimated,
               so “disclosed value” is a floor, not a total. Medians are taken over disclosed values only. Each price shows how it is
               known: “reported” means it comes from press reports or sources rather than the companies; “up to” is a maximum that
-              includes earnouts or other contingent amounts. A price-to-ARR or
-              price-to-revenue multiple is shown only where a cited page states both the price and the target's own ARR or revenue.
+              includes earnouts or other contingent amounts. A price-to-ARR or price-to-revenue multiple is shown only where a
+              cited page states both the price and the target's own ARR or revenue.
             </dd>
           </div>
           <div>
@@ -109,7 +117,7 @@ export function About({ data }: { data: DataBundle }) {
 
       <Panel title="Sourcing and confidence">
         <ul className="about-bullets">
-          <li>Every deal, vendor and voice links to the page that supports it. Open the source before you cite a figure.</li>
+          <li>Every deal, vendor, voice and event links to the page that supports it. Open the source before you cite a figure.</li>
           <li>
             Where a second, independent page that states a deal was found, the row links to it as well. Prices that are reported
             rather than stated by the companies are tagged, never blended in silently.
@@ -118,6 +126,13 @@ export function About({ data }: { data: DataBundle }) {
           <li>
             Vendor counts per segment are a sample of notable players, not the full population, so cross-segment vendor
             comparisons are indicative only.
+          </li>
+          <li>
+            Event dates, places, prices and deadlines are as each organiser's pages stated them on the as-of date: the event
+            page, its registration page, or the organiser's announcements page where no event page exists yet. An edition that
+            has not opened registration may still show the previous edition's prices. Conferences move and community
+            listings close early, so check the page before you book. What counts as upcoming is judged against the day you
+            open the site.
           </li>
         </ul>
       </Panel>

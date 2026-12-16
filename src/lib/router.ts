@@ -107,5 +107,6 @@ export const ROUTES = [
   { path: '/deals', label: 'Deals' },
   { path: '/reports', label: 'Reports' },
   { path: '/voices', label: 'Voices' },
+  { path: '/events', label: 'Events' },
   { path: '/about', label: 'About' },
 ] as const;
