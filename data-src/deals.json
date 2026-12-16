@@ -1350,5 +1350,18 @@
   "source_name": "Calcalist",
   "source_url": "https://www.calcalistech.com/ctechnews/article/ankmtuatz",
   "confidence": "medium"
+ },
+ {
+  "date": "2026-12-10",
+  "acquirer": "Cisco",
+  "target": "Crimson Ray",
+  "value_usd_m": null,
+  "type": "strategic",
+  "segment": "siem_analytics",
+  "status": "closed",
+  "headline": "Cisco acquires stealth AI security operations startup Crimson Ray; team joins Splunk; terms undisclosed",
+  "source_name": "Dealroom",
+  "source_url": "https://dealroom.co/news/181240-cisco-buys-stealth-ai-security-startup-crimson-ray-in-fourth-2026-deal/",
+  "confidence": "high"
  }
 ]

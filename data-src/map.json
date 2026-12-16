@@ -1425,6 +1425,15 @@
    "source_url": "https://techcrunch.com/2024/08/27/data-infrastructure-startup-cribl-raises-319m-at-a-3-5b-valuation/"
   },
   {
+   "name": "Crimson Ray",
+   "segment": "siem_analytics",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Cisco",
+   "owner_year": 2026,
+   "source_url": "https://dealroom.co/news/181240-cisco-buys-stealth-ai-security-startup-crimson-ray-in-fourth-2026-deal/"
+  },
+  {
    "name": "Elastic",
    "segment": "siem_analytics",
    "hq": "United States",
