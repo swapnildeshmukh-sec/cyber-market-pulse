@@ -65,7 +65,7 @@ export interface Report {
   summary: string;
   tags: string[];
   keyStats: KeyStat[];
-  /** Catalogued from the local report library; the document itself is not published here. */
+  /** Catalogued from a private report library; the document itself is not published here. */
   library: boolean;
   /** For library documents: the kind of Gartner document (e.g. "Magic Quadrant"). */
   docKind: string | null;

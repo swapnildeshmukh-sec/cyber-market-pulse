@@ -37,7 +37,7 @@ export function About({ data }: { data: DataBundle }) {
             <dd>
               {meta.counts.reports - library} market reports, investor essays, grant and funding calls, podcasts and newsletters
               published from an investing standpoint
-              {library > 0 && <>, plus {library} Gartner documents indexed by title, date and analyst from a local library</>}.
+              {library > 0 && <>, plus {library} Gartner documents indexed by title, date and analyst from a private library</>}.
               Summaries are short paraphrases; the source link is the authority.
             </dd>
           </div>

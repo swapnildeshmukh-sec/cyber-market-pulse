@@ -39,7 +39,7 @@ function ReportCard({ report }: { report: Report }) {
       )}
       <div className="report-foot">
         {report.library ? (
-          <span className="muted" title="Catalogued from the local report library. The document itself is licensed and is not published here.">
+          <span className="muted" title="Catalogued from a private report library. The document itself is licensed and is not published here.">
             In library · document not published
           </span>
         ) : (
@@ -98,7 +98,7 @@ export function Reports({ data }: { data: DataBundle }) {
       <PageHeader eyebrow="Reports" title="What investors, analysts and governments are publishing.">
         <p>
           Market and consolidation reports, investor essays and theses, grant and funding calls, podcasts and newsletters —
-          read through an investing lens. {data.meta.counts.library > 0 && 'Titles from the local Gartner library are indexed at the end and marked as such. '}
+          read through an investing lens. {data.meta.counts.library > 0 && 'Titles from a private Gartner library are indexed at the end and marked as such. '}
           Every item links to its original source.
         </p>
       </PageHeader>
@@ -181,7 +181,7 @@ export function Reports({ data }: { data: DataBundle }) {
         {libraryCount > 0 && (
           <>
             {' '}
-            · {libraryCount} from the local library
+            · {libraryCount} from a private library
           </>
         )}
       </p>

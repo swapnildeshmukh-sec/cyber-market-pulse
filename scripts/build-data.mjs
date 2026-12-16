@@ -352,7 +352,7 @@ if (Array.isArray(reportsSrc) || Array.isArray(librarySrc)) {
       {
         title: raw.title,
         date,
-        summary: `Gartner ${docKind ?? 'research'}${date ? ` published ${REPORT_DATE_FORMAT.format(new Date(`${date}T00:00:00Z`))}` : ''}${authors.length ? `. Analysts: ${authors.join(', ')}.` : ''} Catalogued from the local report library; the document itself is not published here.`,
+        summary: `Gartner ${docKind ?? 'research'}${date ? ` published ${REPORT_DATE_FORMAT.format(new Date(`${date}T00:00:00Z`))}` : ''}${authors.length ? `. Analysts: ${authors.join(', ')}.` : ''} Catalogued from a private report library; the document itself is not published here.`,
         tags: ['gartner', ...(docKind && docKind !== 'Research' ? [docKind.toLowerCase()] : []), ...list(raw.topics).map((t) => clean(t).toLowerCase()).filter(Boolean)],
         doc_kind: docKind,
         analysts: raw.analysts,
