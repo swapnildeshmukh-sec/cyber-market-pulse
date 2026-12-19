@@ -335,6 +335,9 @@ def print_candidates(rows, today):
 
 def main():
     args = sys.argv[1:]
+    if '-h' in args or '--help' in args:
+        print(__doc__.strip())
+        return
     today = date.today().isoformat()
     if '--today' in args:
         today = args[args.index('--today') + 1]
