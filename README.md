@@ -219,7 +219,13 @@ INCLUDE_LIBRARY=0 npm run build
    - a URL is missing or malformed.
 5. `npm run build`, then deploy `dist/`.
 
-### The events calendar
+### The daily refresh
+
+Two scripts do the reading for a scheduled run that refreshes the site every day: it re-reads what is
+listed, looks for what is new, opens each candidate's page and publishes when anything changed. When
+nothing changed, it leaves the repository alone. It changes only `deals.json`, `reports.json`,
+`voices.json`, `events.json`, the vendors in `map.json`, `dataAsOf` and `events_asof` in `meta.json`,
+and the changelog. Code is never touched by it.
 
 `scripts/events-check.py` re-reads every row of `data-src/events.json` on its own page and reports
 `OK`, `CHANGED`, `ENDED`, `WARN` or `UNREADABLE` for each one. `--candidates <file>` does the same
@@ -228,11 +234,13 @@ judges "ended" against another day. It needs only `curl`. Luma pages are read at
 because some resolvers refuse the short `lu.ma` domain, and a page that blocks scripts is reported
 as `UNREADABLE` so that it is read in a browser rather than assumed unchanged.
 
-A scheduled run does this every day: re-read the listed events, remove what has ended, look for new
-events in the calendar's area, verify each candidate with the script, and publish when anything
-changed. When nothing changed, it leaves the repository alone. It changes only `events.json`,
-`events_asof` in `meta.json` and the changelog; deals, reports, voices and code are never touched
-by it.
+`scripts/news-check.py` lists what is new since the day after `dataAsOf`, or since `--since <date>`:
+the headlines of the news feeds in `scripts/feeds.json`, the results of a paced news search for the
+window, and the pieces published by the listed voices after the newest one on their card.
+`--feeds`, `--search` and `--voices` run one part alone; `--json <file>` writes the findings. Every
+line ends with a link and is a lead, not a fact: the run opens the page before anything is added.
+It needs only `curl`, and lists at the end the feeds it could not read. The events calendar covers one
+area, named by `events_area` in `meta.json`; the news search for deals and reports covers the world.
 
 ## Deployment
 

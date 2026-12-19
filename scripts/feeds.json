@@ -1,0 +1,126 @@
+{
+ "feeds": [
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/feed/",
+   "pages": 6
+  },
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/feed/"
+  },
+  {
+   "name": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/feeds/news/"
+  },
+  {
+   "name": "Crunchbase News",
+   "url": "https://news.crunchbase.com/feed/"
+  },
+  {
+   "name": "Security Magazine",
+   "url": "https://www.securitymagazine.com/rss/15"
+  },
+  {
+   "name": "Dark Reading",
+   "url": "https://www.darkreading.com/rss.xml",
+   "pages": 2
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/feed/"
+  },
+  {
+   "name": "TechCrunch security",
+   "url": "https://techcrunch.com/tag/security/feed/"
+  },
+  {
+   "name": "The Hacker News",
+   "url": "https://feeds.feedburner.com/TheHackersNews"
+  },
+  {
+   "name": "SiliconANGLE",
+   "url": "https://www.siliconangle.com/feed/"
+  },
+  {
+   "name": "The Register security",
+   "url": "https://www.theregister.com/security/headlines.atom"
+  },
+  {
+   "name": "CyberScoop",
+   "url": "https://www.cyberscoop.com/feed/"
+  },
+  {
+   "name": "The Record",
+   "url": "https://therecord.media/feed/"
+  },
+  {
+   "name": "CSO Online",
+   "url": "https://www.csoonline.com/feed/"
+  },
+  {
+   "name": "Microsoft news",
+   "url": "https://news.microsoft.com/source/rss/"
+  },
+  {
+   "name": "Menlo Ventures",
+   "url": "https://menlovc.com/feed/"
+  },
+  {
+   "name": "NightDragon",
+   "url": "https://nightdragon.com/feed/"
+  },
+  {
+   "name": "Return on Security",
+   "url": "https://www.returnonsecurity.com/feed/"
+  },
+  {
+   "name": "Cisco security blog",
+   "url": "https://blogs.cisco.com/security/feed"
+  },
+  {
+   "name": "Cyberflow",
+   "url": "https://cyberflow.substack.com/feed"
+  },
+  {
+   "name": "The Security Industry",
+   "url": "https://stiennon.substack.com/feed"
+  }
+ ],
+ "searches": {
+  "deals": [
+   "cybersecurity acquisition",
+   "cybersecurity startup raises",
+   "security startup funding round",
+   "acquires security startup",
+   "to acquire cybersecurity company",
+   "cybersecurity company acquires",
+   "private equity cybersecurity investment",
+   "Israeli cyber acquisition startup",
+   "Israeli cybersecurity startup raises",
+   "AI security startup raises",
+   "identity security startup funding",
+   "cloud security acquisition"
+  ],
+  "reports": [
+   "cybersecurity report",
+   "cybersecurity survey",
+   "cybersecurity predictions",
+   "cybersecurity spending forecast",
+   "data breach report",
+   "ransomware report",
+   "Gartner cybersecurity",
+   "IDC cybersecurity spending",
+   "CISO budget survey",
+   "cybersecurity funding report",
+   "cybersecurity law regulation",
+   "cybersecurity grant funding"
+  ]
+ },
+ "voice_feeds": [
+  {
+   "name": "Zack Whittaker",
+   "url": "https://techcrunch.com/author/zack-whittaker/feed/"
+  }
+ ]
+}
