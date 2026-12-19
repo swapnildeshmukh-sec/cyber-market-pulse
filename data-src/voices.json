@@ -68,6 +68,11 @@
   ],
   "recent": [
    {
+    "title": "Onyx Security: defining cybersecurity in the agentic era",
+    "date": "2026-07-30",
+    "url": "https://www.bvp.com/news/onyx-security-defining-cybersecurity-in-the-agentic-era"
+   },
+   {
     "title": "Securing AI agents: the defining cybersecurity challenge of 2026",
     "date": "2026-03-24",
     "url": "https://www.bvp.com/atlas/securing-ai-agents-the-defining-cybersecurity-challenge-of-2026"
@@ -144,6 +149,11 @@
   ],
   "recent": [
    {
+    "title": "Why We Invested in Cyera: The Trust Layer for the Agentic Enterprise",
+    "date": "2026-12-16",
+    "url": "https://www.nightdragon.com/insights/why-we-invested-in-cyera-the-trust-layer-for-the-agentic-enterprise/"
+   },
+   {
     "title": "NightVision with Nick Andersen - CISA's Acting Deputy Director on Ruthless Prioritization, Securing America's Biggest Events, and AI's Dual-Use Dilemma",
     "date": "2026-09-02",
     "url": "https://www.nightdragon.com/insights/nightvision-nick-andersen-black-hat-2026-cisa-ai-cyber-priorities/"
@@ -170,6 +180,11 @@
   ],
   "recent": [
    {
+    "title": "Anthropic's IPO: The AI World Wonder",
+    "date": "2026-11-19",
+    "url": "https://www.bvp.com/news/anthropic-s-ipo-the-ai-world-wonder"
+   },
+   {
     "title": "Securing AI agents: the defining cybersecurity challenge of 2026",
     "date": "2026-03-24",
     "url": "https://www.bvp.com/atlas/securing-ai-agents-the-defining-cybersecurity-challenge-of-2026"
@@ -190,6 +205,11 @@
    }
   ],
   "recent": [
+   {
+    "title": "Why We Invested in Cyera: The Trust Layer for the Agentic Enterprise",
+    "date": "2026-12-16",
+    "url": "https://www.nightdragon.com/insights/why-we-invested-in-cyera-the-trust-layer-for-the-agentic-enterprise/"
+   },
    {
     "title": "NightDragon Market Report: Autonomous Defense",
     "date": "2025-11-13",
@@ -293,6 +313,11 @@
   ],
   "recent": [
    {
+    "title": "Why We're Leading Cyera's Series H",
+    "date": "2026-12-16",
+    "url": "https://cyberstarts.com/insights/why-were-leading-cyeras-series-h"
+   },
+   {
     "title": "Cyberstarts Raises $460 Million to Back the Founders Closing AI's Control Gap",
     "date": "2026-12-02",
     "url": "https://www.cyberstarts.com/insights/cyberstarts-raises-460-million-to-back-the-founders-closing-ais-control-gap"
@@ -355,6 +380,11 @@
   ],
   "recent": [
    {
+    "title": "Margin of Safety #74: The light at the end of the tunnel",
+    "date": "2026-12-15",
+    "url": "https://forgepointcap.com/perspectives/margin-of-safety-74-the-light-at-the-end-of-the-tunnel/"
+   },
+   {
     "title": "Margin of Safety #73: Quantum is a five-year problem, and we're bad at five-year problems",
     "date": "2026-12-04",
     "url": "https://forgepointcap.com/perspectives/margin-of-safety-73-quantum-is-a-five-year-problem-and-were-bad-at-five-year-problems/"
@@ -380,6 +410,11 @@
    }
   ],
   "recent": [
+   {
+    "title": "Margin of Safety #74: The light at the end of the tunnel",
+    "date": "2026-12-15",
+    "url": "https://forgepointcap.com/perspectives/margin-of-safety-74-the-light-at-the-end-of-the-tunnel/"
+   },
    {
     "title": "Margin of Safety #73: Quantum is a five-year problem, and we're bad at five-year problems",
     "date": "2026-12-04",
@@ -471,6 +506,11 @@
   ],
   "recent": [
    {
+    "title": "We used to see a company go from $10M to $50M in revenue once every few years. Now we meet young startups doing it regularly.",
+    "date": "2026-12-16",
+    "url": "https://www.calcalistech.com/ctechnews/article/77jxj7n7e"
+   },
+   {
     "title": "Notable Capital Unveils Rising in Cyber 2026",
     "date": "2026-05-12",
     "url": "https://www.prnewswire.com/news-releases/notable-capital-unveils-rising-in-cyber-2026-302769101.html"
@@ -516,6 +556,16 @@
    }
   ],
   "recent": [
+   {
+    "title": "What Phil Venables Learned Building Security Programs",
+    "date": "2026-12-11",
+    "url": "https://www.careersinfosecurity.com/what-phil-venables-learned-building-security-programs-a-33689"
+   },
+   {
+    "title": "Why we invested in Above Security",
+    "date": "2026-03-23",
+    "url": "https://ballisticventures.com/why-we-invested-in-above-security/"
+   },
    {
     "title": "Phil Venables on AI and security lessons from 2025 - and what's ahead",
     "date": "2025-12-19",
@@ -595,6 +645,16 @@
   ],
   "recent": [
    {
+    "title": "Defense in Depth, Rebuilt for Machine Speed",
+    "date": "2026-11-06",
+    "url": "https://a16z.com/defense-in-depth-rebuilt-for-machine-speed/"
+   },
+   {
+    "title": "The Exploit Was the Bottleneck",
+    "date": "2026-11-05",
+    "url": "https://a16z.com/the-exploit-was-the-bottleneck/"
+   },
+   {
     "title": "The New Security Agenda",
     "date": "2026-10-28",
     "url": "https://a16z.com/the-new-security-agenda"
@@ -650,8 +710,8 @@
  },
  {
   "name": "Michael Sutton",
-  "role": "Founder",
-  "firm": "StoneMill Ventures",
+  "role": "General Partner & Co-Founder, Runtime Ventures; founder of StoneMill Ventures",
+  "firm": "Runtime Ventures",
   "kind": "angel",
   "focus": "Founding-team CISO of Zscaler. Seed-stage cybersecurity angel investing; founder selection and go-to-market lessons from a startup CISO turned full-time angel.",
   "outlets": [
@@ -661,7 +721,7 @@
    }
   ],
   "recent": [],
-  "source_url": "https://www.stonemillventures.com"
+  "source_url": "https://www.runtime.vc/team"
  },
  {
   "name": "Ron Gula",
@@ -680,6 +740,21 @@
    }
   ],
   "recent": [
+   {
+    "title": "AI Hacking Agents Stopped Mid-Attack to Play Tetris",
+    "date": "2026-12-14",
+    "url": "https://www.youtube.com/watch?v=AgTdWwGw9YU"
+   },
+   {
+    "title": "Microsoft Patched NemesIIS. Exploit Attempts Began 13 Hours Later.",
+    "date": "2026-12-12",
+    "url": "https://www.youtube.com/watch?v=T4Mubz1LZFA"
+   },
+   {
+    "title": "Your Antivirus Isn't Leaving the Windows Kernel. Read the Fine Print.",
+    "date": "2026-12-10",
+    "url": "https://www.youtube.com/watch?v=v8gG0uh8TLs"
+   },
    {
     "title": "Five of Six New Security Tools Aren't Generally Available",
     "date": "2026-12-09",
@@ -715,6 +790,16 @@
   ],
   "recent": [
    {
+    "title": "Responsible disclosure is dead. Now what?",
+    "date": "2026-12-15",
+    "url": "https://ventureinsecurity.net/p/responsible-disclosure-is-dead-now"
+   },
+   {
+    "title": "Everything is falling apart, but patching alone isn't going to save us",
+    "date": "2026-12-09",
+    "url": "https://ventureinsecurity.net/p/everything-is-falling-apart-but-patching"
+   },
+   {
     "title": "The great cybersecurity bloodbath: the fight for a trillion-dollar industry dominance",
     "date": "2026-12-01",
     "url": "https://ventureinsecurity.net/p/the-great-cybersecurity-bloodbath"
@@ -741,9 +826,19 @@
   ],
   "recent": [
    {
+    "title": "CrowdStrike, Zscaler and the $44B Bet w/ Cole Grolmus",
+    "date": "2026-12-15",
+    "url": "https://www.resilientcyber.io/p/crowdstrike-zscaler-and-the-44b-bet"
+   },
+   {
     "title": "CrowdStrike, Zscaler, and the Legend of Z-Strike",
     "date": "2026-12-01",
     "url": "https://www.strategyofsecurity.com/p/crowdstrike-zscaler-and-the-legend-of-z-strike"
+   },
+   {
+    "title": "An Interview with Straiker's Sreenath Kurupati about AI Agent Security",
+    "date": "2026-11-17",
+    "url": "https://strategyofsecurity.com/an-interview-with-straikers-sreenath-kurupati-about-ai-agent-security/"
    },
    {
     "title": "From Cybersecurity Platforms to Systems",
@@ -766,6 +861,11 @@
    }
   ],
   "recent": [
+   {
+    "title": "The Next Wave of Cybersecurity Risks: Are CISOs Ready for 2027? | Issue 4",
+    "date": "2026-12-17",
+    "url": "https://softwareanalyst.substack.com/p/the-next-wave-of-cybersecurity-risks"
+   },
    {
     "title": "CrowdStrike x Zscaler: The Next Phase of Cybersecurity Platform Consolidation",
     "date": "2026-12-01",
@@ -793,6 +893,16 @@
   ],
   "recent": [
    {
+    "title": "Selling to the wrong chair",
+    "date": "2026-12-17",
+    "url": "https://cyberbuilders.substack.com/p/selling-to-the-wrong-chair"
+   },
+   {
+    "title": "Too many cryptography stories last week? Only one should change your plans.",
+    "date": "2026-12-10",
+    "url": "https://cyberbuilders.substack.com/p/too-many-cryptography-stories-last"
+   },
+   {
     "title": "What AI made cheap, and what it did not",
     "date": "2026-11-25",
     "url": "https://cyberbuilders.substack.com/p/what-ai-made-cheap-and-what-it-did"
@@ -814,6 +924,21 @@
   ],
   "recent": [
    {
+    "title": "Security gets $3.97 of every new $100 in IT, data center systems $42.71",
+    "date": "2026-12-17",
+    "url": "https://softwarestrategiesblog.com/2026/12/17/security-share-business-it-spending-gartner-forecast-2030/"
+   },
+   {
+    "title": "U.S. takes $133.6B of $276.1B in 2027 security spending",
+    "date": "2026-12-14",
+    "url": "https://softwarestrategiesblog.com/2026/12/14/security-spending-by-country-2027-gartner-forecast/"
+   },
+   {
+    "title": "Gartner adds $6.2B for post-quantum firewalls as market forecasts split 2x",
+    "date": "2026-12-10",
+    "url": "https://softwarestrategiesblog.com/2026/12/10/post-quantum-cryptography-market-forecasts-2030-gartner-firewall-refresh/"
+   },
+   {
     "title": "$3.6 Billion in Crunchbase funding, $96 Billion in M&A, and 10 Agentic AI security startups Reshaping 2026",
     "date": "2026-03-28",
     "url": "https://softwarestrategiesblog.com/2026/03/28/agentic-ai-security-startups-funding-mna-rsac-2026"
@@ -834,6 +959,11 @@
    }
   ],
   "recent": [
+   {
+    "title": "Security, Funded #274 - Three Wise Buys",
+    "date": "2026-12-14",
+    "url": "https://www.returnonsecurity.com/p/security-funded-274"
+   },
    {
     "title": "2025 State of the Cybersecurity Market: $25B Funding, $76B M&A, and What's Next",
     "date": "2026-02-06",
@@ -863,6 +993,11 @@
    }
   ],
   "recent": [
+   {
+    "title": "What You Need to Know About AOFs",
+    "date": "2026-12-17",
+    "url": "https://stiennon.substack.com/p/what-you-need-to-know-about-aofs"
+   },
    {
     "title": "Is It a Good Idea for Crowdstrike to Acquire Zscaler?",
     "date": "2026-11-21",
@@ -908,6 +1043,11 @@
    }
   ],
   "recent": [
+   {
+    "title": "Cyber attacks are reaching 'apocalypse' levels, says Silverado's Dmitri Alperovitch",
+    "date": "2026-12-11",
+    "url": "https://silverado.org/media/cyber-attacks-reaching-apocalypse-levels-says-silverados-dmitri-alperovitch/"
+   },
    {
     "title": "Risky Business #863 - Live from the apocalypse (guest)",
     "date": "2026-12-09",
@@ -970,9 +1110,29 @@
   ],
   "recent": [
    {
+    "title": "The Resilient Brief: Cyber Insurance Claims Jump 10x as AI Hacking Wave Hits 81 Government Servers and White House Issues NSPM-19",
+    "date": "2026-12-18",
+    "url": "https://www.resilientcyber.io/p/resilient-brief-127-ai-hacking-wave-nspm-19"
+   },
+   {
+    "title": "Who Owns This Agent?",
+    "date": "2026-12-17",
+    "url": "https://www.resilientcyber.io/p/who-owns-this-agent"
+   },
+   {
     "title": "CrowdStrike, Zscaler and the $44B Bet w/ Cole Grolmus",
     "date": "2026-12-15",
     "url": "https://www.resilientcyber.io/p/crowdstrike-zscaler-and-the-44b-bet"
+   },
+   {
+    "title": "NSPM-19 Sets Aggressive Federal Cyber Deadlines, and Every Commercial Enterprise Faces the Same Threat",
+    "date": "2026-12-14",
+    "url": "https://www.resilientcyber.io/p/nspm-19-federal-cyber-deadlines"
+   },
+   {
+    "title": "The Resilient Brief: NemesIIS Mass Exploitation and Wall Street Meets the White House on AI Cyber Risk",
+    "date": "2026-12-11",
+    "url": "https://www.resilientcyber.io/p/resilient-brief-126-nemesiis-white-house-ai-cyber"
    },
    {
     "title": "Resilient Brief #124: Burning Down the Bugs",
@@ -995,6 +1155,36 @@
    }
   ],
   "recent": [
+   {
+    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+    "date": "2026-12-17",
+    "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+   },
+   {
+    "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+    "date": "2026-12-16",
+    "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
+   },
+   {
+    "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+    "date": "2026-12-16",
+    "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
+   },
+   {
+    "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+    "date": "2026-12-14",
+    "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/"
+   },
+   {
+    "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+    "date": "2026-12-11",
+    "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+   },
+   {
+    "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+    "date": "2026-12-10",
+    "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/"
+   },
    {
     "title": "Cybersecurity M&A Deals Announced in November 2026",
     "date": "2026-12-08",
@@ -1022,6 +1212,66 @@
   ],
   "recent": [
    {
+    "title": "\"You don't want to be scrambling at 6 a.m.\": AI raises urgency of encryption overhaul",
+    "date": "2026-12-18",
+    "url": "https://www.calcalistech.com/ctechnews/article/sk6tg3zb7e"
+   },
+   {
+    "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
+    "date": "2026-12-17",
+    "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"
+   },
+   {
+    "title": "Transmit Security acquires Israeli AI startup RainGuard to hunt malicious agents",
+    "date": "2026-12-17",
+    "url": "https://www.calcalistech.com/ctechnews/article/1hystrdb2"
+   },
+   {
+    "title": "Cyera raises $1 billion at $20 billion valuation, bringing 2026 funding to $2.4 billion",
+    "date": "2026-12-16",
+    "url": "https://www.calcalistech.com/ctechnews/article/r1uhtklzme"
+   },
+   {
+    "title": "CTERA acquires eight-person Israeli startup ITsMine for approximately $10 million",
+    "date": "2026-12-16",
+    "url": "https://www.calcalistech.com/ctechnews/article/byt8sze11mg"
+   },
+   {
+    "title": "Israeli AI security startup Irregular raises $200 million at $1.5 billion valuation",
+    "date": "2026-12-15",
+    "url": "https://www.calcalistech.com/ctechnews/article/peki3qp7w"
+   },
+   {
+    "title": "Yotpo breach exposes customer data at Barnes & Noble and retailers across Europe",
+    "date": "2026-12-15",
+    "url": "https://www.calcalistech.com/ctechnews/article/esivr5cyu"
+   },
+   {
+    "title": "SailPoint in talks to acquire Israeli cyber startup Akeyless for up to $400 million",
+    "date": "2026-12-13",
+    "url": "https://www.calcalistech.com/ctechnews/article/bjr8ob2gxl"
+   },
+   {
+    "title": "Palo Alto Networks acquires Israeli cybersecurity startup Tamnoon for $70 million",
+    "date": "2026-12-10",
+    "url": "https://www.calcalistech.com/ctechnews/article/8wgynaggw"
+   },
+   {
+    "title": "Palo Alto acquires 10-person bootstrapped Israeli cyber firm Botanica for tens of millions of dollars",
+    "date": "2026-12-10",
+    "url": "https://www.calcalistech.com/ctechnews/article/hkb8opdlxe"
+   },
+   {
+    "title": "Palo Alto Networks completes three Israeli acquisitions, including AI security startup Beacon",
+    "date": "2026-12-10",
+    "url": "https://www.calcalistech.com/ctechnews/article/z6pk5lem2"
+   },
+   {
+    "title": "Salesforce in talks to acquire Israeli cybersecurity startup Noma for up to $1.7 billion",
+    "date": "2026-12-10",
+    "url": "https://www.calcalistech.com/ctechnews/article/ankmtuatz"
+   },
+   {
     "title": "Israeli cyber startups raise $5.1 billion in 2026 as investors concentrate capital among fewer companies",
     "date": "2026-12-08",
     "url": "https://www.calcalistech.com/ctechnews/article/b1cbidsxmx"
@@ -1042,6 +1292,11 @@
    }
   ],
   "recent": [
+   {
+    "title": "Risky Business #864 -- IIS had a bad week",
+    "date": "2026-12-16",
+    "url": "https://risky.biz/RB864/"
+   },
    {
     "title": "Risky Business #863 - Live from the apocalypse",
     "date": "2026-12-09",
@@ -1085,9 +1340,29 @@
   ],
   "recent": [
    {
+    "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+    "date": "2026-12-16",
+    "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/"
+   },
+   {
+    "title": "MetLife confirms data breach after November cyberattack",
+    "date": "2026-12-15",
+    "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
+   },
+   {
     "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
     "date": "2026-12-14",
     "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+   },
+   {
+    "title": "Government immigration systems around the world exposed millions of people's passports and travel data",
+    "date": "2026-12-10",
+    "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
+   },
+   {
+    "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+    "date": "2026-12-10",
+    "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
    },
    {
     "title": "Making sense of Silicon Valley's fears of broken web encryption",

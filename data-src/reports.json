@@ -1802,5 +1802,695 @@
     "value": "January 20, 2027"
    }
   ]
+ },
+ {
+  "title": "Why We're Leading Cyera's Series H",
+  "publisher": "Cyberstarts",
+  "publisher_type": "investor",
+  "kind": "article",
+  "date": "2026-12-16",
+  "url": "https://cyberstarts.com/insights/why-were-leading-cyeras-series-h",
+  "summary": "Gili Raanan and Lior Simon explain why Cyberstarts led Cyera's $1 billion round at a $20 billion valuation, through a new $360 million vehicle that lets the seed fund invest well beyond seed. They describe Cyera as having grown from data security into a unified AI security platform for the agentic enterprise.",
+  "why": "An Israeli seed fund moving beyond seed, and the customer metrics behind a $20 billion valuation for a five-year-old company.",
+  "themes": [
+   "venture-funding",
+   "ai-security",
+   "israel-ecosystem"
+  ],
+  "tags": [
+   "cyera",
+   "series h",
+   "israel",
+   "ai security"
+  ],
+  "key_stats": [
+   {
+    "label": "New funding and valuation",
+    "value": "$1 billion at $20 billion"
+   },
+   {
+    "label": "Dedicated vehicle for the round",
+    "value": "$360 million"
+   },
+   {
+    "label": "Share of the Fortune 500 working with Cyera",
+    "value": "20%"
+   },
+   {
+    "label": "Customers deploying three or more products",
+    "value": "Up nearly 40% in two quarters"
+   }
+  ]
+ },
+ {
+  "title": "Why We Invested in Cyera: The Trust Layer for the Agentic Enterprise",
+  "publisher": "NightDragon",
+  "publisher_type": "investor",
+  "kind": "article",
+  "date": "2026-12-16",
+  "url": "https://www.nightdragon.com/insights/why-we-invested-in-cyera-the-trust-layer-for-the-agentic-enterprise/",
+  "summary": "NightDragon's Dave DeWalt and Dorin Baniel set out why the firm joined Cyera's $1 billion Series H, treating data, identity and AI security as one market and Cyera as a platform built by product expansion and acquisition, including the $1 billion purchase of Oasis Security.",
+  "why": "A co-investor's sizing of the data, identity and AI security market, and its argument for platform consolidation.",
+  "themes": [
+   "venture-funding",
+   "market-sizing",
+   "ma-consolidation"
+  ],
+  "tags": [
+   "cyera",
+   "market sizing",
+   "platform consolidation"
+  ],
+  "key_stats": [
+   {
+    "label": "Round",
+    "value": "$1 billion Series H led by Cyberstarts"
+   },
+   {
+    "label": "Data, identity and AI security market today",
+    "value": "About $86 billion"
+   },
+   {
+    "label": "Same market by 2034",
+    "value": "On track to pass $334 billion"
+   },
+   {
+    "label": "Age of the company",
+    "value": "Founded less than six years ago; a unicorn by 2024"
+   }
+  ]
+ },
+ {
+  "title": "U.S. takes $133.6B of $276.1B in 2027 security spending",
+  "publisher": "Louis Columbus / Software Strategies Blog",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-12-14",
+  "url": "https://softwarestrategiesblog.com/2026/12/14/security-spending-by-country-2027-gartner-forecast/",
+  "summary": "A country-by-country cut of Gartner's September 2026 information security forecast through 2030. The United States accounts for nearly half of 2027 spending and stays near that share every year, while the next five countries combined spend less than half the U.S. figure.",
+  "why": "The clearest geographic breakdown of security spending, for sizing a go-to-market by country.",
+  "themes": [
+   "market-sizing"
+  ],
+  "tags": [
+   "gartner",
+   "security spending",
+   "forecast"
+  ],
+  "key_stats": [
+   {
+    "label": "World information security spending in 2027",
+    "value": "$276.1 billion"
+   },
+   {
+    "label": "U.S. share",
+    "value": "$133.6 billion, or 48.4%"
+   },
+   {
+    "label": "Next five countries combined",
+    "value": "$63.7 billion"
+   },
+   {
+    "label": "U.K., Japan, Germany, Canada and China each",
+    "value": "$10.5 billion to $15.9 billion"
+   }
+  ]
+ },
+ {
+  "title": "Security gets $3.97 of every new $100 in IT, data center systems $42.71",
+  "publisher": "Louis Columbus / Software Strategies Blog",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-12-17",
+  "url": "https://softwarestrategiesblog.com/2026/12/17/security-share-business-it-spending-gartner-forecast-2030/",
+  "summary": "Security takes a small slice of the growth in business IT spending through 2030, because data center systems grow more than ten times faster. Security dollars still rise by $153.4 billion, but security's share of IT spending falls from $5.18 to $4.59 per $100.",
+  "why": "Quantifies the budget headwind facing CISOs and vendors as AI infrastructure absorbs IT spend.",
+  "themes": [
+   "ciso-budgets",
+   "market-sizing"
+  ],
+  "tags": [
+   "gartner",
+   "it spending",
+   "ai infrastructure"
+  ],
+  "key_stats": [
+   {
+    "label": "Security's cut of each new $100 of business IT spend",
+    "value": "$3.97"
+   },
+   {
+    "label": "Data center systems' cut",
+    "value": "$42.71"
+   },
+   {
+    "label": "Security spending by 2030",
+    "value": "Up $153.4 billion, to $362.5 billion"
+   },
+   {
+    "label": "Security's share of business IT spending",
+    "value": "$5.18 per $100 in 2025, $4.59 in 2030"
+   }
+  ]
+ },
+ {
+  "title": "Gartner adds $6.2B for post-quantum firewalls as market forecasts split 2x",
+  "publisher": "Louis Columbus / Software Strategies Blog",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-12-10",
+  "url": "https://softwarestrategiesblog.com/2026/12/10/post-quantum-cryptography-market-forecasts-2030-gartner-firewall-refresh/",
+  "summary": "Gartner raised its firewall equipment forecast by $6.2 billion for 2027 through 2030 between its June and September 2026 editions and names post-quantum cryptography as one reason. Market-research firms size a far smaller standalone cryptography market, with the high forecast about twice the low one.",
+  "why": "Shows where post-quantum spending is expected to land, and how far forecasts for one market can diverge.",
+  "themes": [
+   "market-sizing"
+  ],
+  "tags": [
+   "gartner",
+   "post-quantum",
+   "network security"
+  ],
+  "key_stats": [
+   {
+    "label": "Gartner's added firewall forecast, 2027–2030",
+    "value": "$6.19 billion"
+   },
+   {
+    "label": "Standalone post-quantum market forecasts for 2030",
+    "value": "$2.23 billion to $4.60 billion"
+   },
+   {
+    "label": "High forecast versus low",
+    "value": "2.1x"
+   },
+   {
+    "label": "Raise in 2027 alone",
+    "value": "$1.08 billion"
+   }
+  ]
+ },
+ {
+  "title": "2026 ISC2 Cybersecurity Workforce Study",
+  "publisher": "ISC2",
+  "publisher_type": "analyst",
+  "kind": "report",
+  "date": "2026-12-09",
+  "url": "https://www.isc2.org/Insights/2026/12/2026-ISC2-Cybersecurity-Workforce-Study",
+  "summary": "The annual survey of a record 17,332 cybersecurity practitioners and decision-makers finds budgets still under strain: a quarter of respondents saw cybersecurity layoffs and 38% hiring freezes, with AI adoption a contributing factor in about half of those decisions. More organizations are outsourcing.",
+  "why": "The largest annual workforce survey: a direct read on CISO budgets and on demand for managed services.",
+  "themes": [
+   "ciso-budgets",
+   "operating-playbook"
+  ],
+  "tags": [
+   "workforce",
+   "budgets",
+   "outsourcing"
+  ],
+  "key_stats": [
+   {
+    "label": "Respondents surveyed",
+    "value": "17,332"
+   },
+   {
+    "label": "Organizations with cybersecurity layoffs",
+    "value": "25%"
+   },
+   {
+    "label": "With hiring freezes",
+    "value": "38%"
+   },
+   {
+    "label": "Outsourcing work",
+    "value": "28%, up from 20% in 2025"
+   }
+  ]
+ },
+ {
+  "title": "UK launches National Cyber Action Plan",
+  "publisher": "UK Government (Department for Science, Innovation and Technology)",
+  "publisher_type": "government",
+  "kind": "article",
+  "date": "2026-12-09",
+  "url": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan",
+  "summary": "The UK government sets out a National Cyber Action Plan of more than 40 measures, including what it calls a world-first ransomware payment ban for the public sector and critical national infrastructure, a national Cyber Shield built with AI, and £2.5 billion for military cyber capabilities over four years.",
+  "why": "A national spending and regulation package, with a figure for the size of the UK cyber sector.",
+  "themes": [
+   "regulation",
+   "public-sector"
+  ],
+  "tags": [
+   "uk",
+   "ransomware",
+   "national strategy"
+  ],
+  "key_stats": [
+   {
+    "label": "Measures in the plan",
+    "value": "More than 40"
+   },
+   {
+    "label": "Backing in the Budget",
+    "value": "£194 million"
+   },
+   {
+    "label": "National Cyber Shield",
+    "value": "£60 million"
+   },
+   {
+    "label": "UK cyber sector",
+    "value": "£14.7 billion"
+   }
+  ]
+ },
+ {
+  "title": "Check Point's Cybersecurity Predictions 2027: Security at Machine Speed",
+  "publisher": "Check Point",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-12-14",
+  "url": "https://blog.checkpoint.com/security/check-points-cybersecurity-predictions-2027-security-at-machine-speed-and-the-ten-shifts-cisos-and-boards-must-prepare-for/",
+  "summary": "Ten shifts Check Point expects in 2027, led by AI agents acting as privileged insiders and attacks moving at machine speed, drawing on its own research into generative AI use and agent skills.",
+  "why": "A structured map of next year's demand drivers from one of the largest vendors.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "predictions",
+   "ai agents"
+  ],
+  "key_stats": [
+   {
+    "label": "Organizations seeing a high-risk generative AI interaction every month",
+    "value": "87% to 93%"
+   },
+   {
+    "label": "Reviewed agent skills requesting more credentials than needed",
+    "value": "70%"
+   },
+   {
+    "label": "Vulnerabilities published by mid-November 2026",
+    "value": "More than 100,000"
+   }
+  ]
+ },
+ {
+  "title": "The Year AI Got the Keys: 2026 in AI Security and Eight Predictions for 2027",
+  "publisher": "Check Point",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-12-16",
+  "url": "https://blog.checkpoint.com/ai-security/ai-security-predictions-2027/",
+  "summary": "A month-by-month review of AI security in 2026 and eight predictions for 2027, each given a probability. It leans on numbers on agent adoption, the growth of AI-related vulnerability reports and AI's share of announced job cuts.",
+  "why": "Concrete adoption and vulnerability numbers for the AI security category.",
+  "themes": [
+   "ai-security",
+   "threat-landscape"
+  ],
+  "tags": [
+   "predictions",
+   "ai security"
+  ],
+  "key_stats": [
+   {
+    "label": "Organizations with AI agents in pilot or production",
+    "value": "64%"
+   },
+   {
+    "label": "That gave agents privileged access to core systems",
+    "value": "12%"
+   },
+   {
+    "label": "US vulnerability records mentioning AI terms",
+    "value": "201 in all of 2025; 1,144 in January–November 2026"
+   }
+  ]
+ },
+ {
+  "title": "2026 Radar Year in Review",
+  "publisher": "Cloudflare",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-12-16",
+  "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+  "summary": "Cloudflare's annual review of Internet traffic finds bots outnumbering human requests, automated requests growing more than three times as fast as human ones on steady-traffic sites, and most HTTPS connections now protected by post-quantum encryption.",
+  "why": "At-scale evidence of the shift to automated and agent traffic behind bot-management and AI-security theses.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "internet traffic",
+   "bots",
+   "ai agents",
+   "post-quantum"
+  ],
+  "key_stats": [
+   {
+    "label": "Requests for HTML content from bots",
+    "value": "60%"
+   },
+   {
+    "label": "Growth on sites with steady traffic",
+    "value": "Human requests +27%; automated requests +94%"
+   },
+   {
+    "label": "Claude's share of AI agent requests in Q4",
+    "value": "50%"
+   },
+   {
+    "label": "HTTPS connections with post-quantum encryption",
+    "value": "73%"
+   }
+  ]
+ },
+ {
+  "title": "Your IT Budget Grew. So Why Does It Feel Smaller?",
+  "publisher": "JumpCloud",
+  "publisher_type": "vendor",
+  "kind": "article",
+  "date": "2026-12-10",
+  "url": "https://jumpcloud.com/blog/it-budget-2027-consolidation",
+  "summary": "JumpCloud's IT Trends surveys show 91% of IT leaders expected budget increases in early 2026, but by the third quarter only 42% had seen them materialize. Teams are responding by cutting costs and delaying projects.",
+  "why": "Survey evidence of the cost pressure that pushes IT and security teams to consolidate vendors.",
+  "themes": [
+   "ciso-budgets",
+   "ma-consolidation"
+  ],
+  "tags": [
+   "it budget",
+   "cost cutting",
+   "consolidation"
+  ],
+  "key_stats": [
+   {
+    "label": "Expected budget increases in Q1",
+    "value": "91% of respondents"
+   },
+   {
+    "label": "Increases that had materialized by Q3",
+    "value": "42%"
+   },
+   {
+    "label": "Shifting toward cost reduction",
+    "value": "44%"
+   },
+   {
+    "label": "Delaying or canceling IT projects",
+    "value": "35%"
+   }
+  ]
+ },
+ {
+  "title": "Crypto Hacks Near USD 9 Billion in 2026",
+  "publisher": "TRM Labs",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-12-14",
+  "url": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+  "summary": "Crypto hack losses reached a record in 2026, nearly triple 2025 by count, as code exploits multiplied and the median loss fell from $640,000 to $125,000. TRM attributes the shift to AI tools that make smaller targets worth attacking.",
+  "why": "Evidence that AI is cutting the cost of attack and widening the victim base.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "crypto",
+   "hacks",
+   "ai-enabled attack"
+  ],
+  "key_stats": [
+   {
+    "label": "Stolen in 2026",
+    "value": "Nearly $9 billion, up 210% from 2025"
+   },
+   {
+    "label": "Hacks versus 2025",
+    "value": "180% more incidents"
+   },
+   {
+    "label": "Median loss",
+    "value": "From $640,000 to $125,000"
+   },
+   {
+    "label": "Losses excluding the five largest hacks each year",
+    "value": "Up 58%"
+   }
+  ]
+ },
+ {
+  "title": "What's Trending: Top Cyber Attacker Techniques, September–November 2026",
+  "publisher": "ReliaQuest",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-12-17",
+  "url": "https://reliaquest.com/threat-research/threat-report/whats-trending-top-cyber-attacker-techniques-september-november-2026/",
+  "summary": "ReliaQuest's quarterly threat report records attackers using autonomous, AI-driven penetration-testing frameworks such as ARTEX in its investigations for the first time, with these tools playing a role in about one in three critical incidents. A new ransomware group drove a 14% rise in data-leak site listings.",
+  "why": "First-hand incident data on AI-driven attacks, a key demand driver for detection and response.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "ransomware",
+   "ai-driven attack",
+   "incident response"
+  ],
+  "key_stats": [
+   {
+    "label": "Rise in data-leak site listings",
+    "value": "14%"
+   },
+   {
+    "label": "ARTEX forks reviewed",
+    "value": "865"
+   },
+   {
+    "label": "Critical investigations involving AI-driven tools",
+    "value": "About one in three"
+   }
+  ]
+ },
+ {
+  "title": "Most Large Organizations Lack Cybersecurity Maturity to Keep Pace with AI Threats (Accenture research)",
+  "publisher": "Accenture",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-12-14",
+  "url": "https://www.morningstar.com/news/business-wire/20261211697582/most-large-organizations-lack-cybersecurity-maturity-to-keep-pace-with-ai-threats-according-to-new-accenture-research",
+  "summary": "Accenture finds that 95% of large organizations have deployed advanced AI tools but only 10% have comprehensive cybersecurity practices in place to govern them, and that only 15% can contain disruption and recover from attacks. Its models project annual cyber losses rising fivefold by 2030 if readiness does not advance.",
+  "why": "A consultancy's measure of how far AI adoption has outrun security controls, with a loss forecast attached.",
+  "themes": [
+   "ai-security",
+   "ciso-budgets",
+   "threat-landscape"
+  ],
+  "tags": [
+   "accenture",
+   "maturity",
+   "ai adoption"
+  ],
+  "key_stats": [
+   {
+    "label": "Large organizations with advanced AI tools deployed",
+    "value": "95%"
+   },
+   {
+    "label": "With comprehensive cybersecurity practices",
+    "value": "10%"
+   },
+   {
+    "label": "Projected annual cyber losses",
+    "value": "$59 billion in 2026; $299 billion in 2030"
+   },
+   {
+    "label": "Able to contain disruption and recover",
+    "value": "15%"
+   }
+  ]
+ },
+ {
+  "title": "2026 Business Impact Report: AI and Repeat Attacks Spur 'Cyber Tax' on Consumers",
+  "publisher": "Identity Theft Resource Center",
+  "publisher_type": "analyst",
+  "kind": "report",
+  "date": "2026-12-10",
+  "url": "https://www.idtheftcenter.org/post/2026-business-impact-report-ai-attacks-spur-small-business-cyber-tax",
+  "summary": "A survey of US small and midsize businesses finds breach reports falling from 81% in 2025 to 70% in 2026, but repeat attacks widespread and many firms raising prices to cover recovery costs. Unapproved AI use added risk: breaches reached 95% where AI had access to financial accounts.",
+  "why": "A measure of breach cost and AI risk in the small-business segment.",
+  "themes": [
+   "threat-landscape",
+   "ciso-budgets",
+   "ai-security"
+  ],
+  "tags": [
+   "smb",
+   "data breach",
+   "small business"
+  ],
+  "key_stats": [
+   {
+    "label": "Small businesses reporting a breach",
+    "value": "70% in 2026, from 81% in 2025"
+   },
+   {
+    "label": "Breached firms with two or more incidents in a year",
+    "value": "84%"
+   },
+   {
+    "label": "Breached businesses that raised prices",
+    "value": "44%"
+   },
+   {
+    "label": "Breach rate where AI had access to financial accounts",
+    "value": "95%"
+   }
+  ]
+ },
+ {
+  "title": "AI Systems Security Set to Boom as Enterprise AI Agents Go Mainstream, According to Dell'Oro Group",
+  "publisher": "Dell'Oro Group",
+  "publisher_type": "analyst",
+  "kind": "report",
+  "date": "2026-12-18",
+  "url": "https://www.prnewswire.com/news-releases/ai-systems-security-set-to-boom-as-enterprise-ai-agents-go-mainstream-according-to-delloro-group-302971388.html",
+  "summary": "Dell'Oro forecasts AI systems security revenue topping $1 billion in 2027, up from $19 million in 2024, as enterprises delegate more decisions to AI agents. Specialist vendors more than tripled revenue year over year in the third quarter of 2026 but lost share as established vendors and cloud providers moved in.",
+  "why": "A top-down revenue forecast for the newest security category, with the vendor share dynamics behind it.",
+  "themes": [
+   "market-sizing",
+   "ai-security"
+  ],
+  "tags": [
+   "ai security",
+   "market forecast",
+   "ai agents"
+  ],
+  "key_stats": [
+   {
+    "label": "AI systems security revenue",
+    "value": "From $19 million in 2024 to more than $1 billion in 2027"
+   },
+   {
+    "label": "Third-quarter 2026 revenue",
+    "value": "Exceeded all of 2024 and 2025 combined"
+   },
+   {
+    "label": "AI systems security vendors tracked",
+    "value": "50"
+   },
+   {
+    "label": "Covering the whole development, deployment and runtime lifecycle",
+    "value": "20"
+   }
+  ]
+ },
+ {
+  "title": "2027 Tech Budgets and Techflation: IDC Survey Findings",
+  "publisher": "IDC",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-12-17",
+  "url": "https://www.idc.com/resource-center/blog/how-much-of-your-2027-tech-budget-increase-is-just-higher-prices/",
+  "summary": "IDC's November 2026 survey finds 59% of enterprises worldwide planning significantly higher budgets for 2027, a mean increase of 20%. Among those raising budgets, about 40% of the increase goes to price rises for hardware, software and cloud services rather than new capability.",
+  "why": "Separates real budget growth from price inflation in IT spending, a constraint on every vendor's pricing.",
+  "themes": [
+   "ciso-budgets",
+   "market-sizing"
+  ],
+  "tags": [
+   "idc",
+   "it budget",
+   "inflation"
+  ],
+  "key_stats": [
+   {
+    "label": "Enterprises planning significantly higher 2027 budgets",
+    "value": "59%"
+   },
+   {
+    "label": "Mean increase over 2026 spending",
+    "value": "20%"
+   },
+   {
+    "label": "Share of the increase that is higher prices",
+    "value": "About 40%"
+   },
+   {
+    "label": "Survey base for that figure",
+    "value": "1,110 enterprises"
+   }
+  ]
+ },
+ {
+  "title": "White House Issues NSPM-19, Strengthening American Cybersecurity in the Era of Super Intelligence",
+  "publisher": "Sidley Austin",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-12-15",
+  "url": "https://datamatters.sidley.com/2026/12/15/white-house-issues-nspm-19-strengthening-american-cybersecurity-in-the-era-of-super-intelligence-implications-for-funding-incident-reporting-and-enforcement/",
+  "summary": "Sidley analyses the new White House national security memorandum on cybersecurity in the era of super intelligence. It covers what NSPM-19 directs on incident reporting and voluntary disclosure, the secure test environments it promotes, and the deadlines in early 2027 for reports to the President.",
+  "why": "The new US cyber policy in plain terms, with the compliance implications and dates vendors will be asked about.",
+  "themes": [
+   "regulation",
+   "public-sector",
+   "ai-security"
+  ],
+  "tags": [
+   "us policy",
+   "incident reporting",
+   "white house"
+  ],
+  "key_stats": [
+   {
+    "label": "Voluntary reporting",
+    "value": "Agencies told to limit regulatory consequences for good-faith reports and offer conditional relief from civil penalties"
+   },
+   {
+    "label": "Deadline for reports to the President",
+    "value": "February 9, 2027"
+   },
+   {
+    "label": "Secure test environments",
+    "value": "CISA told to promote existing public and private ones for critical infrastructure"
+   }
+  ]
+ },
+ {
+  "title": "France Adopts Cybersecurity Law: About 15,000 Organizations Face 24-Hour Incident Reporting",
+  "publisher": "Tech Times",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-16",
+  "url": "https://www.techtimes.com/articles/332642/20261216/france-adopts-cybersecurity-law-about-15000-organizations-face-24-hour-incident-reporting.htm",
+  "summary": "France's new cybersecurity law extends registration with ANSSI and incident reporting to about 15,000 organizations, roughly 30 times the earlier perimeter, starting with an alert within 24 hours. Fines run to €10 million or 2% of worldwide turnover for essential entities.",
+  "why": "A thirty-fold widening of mandatory breach reporting in Europe's third-largest economy.",
+  "themes": [
+   "regulation",
+   "threat-landscape"
+  ],
+  "tags": [
+   "france",
+   "anssi",
+   "incident reporting"
+  ],
+  "key_stats": [
+   {
+    "label": "Organizations covered",
+    "value": "About 15,000"
+   },
+   {
+    "label": "Earlier regime",
+    "value": "About 500 critical infrastructure operators"
+   },
+   {
+    "label": "Initial alert to ANSSI",
+    "value": "Within 24 hours"
+   },
+   {
+    "label": "Maximum fine for essential entities",
+    "value": "€10 million or 2% of worldwide turnover"
+   }
+  ]
  }
 ]

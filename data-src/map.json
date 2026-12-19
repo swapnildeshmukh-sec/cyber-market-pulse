@@ -2377,6 +2377,195 @@
    "owner": "Turn/River Capital",
    "owner_year": 2025,
    "source_url": "https://www.securityweek.com/solarwinds-taken-private-in-4-4-billion-turn-river-capital-acquisition/"
+  },
+  {
+   "name": "Clutch Security",
+   "segment": "identity",
+   "hq": "Israel",
+   "status": "pending",
+   "owner": "Palo Alto Networks",
+   "owner_year": null,
+   "source_url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"
+  },
+  {
+   "name": "Doppel",
+   "segment": "fraud_digital_trust",
+   "hq": null,
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/"
+  },
+  {
+   "name": "Aurascape",
+   "segment": "ai_security",
+   "hq": null,
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/"
+  },
+  {
+   "name": "Irregular",
+   "segment": "ai_security",
+   "hq": null,
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/"
+  },
+  {
+   "name": "Runlayer",
+   "segment": "ai_security",
+   "hq": null,
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+  },
+  {
+   "name": "Vega",
+   "segment": "detection_response",
+   "hq": null,
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2026/02/10/vega-raises-120m-series-b-to-rethink-how-enterprises-detect-cyber-threats/"
+  },
+  {
+   "name": "QIZ Security",
+   "segment": "other",
+   "hq": null,
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+  },
+  {
+   "name": "AIR Security",
+   "segment": "ai_security",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.calcalistech.com/ctechnews/article/r13apdnugg"
+  },
+  {
+   "name": "Formal",
+   "segment": "ai_security",
+   "hq": null,
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://mlq.ai/news/formal-raises-35-million-from-a16z-to-fence-in-what-ai-agents-can-reach/"
+  },
+  {
+   "name": "Netcraft",
+   "segment": "threat_intel",
+   "hq": null,
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.prnewswire.com/news-releases/netcraft-announces-growth-investment-from-psg-equity-to-help-accelerate-global-growth-and-cybercrime-disruption-302959802.html"
+  },
+  {
+   "name": "Vetric",
+   "segment": "threat_intel",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Cellebrite",
+   "owner_year": 2026,
+   "source_url": "https://www.citybiz.co/article/947605/cellebrite-acquires-web-intelligence-firm-vetric-for-60-million/"
+  },
+  {
+   "name": "Leen",
+   "segment": "siem_analytics",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Helium Ventures",
+   "owner_year": 2026,
+   "source_url": "https://www.prnewswire.com/news-releases/helium-ventures-acquires-leen-the-unified-api-for-security-data-302961709.html"
+  },
+  {
+   "name": "ITsMine",
+   "segment": "data_security",
+   "hq": "Israel",
+   "status": "acquired",
+   "owner": "CTERA",
+   "owner_year": 2026,
+   "source_url": "https://www.calcalistech.com/ctechnews/article/byt8sze11mg"
+  },
+  {
+   "name": "RainGuard AI",
+   "segment": "ai_security",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Transmit Security",
+   "owner_year": 2026,
+   "source_url": "https://www.citybiz.co/article/948405/transmit-security-acquires-rainguard-ai-and-launches-transmit-agentic-labs/"
+  },
+  {
+   "name": "Gen Labs",
+   "segment": "fraud_digital_trust",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Chainalysis",
+   "owner_year": 2026,
+   "source_url": "https://www.pymnts.com/blockchain/2026/chainalysis-pays-100-million-for-blockchain-firm-gen-labs/"
+  },
+  {
+   "name": "Zellic",
+   "segment": "services",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Cognition",
+   "owner_year": 2026,
+   "source_url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+  },
+  {
+   "name": "Corridor Security",
+   "segment": "ai_security",
+   "hq": null,
+   "status": "acquired",
+   "owner": "Cognition",
+   "owner_year": 2026,
+   "source_url": "https://cognition.com/blog/corridor-joining-cognition"
+  },
+  {
+   "name": "Global Security Experts",
+   "segment": "services",
+   "hq": null,
+   "status": "pending",
+   "owner": "Accenture",
+   "owner_year": null,
+   "source_url": "https://newsroom.accenture.com/news/2026/accenture-to-acquire-global-security-experts-in-japan"
+  },
+  {
+   "name": "VeraSafe",
+   "segment": "grc",
+   "hq": "United States",
+   "status": "acquired",
+   "owner": "Axiom GRC",
+   "owner_year": 2026,
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/axiom-grc-acquires-verasafe-accelerating-130000900.html"
+  },
+  {
+   "name": "Novee Security",
+   "segment": "services",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.calcalistech.com/ctechnews/article/0kwxwczyr"
+  },
+  {
+   "name": "Terra Security",
+   "segment": "services",
+   "hq": "Israel",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.calcalistech.com/ctechnews/article/4nq9tjogn"
   }
  ]
 }
