@@ -1,17 +1,33 @@
 [
  {
+  "date": "2026-12-18",
+  "title": "Bay Area events edition",
+  "summary": "The Events calendar now covers only San Francisco and the Bay Area, with 34 security events checked on 18 December.",
+  "added": {
+   "deals": 0,
+   "reports": 0,
+   "voices": 0,
+   "vendors": 0,
+   "events": 20
+  },
+  "highlights": [
+   "Events now cover only San Francisco and the Bay Area: 34 security events from December 2026 to November 2027, 23 of them Luma listings, from RSA Conference week to CISO dinners and weekly meetups. A focused local search added 20; the 51 events elsewhere were taken down and remain in the repository history.",
+   "Only the events were refreshed on 18 December. Deals, reports and voices were last checked on 16 December."
+  ]
+ },
+ {
   "date": "2026-12-16",
   "title": "Trust, usability and events edition",
-  "summary": "Every price now says how it is known, the figures count only security companies, each page gained the views asked for in the first review, and a new Events page lists what is worth attending in and around San Francisco.",
+  "summary": "Every price now says how it is known, the figures count only security companies, each page gained the views asked for in the first review, and a new Events page lists what is worth attending.",
   "added": {
    "deals": 1,
    "reports": 0,
    "voices": 0,
    "vendors": 1,
-   "events": 14
+   "events": 65
   },
   "highlights": [
-   "New: an Events page lists 14 security events in and around San Francisco and the Bay Area through May 2027, 12 of them Luma listings such as CISO dinners, security meetups and founder mixers, each with its date read from the organiser's page. The next ones, with their registration deadlines, are on the Pulse page.",
+   "New: an Events page lists 65 security events worth attending through December 2027, among them 27 Luma listings such as founder dinners, CISO meetups and demo days, each with its date read from the organiser's page. The next ones, with their registration deadlines, are on the Pulse page.",
    "Headline figures changed. Disclosed M&A value is $158B across 90 deals (median $400M). Until now every target was counted, which gave $193B across 97 (median $450M). Six deals whose target is not a security company are flagged and kept out of every figure, and prices from press reports, maxima and earnouts are labeled.",
    "51 deals now link to a second page, most often the companies' own announcement. Every deal since June that cites SecurityWeek has one, among them CrowdStrike–Zscaler, Palo Alto Networks–Applied Compute and F5–Zenity.",
    "16 deals show a price-to-ARR or price-to-revenue multiple, only where one page states both the price and the target's own ARR or revenue.",

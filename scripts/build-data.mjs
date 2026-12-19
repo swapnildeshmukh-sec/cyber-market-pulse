@@ -109,7 +109,10 @@ const dataAsOf = clean(metaSrc.dataAsOf);
 const windowStart = clean(metaSrc.windowStart) || '2024-01-01';
 // The calendar covers one area; every page that counts events says which.
 const eventsArea = opt(metaSrc.events_area);
+// Events are often re-checked on another day than the deals; the pages then say which day.
+const eventsAsOf = opt(metaSrc.events_asof) || dataAsOf;
 if (!validDate(dataAsOf)) err('meta.json: "dataAsOf" must be a real YYYY-MM-DD date');
+if (!validDate(eventsAsOf)) err('meta.json: "events_asof" must be a real YYYY-MM-DD date');
 if (!validDate(windowStart)) err('meta.json: "windowStart" must be a real YYYY-MM-DD date');
 
 // ---------------------------------------------------------------- market map
@@ -624,6 +627,7 @@ const meta = {
   dataAsOf,
   windowStart,
   ...(eventsArea ? { eventsArea } : {}),
+  ...(eventsAsOf !== dataAsOf ? { eventsAsOf } : {}),
   counts: {
     deals: deals.length,
     vendors: vendors.length,

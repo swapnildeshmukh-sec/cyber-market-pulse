@@ -296,7 +296,7 @@ export function Pulse({ data }: { data: DataBundle }) {
       {nextEvents.length > 0 && (
         <Panel
           title="On the calendar"
-          sub={`The next conferences and investor events${meta.eventsArea ? ` around ${meta.eventsArea}` : ''} · dates checked ${asOf}`}
+          sub={`The next conferences and investor events${meta.eventsArea ? ` around ${meta.eventsArea}` : ''} · dates checked ${meta.eventsAsOf ? fmtDate(meta.eventsAsOf) : asOf}`}
           actions={
             <a className="text-link" href={href('/events')}>
               All events

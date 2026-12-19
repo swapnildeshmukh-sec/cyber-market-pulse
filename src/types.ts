@@ -131,6 +131,8 @@ export interface Meta {
   windowStart: string;
   /** The one area the events calendar covers, when it is limited to one. */
   eventsArea?: string;
+  /** When the events were last read on their pages, when that is later than `dataAsOf`. */
+  eventsAsOf?: string;
   counts: {
     deals: number;
     vendors: number;

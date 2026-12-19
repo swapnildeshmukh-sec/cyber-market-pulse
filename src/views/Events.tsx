@@ -166,7 +166,7 @@ export function Events({ data }: { data: DataBundle }) {
         <p>
           {upcomingCount} security events{area}, worth a founder's or investor's time, from conferences and investor summits
           to policy meetings and community meetups — with the date, the place and what it costs read from each organiser's
-          page as of {fmtDate(meta.dataAsOf)}. Past events are hidden.
+          page as of {fmtDate(meta.eventsAsOf ?? meta.dataAsOf)}. Past events are hidden.
         </p>
       </PageHeader>
 

@@ -128,7 +128,8 @@ export function About({ data }: { data: DataBundle }) {
             comparisons are indicative only.
           </li>
           <li>
-            Event dates, places, prices and deadlines are as each organiser's pages stated them on the as-of date: the event
+            Event dates, places, prices and deadlines are as each organiser's pages stated them on{' '}
+            {fmtDate(meta.eventsAsOf ?? meta.dataAsOf)}: the event
             page, its registration page, or the organiser's announcements page where no event page exists yet. An edition that
             has not opened registration may still show the previous edition's prices. Conferences move and community
             listings close early, so check the page before you book. What counts as upcoming is judged against the day you

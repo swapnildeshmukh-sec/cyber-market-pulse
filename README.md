@@ -163,7 +163,9 @@ the About page, and each becomes one item of the RSS feed `digest.xml`.
 
 Security conferences, investor and start-up events, vendor events, policy meetings and meetups worth attending; general
 technology and fintech conferences are left out. The calendar covers one area, named by `events_area` in
-`meta.json`: every page that counts events says which area it is, so change the data and that setting together. The page hides anything that has already ended and
+`meta.json`: every page that counts events says which area it is, so change the data and that setting together.
+Set `events_asof` in the same file when the events are re-checked on a later day than `dataAsOf`; the pages then
+show that date for events. The page hides anything that has already ended and
 judges "upcoming" against the day the site is opened, so remove past events when you refresh the data.
 The build warns about an event that ended before `dataAsOf`, a deadline that has passed, the same page
 used for two events starting the same day, or a country that is not in its region list.
