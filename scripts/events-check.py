@@ -239,13 +239,19 @@ def same_city(listed, page_city):
     return not listed or not page_city or listed.lower()[:8] == page_city.lower()[:8]
 
 
+def passed_deadline(row, today):
+    """The note for a deadline behind us. It is also given when the page could not be read."""
+    if row.get('deadline') and row['deadline'] < today:
+        return [f"deadline {row['deadline']} has passed; look for the price now and the next deadline on the page"]
+    return []
+
+
 def compare(row, page, evidence, today):
     """The row against what its page says now: a status and the reasons for it."""
     issues = []
     if (row.get('end_date') or row['start_date']) < today:
         return 'ENDED', ['ended ' + (row.get('end_date') or row['start_date'])]
-    if row.get('deadline') and row['deadline'] < today:
-        issues.append(f"deadline {row['deadline']} has passed; drop it")
+    issues += passed_deadline(row, today)
     if page.get('start'):
         if not same_days(row['start_date'], row.get('end_date'), page['start'], page.get('end')):
             issues.append(f"listed {row['start_date']}" + (f" to {row['end_date']}" if row.get('end_date') else '')
@@ -275,7 +281,8 @@ def check(row, today):
     out = {'name': row['name'], 'url': row['url'], 'start_date': row['start_date'], 'end_date': row.get('end_date'),
            'platform': platform, 'http': code, 'final_url': final}
     if code != '200' or len(raw) < 500:
-        out.update(status='UNREADABLE', issues=[f'HTTP {code}' + ('; read it in a browser' if code != '000' else '; the page did not answer')])
+        out.update(status='UNREADABLE', issues=[f'HTTP {code}' + ('; read it in a browser' if code != '000' else '; the page did not answer')]
+                   + passed_deadline(row, today))
         return out
     text = re.sub(r'\s+', ' ', html.unescape(re.sub(r'(?s)<[^>]+>', ' ',
                 re.sub(r'(?is)<(script|style|noscript)[^>]*>.*?</1>', ' ', raw))))
