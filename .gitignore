@@ -5,3 +5,5 @@ dist
 # .env holds only the public site address and is committed; local overrides stay ignored.
 .env.*
 !.env
+
+__pycache__/

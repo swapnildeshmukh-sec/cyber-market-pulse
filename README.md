@@ -219,6 +219,21 @@ INCLUDE_LIBRARY=0 npm run build
    - a URL is missing or malformed.
 5. `npm run build`, then deploy `dist/`.
 
+### The events calendar
+
+`scripts/events-check.py` re-reads every row of `data-src/events.json` on its own page and reports
+`OK`, `CHANGED`, `ENDED`, `WARN` or `UNREADABLE` for each one. `--candidates <file>` does the same
+for proposed rows before they are added, `--json <file>` writes the report, and `--today <date>`
+judges "ended" against another day. It needs only `curl`. Luma pages are read at `luma.com`,
+because some resolvers refuse the short `lu.ma` domain, and a page that blocks scripts is reported
+as `UNREADABLE` so that it is read in a browser rather than assumed unchanged.
+
+A scheduled run does this every day: re-read the listed events, remove what has ended, look for new
+events in the calendar's area, verify each candidate with the script, and publish when anything
+changed. When nothing changed, it leaves the repository alone. It changes only `events.json`,
+`events_asof` in `meta.json` and the changelog; deals, reports, voices and code are never touched
+by it.
+
 ## Deployment
 
 The app uses hash routing (`/#/deals?…`), so it needs no rewrite rules: any static host works.
