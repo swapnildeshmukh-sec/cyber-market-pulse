@@ -120,6 +120,7 @@ export function Events({ data }: { data: DataBundle }) {
   const next90 = shown.filter((e) => within(e, 90)).length;
   const free = shown.filter((e) => e.cost === 'free').length;
   const onLuma = shown.filter((e) => e.platform === 'luma').length;
+  const area = meta.eventsArea ? ` in and around ${meta.eventsArea}` : '';
   const filtering = kinds.length > 0 || !!format || !!cost || !!region || !!when || withPast || !!q;
 
   const exportCsv = (): void =>
@@ -163,8 +164,8 @@ export function Events({ data }: { data: DataBundle }) {
     <div className="page">
       <PageHeader eyebrow="Events" title="Where to be, and when to register.">
         <p>
-          {upcomingCount} security events worth a founder's or investor's time, from conferences and investor summits to
-          policy meetings and community meetups — with the date, the place and what it costs read from each organiser's
+          {upcomingCount} security events{area}, worth a founder's or investor's time, from conferences and investor summits
+          to policy meetings and community meetups — with the date, the place and what it costs read from each organiser's
           page as of {fmtDate(meta.dataAsOf)}. Past events are hidden.
         </p>
       </PageHeader>
@@ -202,16 +203,20 @@ export function Events({ data }: { data: DataBundle }) {
           </Chip>
         </div>
         <div className="filter-row">
-          <span className="filter-label">Where</span>
-          <Chip active={!region} onClick={() => set({ region: null })}>
-            Anywhere
-          </Chip>
-          {regions.map((id) => (
-            <Chip key={id} active={region === id} onClick={() => set({ region: region === id ? null : id })}>
-              {EVENT_REGION_LABEL[id]}
-            </Chip>
-          ))}
-          <span className="filter-spacer" />
+          {regions.length > 1 && (
+            <>
+              <span className="filter-label">Where</span>
+              <Chip active={!region} onClick={() => set({ region: null })}>
+                Anywhere
+              </Chip>
+              {regions.map((id) => (
+                <Chip key={id} active={region === id} onClick={() => set({ region: region === id ? null : id })}>
+                  {EVENT_REGION_LABEL[id]}
+                </Chip>
+              ))}
+              <span className="filter-spacer" />
+            </>
+          )}
           <label className="select">
             <span>Format</span>
             <select value={format ?? ''} onChange={(e) => set({ format: e.target.value || null })}>

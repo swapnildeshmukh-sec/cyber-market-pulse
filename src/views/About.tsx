@@ -60,8 +60,8 @@ export function About({ data }: { data: DataBundle }) {
             <dt>Events</dt>
             <dd>
               {meta.counts.events} security conferences, investor and vendor events, policy meetings and community meetups
-              worth a security founder's or investor's time, each with its date, place and ticket terms as the organiser's
-              page states them. Past events are hidden.
+              {meta.eventsArea ? ` in and around ${meta.eventsArea}` : ''}, each with its date, place and ticket terms as
+              the organiser's page states them. Past events are hidden.
             </dd>
           </div>
         </dl>

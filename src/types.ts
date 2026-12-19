@@ -129,6 +129,8 @@ export interface Meta {
   generatedAt: string;
   dataAsOf: string;
   windowStart: string;
+  /** The one area the events calendar covers, when it is limited to one. */
+  eventsArea?: string;
   counts: {
     deals: number;
     vendors: number;

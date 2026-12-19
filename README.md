@@ -16,7 +16,7 @@ to audit: every number on screen can be traced back to a row in `data-src/`.
 | **Deals** | What exactly was done? A sortable, filterable table of acquisitions, buyouts, mergers, rounds and IPOs, with buyer and quarter filters, how each price is known, a price-to-ARR or price-to-revenue multiple where a page states both, a second source where one was found, and CSV export. |
 | **Reports** | What is being published? Investor reports, analyst research, grant and funding calls, articles, podcasts and newsletters, each with key statistics, a one-line reason to read it, and ten investor themes. The Gartner catalog is listed only when asked for. |
 | **Voices** | Who should I follow? Venture investors, angels, analysts, operators and journalists who write on the business of security, with their outlets, when they last published, and their latest pieces. |
-| **Events** | Where should I be? Conferences, investor and start-up events, vendor events and community meetups (Luma listings included) worth attending, month by month, with the place, what it costs, any deadline, and filters for type, timing, region, format and cost. |
+| **Events** | Where should I be? Conferences, investor and start-up events, vendor events and community meetups (Luma listings included) in and around one area, currently San Francisco and the Bay Area, worth attending, month by month, with the place, what it costs, any deadline, and filters for type, timing, region, format and cost. |
 | **About** | How the numbers are computed, how far to trust them, and what each edition added. |
 
 `Ctrl/⌘ K` opens a search palette across everything. `digest.xml` is an RSS feed with one item
@@ -56,7 +56,7 @@ data-src/            Hand-editable source data (the only place you edit data)
   reports.json         Reports, articles, grants, podcasts, newsletters
   library.json         Generated: catalog of the local Gartner library (titles only)
   voices.json          People who publish on the market
-  events.json          Conferences, summits and meetups worth attending
+  events.json          Conferences, summits and meetups worth attending in the calendar's area
   changelog.json       One entry per edition
 scripts/
   build-data.mjs       Validator + converter: data-src/ -> public/data/, plus digest.xml
@@ -162,7 +162,8 @@ the About page, and each becomes one item of the RSS feed `digest.xml`.
 ### `events.json`
 
 Security conferences, investor and start-up events, vendor events, policy meetings and meetups worth attending; general
-technology and fintech conferences are left out. The page hides anything that has already ended and
+technology and fintech conferences are left out. The calendar covers one area, named by `events_area` in
+`meta.json`: every page that counts events says which area it is, so change the data and that setting together. The page hides anything that has already ended and
 judges "upcoming" against the day the site is opened, so remove past events when you refresh the data.
 The build warns about an event that ended before `dataAsOf`, a deadline that has passed, the same page
 used for two events starting the same day, or a country that is not in its region list.
@@ -202,7 +203,7 @@ INCLUDE_LIBRARY=0 npm run build
 
 1. Add or edit rows in `data-src/`. Add a source URL for every new row. For a new deal, look for
    the buyer's own announcement as well: it goes in `corroboration`. For `events.json`, take the
-   dates from the organiser's own page and delete events that have ended.
+   dates from the organiser's own page, keep the calendar to the area named in `meta.json`, and delete events that have ended.
 2. Update `dataAsOf` in `data-src/meta.json`.
 3. Add an entry to `data-src/changelog.json` for the edition. Put any figure that changed in
    `highlights`, with what it was before.

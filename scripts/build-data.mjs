@@ -107,6 +107,8 @@ const uniq = (base, used) => {
 const metaSrc = readJson('meta.json') ?? {};
 const dataAsOf = clean(metaSrc.dataAsOf);
 const windowStart = clean(metaSrc.windowStart) || '2024-01-01';
+// The calendar covers one area; every page that counts events says which.
+const eventsArea = opt(metaSrc.events_area);
 if (!validDate(dataAsOf)) err('meta.json: "dataAsOf" must be a real YYYY-MM-DD date');
 if (!validDate(windowStart)) err('meta.json: "windowStart" must be a real YYYY-MM-DD date');
 
@@ -621,6 +623,7 @@ const meta = {
   generatedAt: new Date().toISOString(),
   dataAsOf,
   windowStart,
+  ...(eventsArea ? { eventsArea } : {}),
   counts: {
     deals: deals.length,
     vendors: vendors.length,
