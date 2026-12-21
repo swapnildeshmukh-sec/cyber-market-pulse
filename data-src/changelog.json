@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "Daily refresh",
+    "summary": "Arctic Wolf's agreement to acquire RAD Security, five reports for investors including CTech Data's 2026 counts for Israeli tech, and a later RSA Conference pricing deadline.",
+    "added": {
+      "deals": 1,
+      "reports": 5,
+      "voices": 0,
+      "vendors": 1,
+      "events": 0
+    },
+    "highlights": [
+      "Deals: 1 added, from 130 to 131. Arctic Wolf agreed to acquire RAD Security, the maker of AgentKeeper, for an undisclosed price; closing is subject to conditions and regulatory approvals.",
+      "Reports: 5 added, from 155 to 160. CTech Data counts over $17 billion raised by Israeli tech companies in 2026 across more than 250 rounds, led by cybersecurity, and 104 announced acquisitions and mergers worth at least $35.6 billion. Gartner's 2029 security spending forecast is $15.7 billion higher than a year ago.",
+      "Events: 2 removed, from 34 to 32, both ended: the Tejas Holiday Party and the 19 December Breaking Models session. No event was added.",
+      "RSA Conference: the early-bird deadline has passed. A Core Pass costs $1,995 until 5 March 2027 and $2,495 after that.",
+      "Voices: 2 new pieces, by Louis Columbus and Zack Whittaker.",
+      "Open deals: none closed, terminated or signed between 19 and 21 December. Accenture's tender offer for Global Security Experts is complete, but Accenture says the closing is still ahead.",
+      "Not checked: one headline on the OpenText sale to Securonix could not be opened, because the news search refused the request."
+    ]
+  },
+  {
     "date": "2026-12-18",
     "title": "Deals, reports and Bay Area events edition",
     "summary": "Deals, reports and voices were refreshed to 18 December, and the Events calendar now covers only San Francisco and the Bay Area.",

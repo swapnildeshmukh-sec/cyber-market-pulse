@@ -2064,5 +2064,21 @@
   "source_name": "TechCrunch",
   "source_url": "https://techcrunch.com/2026/02/10/vega-raises-120m-series-b-to-rethink-how-enterprises-detect-cyber-threats/",
   "confidence": "high"
+ },
+ {
+  "date": "2026-12-21",
+  "acquirer": "Arctic Wolf",
+  "target": "RAD Security",
+  "type": "strategic",
+  "segment": "ai_security",
+  "status": "announced",
+  "headline": "Arctic Wolf agrees to acquire AI usage-control startup RAD Security (AgentKeeper) for its Aurora platform; terms undisclosed",
+  "source_name": "Arctic Wolf announcement (GlobeNewswire)",
+  "source_url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai",
+  "confidence": "high",
+  "corroboration": {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/news/arctic-wolf-rad-security-acquisition-agentkeeper-ai-agents"
+  }
  }
 ]

@@ -2566,6 +2566,15 @@
    "owner": null,
    "owner_year": null,
    "source_url": "https://www.calcalistech.com/ctechnews/article/4nq9tjogn"
+  },
+  {
+   "name": "RAD Security",
+   "segment": "ai_security",
+   "hq": "United States",
+   "status": "pending",
+   "owner": "Arctic Wolf",
+   "owner_year": null,
+   "source_url": "https://thenextweb.com/news/arctic-wolf-rad-security-acquisition-agentkeeper-ai-agents"
   }
  ]
 }

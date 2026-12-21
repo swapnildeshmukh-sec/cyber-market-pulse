@@ -2492,5 +2492,188 @@
     "value": "€10 million or 2% of worldwide turnover"
    }
   ]
+ },
+ {
+  "title": "Gartner added $15.7B to 2029 security spending, $14.5B in one segment",
+  "publisher": "Louis Columbus / Software Strategies Blog",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-12-21",
+  "url": "https://softwarestrategiesblog.com/2026/12/21/gartner-2029-security-forecast-15-7b-other-security-software/",
+  "summary": "Gartner's forecast for 2029 information security spending rose from $323.5 billion in its December 2025 edition to $339.2 billion in September 2026, up 4.8%. Almost all of the increase sits in one category, other security software, while firewall equipment added $3.5 billion and the other 39 categories fell.",
+  "why": "How much of the growth in Gartner's security forecast is one category: other security software accounts for 92% of the net increase.",
+  "themes": [
+   "market-sizing"
+  ],
+  "tags": [
+   "gartner",
+   "security spending",
+   "forecast"
+  ],
+  "key_stats": [
+   {
+    "label": "2029 spending, December 2025 edition",
+    "value": "$323.5 billion"
+   },
+   {
+    "label": "2029 spending, September 2026 edition",
+    "value": "$339.2 billion, up 4.8%"
+   },
+   {
+    "label": "Other security software in 2029",
+    "value": "From $16.68 billion to $31.13 billion"
+   },
+   {
+    "label": "The rest",
+    "value": "Firewall equipment +$3.5 billion; the other 39 categories −$2.3 billion net"
+   }
+  ]
+ },
+ {
+  "title": "Israeli tech startups secured over $17 billion in 2026 as mega-rounds reshaped funding market",
+  "publisher": "CTech (Calcalist)",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-21",
+  "url": "https://www.calcalistech.com/ctechnews/article/bjryrlubxx",
+  "summary": "CTech Data's 2026 funding tracker counts more than $17 billion in disclosed funding and financing for Israeli technology companies, led by cybersecurity, AI infrastructure and defense technology, up from $15.6 billion in 2025. Capital concentrated in fewer companies, with Cyera alone raising $2.4 billion across four rounds.",
+  "why": "The year's count for Israeli tech funding, with cybersecurity at the front and capital concentrating into fewer companies.",
+  "themes": [
+   "israel-ecosystem",
+   "venture-funding"
+  ],
+  "tags": [
+   "israel",
+   "venture funding",
+   "2026 review"
+  ],
+  "key_stats": [
+   {
+    "label": "Disclosed funding in 2026",
+    "value": "Over $17 billion"
+   },
+   {
+    "label": "Raised in 2025",
+    "value": "$15.6 billion"
+   },
+   {
+    "label": "Rounds of at least $5 million in the tracker",
+    "value": "Over 250"
+   },
+   {
+    "label": "Raised by Cyera in 2026",
+    "value": "$2.4 billion across four financing events"
+   }
+  ]
+ },
+ {
+  "title": "Israeli tech M&A crossed $35 billion in 2026. These were the biggest deals",
+  "publisher": "CTech (Calcalist)",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-21",
+  "url": "https://www.calcalistech.com/ctechnews/article/hkh11cuibql",
+  "summary": "Israeli-founded companies were involved in 104 announced acquisitions and mergers in 2026, with disclosed or reported prices of at least $35.6 billion, by CTech Data's count as of 21 December. The largest were Amazon's roughly $7.5 billion deal involving Decart, Proofpoint's $6.3 billion purchase of Varonis and Nuvei's $2.75 billion purchase of Payoneer.",
+  "why": "The year's count of Israeli tech M&A, with the largest deals named.",
+  "themes": [
+   "ma-consolidation",
+   "israel-ecosystem"
+  ],
+  "tags": [
+   "israel",
+   "m&a",
+   "2026 review"
+  ],
+  "key_stats": [
+   {
+    "label": "Announced acquisitions and mergers in 2026",
+    "value": "104"
+   },
+   {
+    "label": "Disclosed or reported value",
+    "value": "At least $35.6 billion"
+   },
+   {
+    "label": "Largest",
+    "value": "Amazon's agreement involving Decart, about $7.5 billion"
+   },
+   {
+    "label": "Closed in 2026 but announced in 2025, so excluded",
+    "value": "Google–Wiz, Palo Alto Networks–CyberArk and ServiceNow–Armis"
+   }
+  ]
+ },
+ {
+  "title": "Elad Gil's 2027 AI forecast: More powerful agents, bigger cyber risks and a widening divide",
+  "publisher": "CTech (Calcalist)",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-19",
+  "url": "https://www.calcalistech.com/ctechnews/article/sj4zlhewml",
+  "summary": "CTech reports investor Elad Gil's forecast for 2027: more powerful agents, bigger cyber risks and a widening divide. He expects 99% of people to use AI assistants without changing how they work, about 1% to adopt AI-native tools and become far more productive, and a tiny group at the leading AI labs to work with the most advanced models.",
+  "why": "A leading AI investor's view of 2027: who pulls ahead as agents get more capable, and the cyber risks that come with it.",
+  "themes": [
+   "ai-security",
+   "venture-funding"
+  ],
+  "tags": [
+   "elad gil",
+   "predictions",
+   "ai agents"
+  ],
+  "key_stats": [
+   {
+    "label": "Using AI assistants without changing how they work",
+    "value": "99% of people"
+   },
+   {
+    "label": "Adopting AI-native tools aggressively",
+    "value": "About 1%"
+   },
+   {
+    "label": "At the two to four leading AI labs",
+    "value": "0.0001%"
+   },
+   {
+    "label": "Agents working in parallel on one OpenAI problem",
+    "value": "About 10,000"
+   }
+  ]
+ },
+ {
+  "title": "Ireland Publishes Its National Cyber Security Bill 2026",
+  "publisher": "Arthur Cox (Legal 500)",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-12-19",
+  "url": "https://www.legal500.com/intelligence/ireland/technology/ireland-publishes-its-national-cyber-security-bill-2026",
+  "summary": "Law firm Arthur Cox explains Ireland's National Cyber Security Bill 2026, published on 11 December, which will transpose the EU's NIS2 directive into Irish law. It brings compliance obligations for essential and important entities, proactive oversight of essential entities by sectoral authorities, and fines on indictment.",
+  "why": "Another EU member state's route to NIS2 compliance, with the obligations and fines Irish entities face.",
+  "themes": [
+   "regulation"
+  ],
+  "tags": [
+   "ireland",
+   "nis2",
+   "regulation"
+  ],
+  "key_stats": [
+   {
+    "label": "Bill published",
+    "value": "11 December 2026"
+   },
+   {
+    "label": "Transposes",
+    "value": "Directive (EU) 2022/2555 (NIS2)"
+   },
+   {
+    "label": "Maximum fine on indictment, an individual",
+    "value": "€50,000"
+   },
+   {
+    "label": "Maximum fine on indictment, an organisation",
+    "value": "€500,000"
+   }
+  ]
  }
 ]
