@@ -2675,5 +2675,153 @@
     "value": "€500,000"
    }
   ]
+ },
+ {
+  "title": "Chainalysis: crypto theft hit a record $10B in 2026, with North Korea linked to nearly $8B",
+  "publisher": "Chainalysis",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-12-17",
+  "url": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/",
+  "summary": "Chainalysis counts over $10 billion stolen from crypto services and personal wallets from January to early December 2026, more than twice the $4.34 billion lost in 2025. The Binance hack made up about 65%, and suspected North Korean actors are linked to nearly $8 billion across 41 attacks. It ties a rise in code-related exploits to open-weight AI models.",
+  "why": "The year's record for crypto theft, with one hack and one state actor behind most of it, and AI named as a force multiplier.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "chainalysis",
+   "crypto crime",
+   "north korea"
+  ],
+  "key_stats": [
+   {
+    "label": "Stolen, January to early December 2026",
+    "value": "Over $10 billion"
+   },
+   {
+    "label": "Stolen in all of 2025",
+    "value": "$4.34 billion"
+   },
+   {
+    "label": "Binance hack of 29 October",
+    "value": "$6.4 billion, about 65% of the year"
+   },
+   {
+    "label": "Suspected North Korean actors",
+    "value": "Nearly $8 billion across 41 attacks"
+   }
+  ]
+ },
+ {
+  "title": "Forcepoint X-Labs: post-quantum cryptography needs an AI stress test, not only a quantum one",
+  "publisher": "Forcepoint X-Labs (SiliconANGLE)",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-12-22",
+  "url": "https://siliconangle.com/2026/12/22/post-quantum-cryptography-needs-an-ai-stress-test-forcepoint-x-labs-report-argues/",
+  "summary": "A Forcepoint X-Labs report argues that migrating to post-quantum cryptography does not settle security, because AI can help researchers find weaknesses in the mathematics or in an implementation faster. It proposes a test framework built from an AI reasoning agent, a controlled cryptographic environment and a validation engine.",
+  "why": "Why a post-quantum migration is not the end of the cryptography risk, from a vendor research team.",
+  "themes": [
+   "ai-security",
+   "threat-landscape"
+  ],
+  "tags": [
+   "forcepoint",
+   "post-quantum",
+   "cryptography"
+  ],
+  "key_stats": [
+   {
+    "label": "Parts of the proposed PQC-AI Lab",
+    "value": "3: a reasoning agent, a controlled environment, a validation engine"
+   },
+   {
+    "label": "Areas the framework would test",
+    "value": "4"
+   },
+   {
+    "label": "Approaches it would compare",
+    "value": "3: rules, a large language model, agents with tools"
+   },
+   {
+    "label": "Anthropic's attack on the HAWK scheme disclosed",
+    "value": "July 2026"
+   }
+  ]
+ },
+ {
+  "title": "Cyera, Island and Upwind: three security companies among Israel's ten biggest tech financings of 2026",
+  "publisher": "CTech (Calcalist)",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-22",
+  "url": "https://www.calcalistech.com/ctechnews/article/h1fj1xuwme",
+  "summary": "CTech ranks the year's largest financings by Israeli-founded technology companies by the size of a single transaction. Cyera tops the list with a $1 billion Series H at a $20 billion valuation; Island raised $400 million at $6.4 billion and Upwind $400 million at $3.8 billion. Several of the rounds included secondary sales that let employees sell shares.",
+  "why": "Where the year's largest Israeli rounds went, and which security companies drew them.",
+  "themes": [
+   "israel-ecosystem",
+   "venture-funding"
+  ],
+  "tags": [
+   "israel",
+   "venture funding",
+   "2026 review"
+  ],
+  "key_stats": [
+   {
+    "label": "Cyera Series H, December",
+    "value": "$1 billion at a $20 billion valuation"
+   },
+   {
+    "label": "Cyera's financing in 2026",
+    "value": "About $2.4 billion"
+   },
+   {
+    "label": "Island Series F, September",
+    "value": "$400 million at a $6.4 billion valuation"
+   },
+   {
+    "label": "Upwind Series C, October",
+    "value": "$400 million at a $3.8 billion valuation"
+   }
+  ]
+ },
+ {
+  "title": "Jones Walker survey finds construction firms adopting AI faster than they govern it",
+  "publisher": "Jones Walker LLP (Legal 500)",
+  "publisher_type": "analyst",
+  "kind": "report",
+  "date": "2026-12-22",
+  "url": "https://www.legal500.com/intelligence/united-states/technology/jones-walker-llp-2026-construction-ai-and-cybersecurity-survey",
+  "summary": "Jones Walker's 2026 Construction AI & Cybersecurity Survey, based on responses from 125 construction executives and managers, finds a gap between how fast the industry is adopting AI and the policies, contracts and controls that govern it. Concern about protecting proprietary data is near universal, and shadow AI is already on jobsites.",
+  "why": "A sector survey on shadow AI and the governance gap between adopting AI and controlling it.",
+  "themes": [
+   "ai-security",
+   "operating-playbook"
+  ],
+  "tags": [
+   "survey",
+   "shadow ai",
+   "governance"
+  ],
+  "key_stats": [
+   {
+    "label": "Respondents",
+    "value": "125 construction executives and managers"
+   },
+   {
+    "label": "Series",
+    "value": "Fifth survey in a biannual series, the first with AI at its centre"
+   },
+   {
+    "label": "Shadow AI",
+    "value": "Already on jobsites, without policies governing it"
+   },
+   {
+    "label": "Key findings",
+    "value": "7"
+   }
+  ]
  }
 ]

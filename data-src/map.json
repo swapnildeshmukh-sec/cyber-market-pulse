@@ -2575,6 +2575,24 @@
    "owner": "Arctic Wolf",
    "owner_year": null,
    "source_url": "https://thenextweb.com/news/arctic-wolf-rad-security-acquisition-agentkeeper-ai-agents"
+  },
+  {
+   "name": "Secomea",
+   "segment": "ot_iot",
+   "hq": "Denmark",
+   "status": "pending",
+   "owner": "Eurazeo",
+   "owner_year": null,
+   "source_url": "https://delano.lu/article/eurazeo-bets-on-industrial-cybersecurity"
+  },
+  {
+   "name": "Island",
+   "segment": "network_sase",
+   "hq": "United States",
+   "status": "private",
+   "owner": null,
+   "owner_year": null,
+   "source_url": "https://www.island.io/press/island-announces-400-million-series-f-bringing-valuation-to-6-4-billion"
   }
  ]
 }

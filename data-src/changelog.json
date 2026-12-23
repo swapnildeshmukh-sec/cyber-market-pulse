@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "Daily refresh",
+    "summary": "Eurazeo's agreement to take a majority stake in Secomea, two security rounds from the autumn that had been missing, and four reports led by Chainalysis's count of a record $10 billion of crypto theft.",
+    "added": {
+      "deals": 3,
+      "reports": 4,
+      "voices": 0,
+      "vendors": 2,
+      "events": 0
+    },
+    "highlights": [
+      "Deals: 3 added, from 131 to 134. Eurazeo PME V agreed on 22 December to buy a majority stake in Secomea, a Danish maker of secure remote access for industrial equipment, for an undisclosed price. Two earlier rounds that had been missing were added: Upwind's $400 million Series C of 28 October and Island's $400 million Series F of 24 September.",
+      "Open deals: none changed status. Varonis holders approved the Proofpoint merger on 22 December, with closing still subject to the remaining conditions, and Accenture's tender offer for Global Security Experts was completed on 15 December, with closing still expected early in its fiscal third quarter.",
+      "Reports: 4 added, from 160 to 164. Chainalysis counts over $10 billion stolen in crypto in 2026, with the Binance hack at about 65% and suspected North Korean actors linked to nearly $8 billion. Forcepoint's X-Labs argues that post-quantum cryptography needs testing against AI. CTech ranks the year's biggest Israeli financings, and Jones Walker surveys 125 construction executives on AI governance.",
+      "Events: no change. The 31 readable listings still match, RSA Conference was read in the browser (5 to 8 April 2027, discount pricing to 5 March 2027), and the calendars behind the listed events show nothing new that qualifies.",
+      "Voices: no new pieces by the 48 listed voices since 21 December.",
+      "Vendors: Secomea and Island added to the market map, from 272 to 274."
+    ]
+  },
+  {
     "date": "2026-12-21",
     "title": "Daily refresh",
     "summary": "Arctic Wolf's agreement to acquire RAD Security, five reports for investors including CTech Data's 2026 counts for Israeli tech, and a later RSA Conference pricing deadline.",
