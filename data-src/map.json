@@ -2562,10 +2562,10 @@
    "name": "Terra Security",
    "segment": "services",
    "hq": "Israel",
-   "status": "private",
-   "owner": null,
+   "status": "pending",
+   "owner": "Palo Alto Networks",
    "owner_year": null,
-   "source_url": "https://www.calcalistech.com/ctechnews/article/4nq9tjogn"
+   "source_url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
   },
   {
    "name": "RAD Security",
@@ -2593,6 +2593,14 @@
    "owner": null,
    "owner_year": null,
    "source_url": "https://www.island.io/press/island-announces-400-million-series-f-bringing-valuation-to-6-4-billion"
+  },
+  {
+   "name": "Shinobi Security",
+   "segment": "ai_security",
+   "status": "pending",
+   "owner": "Fortra",
+   "owner_year": null,
+   "source_url": "https://www.fortra.com/about/newsroom/fortra-announces-acquisition-of-shinobi-security"
   }
  ]
 }

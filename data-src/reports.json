@@ -2823,5 +2823,224 @@
     "value": "7"
    }
   ]
+ },
+ {
+  "title": "Bank of America survey: 82.9% of security decision-makers expect higher security software budgets in 2027",
+  "publisher": "Bank of America (TokenPost)",
+  "publisher_type": "analyst",
+  "kind": "report",
+  "date": "2026-12-22",
+  "url": "https://www.tokenpost.com/news/business/80958",
+  "summary": "Bank of America's November survey of 152 security decision-makers found that 82.9% expect their security software budgets to rise in 2027. Protecting internal AI systems and defending against AI-driven attacks account for about 29% of the planned increase, and the bank estimated that spending to protect AI could reach $52.9 billion by 2030.",
+  "why": "A bank's survey of 152 security buyers points to AI protection as the main new line in 2027 security software budgets.",
+  "themes": [
+   "ciso-budgets",
+   "ai-security",
+   "market-sizing"
+  ],
+  "tags": [
+   "bank of america",
+   "survey",
+   "security budgets",
+   "ai security"
+  ],
+  "key_stats": [
+   {
+    "label": "Security decision-makers surveyed in November",
+    "value": "152"
+   },
+   {
+    "label": "Expect higher security software budgets in 2027",
+    "value": "82.9%"
+   },
+   {
+    "label": "Share of the planned increase going to AI protection and AI-driven attacks",
+    "value": "About 29%"
+   },
+   {
+    "label": "Possible spending to protect AI in 2030",
+    "value": "$52.9 billion"
+   }
+  ]
+ },
+ {
+  "title": "Deutsche Bank survey: cyberattacks are the top market risk for 2027, cited by 55% of respondents",
+  "publisher": "Claims Journal",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-23",
+  "url": "https://www.claimsjournal.com/news/national/2026/12/23/341893.htm",
+  "summary": "In Deutsche Bank's year-ahead survey, 55% of more than 400 respondents named digital security threats as a risk for 2027, up from 7% a year earlier. Strategist Jim Reid called a major cyberattack that undermines digital security the biggest risk to market stability next year, just ahead of a plunge in tech valuations.",
+  "why": "Investors now rank a major cyberattack as the top risk to markets in 2027, with bank cyber budgets rising in response.",
+  "themes": [
+   "threat-landscape"
+  ],
+  "tags": [
+   "deutsche bank",
+   "survey",
+   "market risk",
+   "financial services"
+  ],
+  "key_stats": [
+   {
+    "label": "Respondents naming digital security threats a risk for 2027",
+    "value": "55%"
+   },
+   {
+    "label": "The same question a year earlier",
+    "value": "7%"
+   },
+   {
+    "label": "People polled",
+    "value": "More than 400"
+   },
+   {
+    "label": "Planned cyber spending at one large European lender",
+    "value": "Almost €1 billion ($1.1 billion), about double"
+   }
+  ]
+ },
+ {
+  "title": "Poalim Tech and Dealigence: Israeli high-tech raised about $20 billion in 2026, led by mega-rounds",
+  "publisher": "Poalim Tech and Dealigence (Ynetnews)",
+  "publisher_type": "analyst",
+  "kind": "report",
+  "date": "2026-12-22",
+  "url": "https://www.ynetnews.com/business/article/hycxapdzmg",
+  "summary": "Israeli high-tech companies raised about $20 billion in 2026, close to 40% more than in 2025, in a year-end report by Poalim Tech and Dealigence. The growth came from mega-rounds: 52 rounds above $100 million raised about $13 billion, while investment excluding them fell by about a quarter. About 150 acquisitions were worth more than $100 billion.",
+  "why": "Where 2026's Israeli tech money went: mega-rounds and a few large exits, with cybersecurity among the sectors that drew the most.",
+  "themes": [
+   "israel-ecosystem",
+   "venture-funding",
+   "ma-consolidation"
+  ],
+  "tags": [
+   "israel",
+   "venture funding",
+   "exits",
+   "2026 review"
+  ],
+  "key_stats": [
+   {
+    "label": "Raised by Israeli high-tech in 2026",
+    "value": "About $20 billion, up nearly 40%"
+   },
+   {
+    "label": "Rounds above $100 million",
+    "value": "52, raising about $13 billion (22 and $4.6 billion in 2025)"
+   },
+   {
+    "label": "Acquisitions of Israeli tech companies",
+    "value": "About 150, worth more than $100 billion"
+   },
+   {
+    "label": "Share of exit value from deals of $1 billion or more",
+    "value": "88%, from 11 deals"
+   }
+  ]
+ },
+ {
+  "title": "Apricorn survey: 60% of U.S. organizations got back only some or none of their data after a restore",
+  "publisher": "Apricorn (Help Net Security)",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-12-23",
+  "url": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
+  "summary": "Apricorn, a maker of encrypted drives, questioned 400 IT security decision-makers in the U.S. and UK. Among the U.S. respondents, 41% recovered everything when they restored from backup, down from 73% in 2025, while 54% got only some of their data back. Manual backup rose to 48% from 30%, and only 34% regularly run automated tests of their backups.",
+  "why": "A vendor survey on how often restores fall short, a reminder that backup is a budget line that fails quietly.",
+  "themes": [
+   "operating-playbook",
+   "threat-landscape"
+  ],
+  "tags": [
+   "apricorn",
+   "survey",
+   "backup",
+   "data recovery"
+  ],
+  "key_stats": [
+   {
+    "label": "Surveyed",
+    "value": "400 IT security decision-makers in the U.S. and UK"
+   },
+   {
+    "label": "U.S. organizations that got back some or none of their data",
+    "value": "60% (21% a year earlier)"
+   },
+   {
+    "label": "U.S. respondents who recovered everything",
+    "value": "41%, down from 73% in 2025"
+   },
+   {
+    "label": "Regularly run automated tests of their backups",
+    "value": "34%"
+   }
+  ]
+ },
+ {
+  "title": "Kansas declares a state of emergency over an AI-driven cyberattack, the third state to do so",
+  "publisher": "Security Magazine",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-22",
+  "url": "https://www.securitymagazine.com/articles/102833-kansas-joins-missouri-maryland-in-state-of-emergency-over-cyberattacks",
+  "summary": "Governor Laura Kelly declared a state of emergency after an AI-driven cyberattack on the Kansas Department of Labor and issued an executive order to accept backdated unemployment claims. The order says Kansas was one of more than thirty states hit by AI-powered attacks on unemployment insurance systems. Maryland and Missouri declared emergencies earlier.",
+  "why": "A third state of emergency over AI-powered attacks on unemployment systems, a measure of the strain on public-sector security.",
+  "themes": [
+   "threat-landscape",
+   "public-sector"
+  ],
+  "tags": [
+   "state government",
+   "ai-driven attack",
+   "unemployment systems"
+  ],
+  "key_stats": [
+   {
+    "label": "States that have declared a state of emergency",
+    "value": "3: Maryland, Missouri and Kansas"
+   },
+   {
+    "label": "States affected, as the executive order asserts",
+    "value": "More than 30"
+   },
+   {
+    "label": "Executive order",
+    "value": "Waives the two-week window to file unemployment claims"
+   }
+  ]
+ },
+ {
+  "title": "Team8: why its cybersecurity companies meet the channel on day one",
+  "publisher": "Team8",
+  "publisher_type": "investor",
+  "kind": "article",
+  "date": "2026-12-23",
+  "url": "https://team8.vc/meeting-the-channel-on-day-one-success-by-design/",
+  "summary": "Team8's partner and chief revenue officer explains how the venture creator brings a channel partner into building a cybersecurity company before its first sale, through a partnership with GuidePoint Security that began in 2024. The argument is that adding the channel only once there are millions in revenue costs a startup time to market.",
+  "why": "A venture creator's case for bringing a reseller or integrator into go-to-market planning from the start.",
+  "themes": [
+   "operating-playbook"
+  ],
+  "tags": [
+   "team8",
+   "go-to-market",
+   "channel",
+   "guidepoint security"
+  ],
+  "key_stats": [
+   {
+    "label": "Partnership with GuidePoint Security",
+    "value": "Began in 2024"
+   },
+   {
+    "label": "Team8's enterprise community, the Village",
+    "value": "More than 1,000 enterprises"
+   },
+   {
+    "label": "Author",
+    "value": "Ori Yankelev, Partner & CRO, Team8"
+   }
+  ]
  }
 ]

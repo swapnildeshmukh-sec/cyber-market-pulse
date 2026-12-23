@@ -2009,19 +2009,23 @@
   "confidence": "high"
  },
  {
-  "date": "2026-11-22",
+  "date": "2026-12-23",
   "acquirer": "Palo Alto Networks",
   "target": "Terra Security",
-  "value_usd_m": 500,
-  "value_basis": "up-to",
-  "value_note": "Could exceed $500M, as reported by Calcalist for a deal that is not signed; counted in no total.",
+  "value_usd_m": 550,
+  "value_basis": "reported",
+  "value_note": "About $550M as reported by Calcalist; the companies did not disclose the price.",
   "type": "strategic",
   "segment": "services",
-  "status": "talks",
-  "headline": "Palo Alto Networks in talks to acquire Israeli AI penetration-testing startup Terra Security for a reported $500M+; not signed",
-  "source_name": "Calcalist",
-  "source_url": "https://www.calcalistech.com/ctechnews/article/4nq9tjogn",
-  "confidence": "medium"
+  "status": "announced",
+  "headline": "Palo Alto Networks to acquire Terra Security, whose AI agents test defenses by simulating attacks, for a reported ~$550M",
+  "source_name": "CTech (Calcalist)",
+  "source_url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+  "confidence": "medium",
+  "corroboration": {
+   "name": "Palo Alto Networks announcement (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
+  }
  },
  {
   "date": "2026-10-28",
@@ -2091,7 +2095,11 @@
   "headline": "Eurazeo agrees to buy a majority stake in Secomea, a Danish maker of secure remote access for industrial equipment; terms undisclosed",
   "source_name": "Delano (Paperjam)",
   "source_url": "https://delano.lu/article/eurazeo-bets-on-industrial-cybersecurity",
-  "confidence": "medium"
+  "confidence": "high",
+  "corroboration": {
+   "name": "Secomea announcement (PR Newswire via Kyodo News)",
+   "url": "https://english.kyodonews.net/articles/-/95365"
+  }
  },
  {
   "date": "2026-10-28",
@@ -2125,6 +2133,23 @@
   "corroboration": {
    "name": "The AI Insider",
    "url": "https://theaiinsider.tech/2026/09/28/island-announces-400m-series-f-bringing-valuation-to-6-4b/"
+  }
+ },
+ {
+  "date": "2026-12-22",
+  "acquirer": "Fortra",
+  "target": "Shinobi Security",
+  "value_usd_m": null,
+  "type": "strategic",
+  "segment": "ai_security",
+  "status": "announced",
+  "headline": "Fortra acquires Shinobi Security, an AI penetration-testing platform for applications, APIs and AI agents; price undisclosed",
+  "source_name": "Fortra announcement",
+  "source_url": "https://www.fortra.com/about/newsroom/fortra-announces-acquisition-of-shinobi-security",
+  "confidence": "high",
+  "corroboration": {
+   "name": "Unite.AI",
+   "url": "https://www.unite.ai/fortra-acquires-shinobi-security-to-expand-ai-penetration-testing/"
   }
  }
 ]
