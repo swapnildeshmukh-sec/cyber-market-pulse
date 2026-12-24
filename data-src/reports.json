@@ -3042,5 +3042,119 @@
     "value": "Ori Yankelev, Partner & CRO, Team8"
    }
   ]
+ },
+ {
+  "title": "FortiGuard Labs: 2027 predictions put hijacked AI agents, criminal AI services and faster exploitation first",
+  "publisher": "Fortinet (FortiGuard Labs)",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-11-19",
+  "url": "https://www.fortinet.com/resources/reports/cybersecurity-predictions",
+  "summary": "FortiGuard Labs' 2027 outlook centers on trusted access: a hijacked AI agent can expose records through its legitimate permissions, and a stolen AI account gives criminals paid computing. It expects criminal brokers to package AI tools for other operators and AI to speed up exploitation, and names three defensive priorities: control, contain and prioritize.",
+  "why": "A major vendor's 2027 threat forecast, built around hijacked AI agents, criminal AI services and faster exploitation.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "fortinet",
+   "fortiguard labs",
+   "predictions",
+   "ai agents"
+  ],
+  "key_stats": [
+   {
+    "label": "Predictions for 2027 in the report",
+    "value": "11"
+   },
+   {
+    "label": "Defensive priorities",
+    "value": "3: control agent access, contain misuse, prioritize exploitable exposures"
+   },
+   {
+    "label": "Presented by",
+    "value": "Derek Manky, Chief Security Strategist and Global Vice President of Threat Intelligence"
+   },
+   {
+    "label": "Also in the report",
+    "value": "A review of the 2026 predictions against observed threat activity"
+   }
+  ]
+ },
+ {
+  "title": "CrowdStrike: AI-assisted intrusions accelerated 91-fold from July to November 2026, driven by the ARTEX framework",
+  "publisher": "CrowdStrike",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-12-08",
+  "url": "https://www.crowdstrike.com/en-us/resources/white-papers/artex-agentic-cyberattacks/",
+  "summary": "CrowdStrike says its frontline teams observed AI-assisted intrusions accelerating 91-fold from July to November 2026, as adversaries weaponize ARTEX, an open-source multi-agent AI framework. Its white paper, drawing on incident-response findings and FBI reporting, sets out ten defensive steps, from reducing exposure to containing attacks at machine speed.",
+  "why": "The vendor behind the 91-fold figure sets out ten steps it says security leaders must take against agentic attacks.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "crowdstrike",
+   "artex",
+   "agentic attacks",
+   "white paper"
+  ],
+  "key_stats": [
+   {
+    "label": "Acceleration of AI-assisted intrusions, July to November 2026",
+    "value": "91-fold"
+   },
+   {
+    "label": "Weaponized by attackers",
+    "value": "ARTEX, an open-source multi-agent AI framework"
+   },
+   {
+    "label": "Defensive steps in the white paper",
+    "value": "10"
+   },
+   {
+    "label": "Evidence drawn on",
+    "value": "Frontline intelligence, incident-response findings and FBI reporting"
+   }
+  ]
+ },
+ {
+  "title": "Chinese AI hacking tool Artex fuels a surge in attacks on global banks, WSJ reports",
+  "publisher": "Investing.com (Yahoo Finance)",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-20",
+  "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-hacking-tool-fuels-113129085.html",
+  "summary": "An open-source AI hacking tool released in July by a researcher at Chinese security firm ThreatBook is fueling a surge in cyberattacks on banks and technology companies, The Wall Street Journal reported. CrowdStrike responded to 457 AI-assisted cyberattacks in November, up from five in July, nearly half of the intrusions it handled that month.",
+  "why": "The clearest numbers yet on the ARTEX-driven attack wave, with big banks and insurers among those hit.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "artex",
+   "ai-assisted attacks",
+   "banks",
+   "crowdstrike"
+  ],
+  "key_stats": [
+   {
+    "label": "AI-assisted cyberattacks CrowdStrike responded to in November",
+    "value": "457, up from five in July"
+   },
+   {
+    "label": "Share of CrowdStrike's intrusions that month",
+    "value": "Nearly half"
+   },
+   {
+    "label": "One China-based group's targets",
+    "value": "More than 290 organizations across 60 countries"
+   },
+   {
+    "label": "People whose personal information was stolen from South Korean banks",
+    "value": "68,000"
+   }
+  ]
  }
 ]

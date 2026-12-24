@@ -1814,18 +1814,18 @@
   }
  },
  {
-  "date": "2026-12-14",
-  "acquirer": "CrowdStrike",
+  "date": "2026-12-24",
+  "acquirer": "Tenable",
   "target": "Novee Security",
   "value_usd_m": 400,
   "value_basis": "up-to",
-  "value_note": "Estimated at $350–400M by Calcalist for a deal that is not signed; counted in no total.",
+  "value_note": "About $400M, as reported by Calcalist for talks that are not signed; counted in no total.",
   "type": "strategic",
   "segment": "services",
   "status": "talks",
-  "headline": "CrowdStrike near a deal to acquire Israeli AI penetration-testing startup Novee Security for a reported $350–400M; not signed",
-  "source_name": "Calcalist",
-  "source_url": "https://www.calcalistech.com/ctechnews/article/0kwxwczyr",
+  "headline": "Tenable in advanced talks to acquire Israeli AI security-testing startup Novee Security for ~$400M; CrowdStrike also interested; not signed",
+  "source_name": "CTech (Calcalist)",
+  "source_url": "https://www.calcalistech.com/ctechnews/article/fqbx41ubu",
   "confidence": "medium"
  },
  {

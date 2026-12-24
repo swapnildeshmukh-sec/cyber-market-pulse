@@ -7,6 +7,13 @@
     <description>One item per edition of Cyber Market Pulse: new deals, the most active buyers, new reports and voices.</description>
     <language>en-us</language>
     <item>
+      <title>Novee Security talks, ARTEX reports and Fortinet&apos;s 2027 predictions (2026-12-24)</title>
+      <link>https://swapnildeshmukh-sec.github.io/cyber-market-pulse/</link>
+      <guid isPermaLink="false">cyber-market-pulse-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+      <description>+3 reports&lt;br&gt;&lt;br&gt;Tenable is reported in advanced talks to acquire Novee Security, and three reports were added on AI-assisted attacks and FortiGuard Labs&apos; predictions for 2027.&lt;br&gt;&lt;br&gt;Most active buyers in the 90 days to Dec 24, 2026: Palo Alto Networks (5), Cognition (2), CrowdStrike (2).&lt;br&gt;&lt;br&gt;Recently published: Laurent Hausermann (Cyber Builders), Dec 23, 2026; Louis Columbus (Software Strategies Blog), Dec 21, 2026; Zack Whittaker (TechCrunch), Dec 21, 2026; Chris Hughes (Resilient Cyber), Dec 18, 2026; Meir Orbach (CTech (Calcalist)), Dec 18, 2026.&lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;Deals: none added or removed; 1 changed, still 135 in all. Tenable is in advanced talks to acquire Novee Security for about $400 million, with CrowdStrike also interested, as CTech reported on 24 December. The row stays a reported talk, unsigned and counted in no total, so the 105 signed acquisitions are unchanged.&lt;/li&gt;&lt;li&gt;Reports: 3 added, from 170 to 173. CrowdStrike&apos;s white paper reports AI-assisted intrusions accelerating 91-fold from July to November 2026, driven by the ARTEX framework. Investing.com counts 457 AI-assisted attacks that CrowdStrike handled in November against five in July. FortiGuard Labs sets out 11 predictions for 2027, led by hijacked AI agents and criminal AI services.&lt;/li&gt;&lt;li&gt;Open deals: yesterday&apos;s news search had refused Fiddler AI, Novee Security and Akeyless. Fiddler AI&apos;s row already matches CrowdStrike&apos;s release, announced on 3 November and expected to close in its fourth quarter of FY27, and Akeyless remains a reported talk with SailPoint.&lt;/li&gt;&lt;li&gt;Events and voices: not re-checked for this update; both were last checked on 23 December.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
       <title>Daily refresh (2026-12-23)</title>
       <link>https://swapnildeshmukh-sec.github.io/cyber-market-pulse/</link>
       <guid isPermaLink="false">cyber-market-pulse-2026-12-23</guid>

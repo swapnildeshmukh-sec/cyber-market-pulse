@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "Novee Security talks, ARTEX reports and Fortinet's 2027 predictions",
+    "summary": "Tenable is reported in advanced talks to acquire Novee Security, and three reports were added on AI-assisted attacks and FortiGuard Labs' predictions for 2027.",
+    "added": {
+      "deals": 0,
+      "reports": 3,
+      "voices": 0,
+      "vendors": 0,
+      "events": 0
+    },
+    "highlights": [
+      "Deals: none added or removed; 1 changed, still 135 in all. Tenable is in advanced talks to acquire Novee Security for about $400 million, with CrowdStrike also interested, as CTech reported on 24 December. The row stays a reported talk, unsigned and counted in no total, so the 105 signed acquisitions are unchanged.",
+      "Reports: 3 added, from 170 to 173. CrowdStrike's white paper reports AI-assisted intrusions accelerating 91-fold from July to November 2026, driven by the ARTEX framework. Investing.com counts 457 AI-assisted attacks that CrowdStrike handled in November against five in July. FortiGuard Labs sets out 11 predictions for 2027, led by hijacked AI agents and criminal AI services.",
+      "Open deals: yesterday's news search had refused Fiddler AI, Novee Security and Akeyless. Fiddler AI's row already matches CrowdStrike's release, announced on 3 November and expected to close in its fourth quarter of FY27, and Akeyless remains a reported talk with SailPoint.",
+      "Events and voices: not re-checked for this update; both were last checked on 23 December."
+    ]
+  },
+  {
     "date": "2026-12-23",
     "title": "Daily refresh",
     "summary": "Palo Alto Networks confirmed its agreement to buy Terra Security, Fortra acquired Shinobi Security, and six reports led by Bank of America's survey of security budgets.",
