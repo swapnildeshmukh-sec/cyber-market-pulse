@@ -3156,5 +3156,237 @@
     "value": "68,000"
    }
   ]
+ },
+ {
+  "title": "Cloudflare: incident-response calls up 3,000% since 1 December as AI-powered attacks surge",
+  "publisher": "Cloudflare (Cloudforce One)",
+  "publisher_type": "vendor",
+  "kind": "article",
+  "date": "2026-12-22",
+  "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+  "summary": "Cloudflare's threat teams say threat actors, including nation-states, are using agentic offensive frameworks to speed up campaigns, and calls to its incident-response unit have risen 3,000% since 1 December. The attacks go first where defenses are thinnest: staging, development, test and QA sites.",
+  "why": "Front-line evidence of the AI-driven attack wave and where it lands first, from a vendor that answers the calls.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "cloudflare",
+   "agentic attacks",
+   "incident response",
+   "artex"
+  ],
+  "key_stats": [
+   {
+    "label": "Increase in incident-response calls since 1 December",
+    "value": "3,000%"
+   },
+   {
+    "label": "Where attacks land first",
+    "value": "Staging, development, test and quality-assurance sites"
+   },
+   {
+    "label": "Weapon in use",
+    "value": "Agentic offensive frameworks, including by nation-states"
+   },
+   {
+    "label": "Web application attacks",
+    "value": "Shifting from SQL injection toward business logic flaws"
+   }
+  ]
+ },
+ {
+  "title": "Microsoft: an attacker spent about $30 in inference costs over five days targeting financial institutions",
+  "publisher": "Microsoft",
+  "publisher_type": "vendor",
+  "kind": "article",
+  "date": "2026-12-23",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+  "summary": "Microsoft examined exposed, attacker-controlled servers hosting agentic offensive frameworks and their operators' conversations with AI agents. In one case, an attacker using CyberStrikeAI incurred about $30 in inference costs over five days targeting financial institutions, so attackers can afford to fail repeatedly.",
+  "why": "A first-hand look at attackers' prompts and what an AI-run campaign costs them, from a major vendor's threat intelligence team.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "microsoft",
+   "agentic attacks",
+   "threat intelligence",
+   "cost of attacks"
+  ],
+  "key_stats": [
+   {
+    "label": "Estimated inference cost of a five-day campaign",
+    "value": "About $30"
+   },
+   {
+    "label": "Model calls made by a single installation",
+    "value": "More than 17,000, generating 360+ replies"
+   },
+   {
+    "label": "Open attacker-controlled servers found hosting such frameworks",
+    "value": "Hundreds"
+   },
+   {
+    "label": "Framework used in the campaign",
+    "value": "CyberStrikeAI"
+   }
+  ]
+ },
+ {
+  "title": "Cloudflare Impact Report: 16.4 billion malicious requests blocked against U.S. election sites",
+  "publisher": "Cloudflare",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-12-23",
+  "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-publishes-sixth-annual-impact-report/",
+  "summary": "Cloudflare's sixth annual Impact Report says it protected more than 1,400 election-related websites during the 2026 U.S. midterms, blocking more than 16.4 billion malicious requests. The company also moved its deadline for fully post-quantum encryption from 2029 to 2027, and nearly 73% of human encrypted requests now use it.",
+  "why": "A vendor's count of the attacks aimed at election bodies and civil society in 2026, and a post-quantum deadline moved forward.",
+  "themes": [
+   "threat-landscape",
+   "public-sector"
+  ],
+  "tags": [
+   "cloudflare",
+   "impact report",
+   "elections",
+   "post-quantum"
+  ],
+  "key_stats": [
+   {
+    "label": "Election-related websites protected during the 2026 midterms",
+    "value": "More than 1,400"
+   },
+   {
+    "label": "Malicious requests blocked against them",
+    "value": "More than 16.4 billion"
+   },
+   {
+    "label": "Threats blocked against election officials, January to November",
+    "value": "More than 355 million, about 1.16 million a day"
+   },
+   {
+    "label": "Human encrypted web requests using post-quantum cryptography",
+    "value": "Nearly 73%, up from about half at the start of 2026"
+   }
+  ]
+ },
+ {
+  "title": "CTech: Palo Alto Networks spent over $1 billion on five Israeli cyber deals in two weeks",
+  "publisher": "CTech (Calcalist)",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-23",
+  "url": "https://www.calcalistech.com/ctechnews/article/ptjs6sf6o",
+  "summary": "Palo Alto Networks has completed or agreed to acquire five Israeli cybersecurity companies in about two weeks: Beacon, Tamnoon, Botanica Software Labs, Clutch Security and Terra Security. The Terra and Clutch agreements together are worth about $1.05 billion, and Calcalist puts Tamnoon at about $70 million.",
+  "why": "How one buyer assembled an AI-agent security stack in two weeks, with Calcalist's reported prices.",
+  "themes": [
+   "ma-consolidation",
+   "israel-ecosystem",
+   "ai-security"
+  ],
+  "tags": [
+   "palo alto networks",
+   "israel",
+   "acquisitions",
+   "ai agents"
+  ],
+  "key_stats": [
+   {
+    "label": "Israeli deals completed or agreed in about two weeks",
+    "value": "5"
+   },
+   {
+    "label": "Combined value, by Calcalist's reported prices",
+    "value": "Well over $1 billion"
+   },
+   {
+    "label": "Terra Security and Clutch Security agreements together",
+    "value": "About $1.05 billion"
+   },
+   {
+    "label": "Tamnoon",
+    "value": "About $70 million"
+   }
+  ]
+ },
+ {
+  "title": "TechTarget: AI spending forces CISOs to rethink 2027 security budgets",
+  "publisher": "TechTarget",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-23",
+  "url": "https://www.techtarget.com/news/ai-spending-forces-it-leaders-to-rethink-2027-security-budgets/886740/",
+  "summary": "CISOs are scaling back technology refreshes and consolidating security tools in 2027 budgets to absorb AI-related costs. IDC's Mark Child describes a redistribution rather than cuts, with cloud security and AI-powered SOC tools drawing the most new spending, and Gartner's Paul Furtado says AI adds new obligations first.",
+  "why": "How 2027 security budgets are being reshaped by AI costs, with analysts from Gartner and IDC.",
+  "themes": [
+   "ciso-budgets",
+   "ai-security",
+   "operating-playbook"
+  ],
+  "tags": [
+   "security budgets",
+   "gartner",
+   "idc",
+   "ai spending",
+   "vendor consolidation"
+  ],
+  "key_stats": [
+   {
+    "label": "CISOs calling alert fatigue a significant problem (IDC, October 2026)",
+    "value": "63%"
+   },
+   {
+    "label": "Respondents citing round-the-clock monitoring as an insurer-required control",
+    "value": "48%"
+   },
+   {
+    "label": "Areas drawing the most new spending, per IDC",
+    "value": "Cloud security and AI-powered SOC tools"
+   },
+   {
+    "label": "Areas ranking lower for new spending, per IDC",
+    "value": "Endpoint security, XDR, MDR, application security and SIEM modernization"
+   }
+  ]
+ },
+ {
+  "title": "FirstMark's Rick Heitzmann names cybersecurity his top investment theme for 2027",
+  "publisher": "TokenPost",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-24",
+  "url": "https://www.tokenpost.com/news/investing/82000",
+  "summary": "FirstMark Capital founder Rick Heitzmann named cybersecurity his top investment theme for 2027, arguing that AI is making attacks easier and cheaper. He expects more M&A and said consolidation among smaller public companies could extend to names like Okta. He was less optimistic about data centers.",
+  "why": "A leading venture investor's view of where cybersecurity M&A and returns head in 2027.",
+  "themes": [
+   "ma-consolidation",
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "firstmark",
+   "rick heitzmann",
+   "2027 outlook",
+   "consolidation"
+  ],
+  "key_stats": [
+   {
+    "label": "Top investment theme for 2027",
+    "value": "Cybersecurity"
+   },
+   {
+    "label": "What drives it, in his view",
+    "value": "AI making cyberattacks easier and cheaper"
+   },
+   {
+    "label": "Expected direction",
+    "value": "More M&A and consolidation among smaller public companies"
+   },
+   {
+    "label": "A company he says could be considered in the medium term",
+    "value": "Okta"
+   }
+  ]
  }
 ]

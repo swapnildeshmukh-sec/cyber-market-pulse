@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "Daily refresh",
+    "summary": "Two Bay Area CISO evenings were added to the calendar, six reports led by Cloudflare's count of a 3,000% jump in incident-response calls, and two new pieces by Zack Whittaker.",
+    "added": {
+      "deals": 0,
+      "reports": 6,
+      "voices": 0,
+      "vendors": 0,
+      "events": 2
+    },
+    "highlights": [
+      "Deals: none added, changed or removed; 135 in all, 105 of them signed acquisitions. No open deal was reported as closed, terminated or signed between 24 and 25 December. Varonis's merger with Proofpoint is tentatively set to close on 28 December, according to a Nasdaq notice, and no reliable page confirms a signed deal between Salesforce and Noma Security, which stays a reported talk.",
+      "Reports: 6 added, from 173 to 179. Cloudflare's incident-response unit has seen a 3,000% increase in calls since 1 December, and Microsoft estimates an attacker spent about $30 in inference costs over five days. CTech puts Palo Alto Networks' five Israeli acquisitions at well over $1 billion, and FirstMark's Rick Heitzmann names cybersecurity his top theme for 2027.",
+      "Events: 2 added, from 32 to 34: Kodi Connect's CISO leadership evening in San Francisco on 3 February and the CyberRisk Collaborative's Bay Area CISO Dinner in Palo Alto on 9 February. The dinner's page refuses scripts, so its date and place were read in the browser. The 31 readable listings still match and RSA Conference was read in the browser (5 to 8 April 2027, discount pricing to 5 March 2027).",
+      "Voices: 2 new pieces, by Zack Whittaker.",
+      "Not checked: the news search refused the queries for Pillar Security and Akeyless and returned nothing for Fiddler AI. CTech's own pages show nothing new for Akeyless, and Vanta has not reported that its purchase of Pillar Security closed."
+    ]
+  },
+  {
     "date": "2026-12-24",
     "title": "Novee Security talks, ARTEX reports and Fortinet's 2027 predictions",
     "summary": "Tenable is reported in advanced talks to acquire Novee Security, and three reports were added on AI-assisted attacks and FortiGuard Labs' predictions for 2027.",

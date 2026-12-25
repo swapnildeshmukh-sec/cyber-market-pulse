@@ -574,5 +574,39 @@
   "platform": null,
   "url": "https://www.evanta.com/ciso/san-francisco/san-francisco-ciso-executive-summit-8512",
   "source_name": "Gartner"
+ },
+ {
+  "name": "Cybersecurity CISO Leadership: San Francisco",
+  "organizer": "Kodi Connect",
+  "kind": "community",
+  "format": "in-person",
+  "start_date": "2027-02-03",
+  "end_date": null,
+  "city": "San Francisco",
+  "country": "United States",
+  "audience": "CISOs, VPs, directors and executive decision-makers",
+  "why": "An invitation-only evening for senior security leaders with vetted networking and roundtables moderated by technology partners; a select group stays on for a three-course dinner.",
+  "cost": "invite",
+  "deadline": null,
+  "deadline_note": null,
+  "url": "https://kodiconnect.com/event/cybersecurity-ciso-leadership-san-francisco-executive-networking-exchange",
+  "source_name": "Kodi Connect"
+ },
+ {
+  "name": "Bay Area CISO Dinner (CyberRisk Collaborative)",
+  "organizer": "CyberRisk Collaborative",
+  "kind": "community",
+  "format": "in-person",
+  "start_date": "2027-02-09",
+  "end_date": null,
+  "city": "Palo Alto",
+  "country": "United States",
+  "audience": "Bay Area CISOs and senior cybersecurity leaders who apply",
+  "why": "A closed-door, peer-led CISO dinner on staying resilient when threats move in minutes, with a reception, briefing and roundtables; attendance is by application.",
+  "cost": "invite",
+  "deadline": null,
+  "deadline_note": null,
+  "url": "https://events.cyberriskcollaborative.com/feb-2027-ciso-dinner",
+  "source_name": "CyberRisk Collaborative"
  }
 ]
