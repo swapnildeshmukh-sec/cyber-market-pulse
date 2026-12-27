@@ -3502,5 +3502,81 @@
     "value": "December 21"
    }
   ]
+ },
+ {
+  "title": "Fortinet 2026 Global Threat Landscape Report: ransomware victims up 389% to 7,831 as AI-enabled crime scales",
+  "publisher": "Fortinet (FortiGuard Labs)",
+  "publisher_type": "vendor",
+  "kind": "report",
+  "date": "2026-04-30",
+  "url": "https://investor.fortinet.com/news-releases/news-release-details/fortinet-2026-global-threat-landscape-report-reveals-surge-ai",
+  "summary": "Fortinet's 2026 Global Threat Landscape Report, covering 2025, counts 7,831 confirmed ransomware victims, up 389% from about 1,600 a year earlier, a rise it links to crime service kits. Time-to-exploit for critical outbreaks is 24–48 hours, down from 4.76 days in earlier reports; exploitation attempts rose 25.49% and brute-force attempts fell 22%.",
+  "why": "FortiGuard Labs' annual read of 2025 telemetry: ransomware victims up 389% as AI-enabled crime services speed up attacks.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "fortinet",
+   "fortiguard labs",
+   "ransomware",
+   "threat landscape report"
+  ],
+  "key_stats": [
+   {
+    "label": "Confirmed ransomware victims globally",
+    "value": "7,831, up 389% from about 1,600"
+   },
+   {
+    "label": "Top targeted sectors",
+    "value": "Manufacturing (1,284), business services (824), retail (682)"
+   },
+   {
+    "label": "Time-to-exploit for critical outbreaks",
+    "value": "24–48 hours, from 4.76 days in earlier reports"
+   },
+   {
+    "label": "Most-hit country",
+    "value": "United States, with 3,381 victims"
+   }
+  ]
+ },
+ {
+  "title": "Reuters: AI-powered hack hits more than 50 Chinese payment firms, Caixin reports",
+  "publisher": "Reuters",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-27",
+  "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+  "summary": "Caixin reported that hackers using AI breached settlement accounts at more than 50 third-party payment firms on Thursday night, with one company losing millions of yuan. They exploited weaknesses in internal management systems, changed codes and sent transfer orders to banks. Regulators warned institutions on Friday to strengthen their defences.",
+  "why": "A reported AI-assisted breach of settlement accounts at more than 50 Chinese payment firms, the first such case in mainland China since late September.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "reuters",
+   "china",
+   "payment firms",
+   "ai-assisted attack"
+  ],
+  "key_stats": [
+   {
+    "label": "Third-party payment firms breached",
+    "value": "More than 50"
+   },
+   {
+    "label": "Largest reported loss",
+    "value": "Millions of yuan (hundreds of thousands of dollars) at one company"
+   },
+   {
+    "label": "When the attacks took place",
+    "value": "Thursday night, 24 December"
+   },
+   {
+    "label": "Regulators' warning to institutions",
+    "value": "Friday, 25 December"
+   }
+  ]
  }
 ]

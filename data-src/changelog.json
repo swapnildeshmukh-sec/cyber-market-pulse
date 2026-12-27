@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "Daily refresh",
+    "summary": "Two reports: Fortinet's 2026 threat landscape report and a Reuters account of an AI-powered hack at more than 50 Chinese payment firms.",
+    "added": {
+      "deals": 0,
+      "reports": 2,
+      "voices": 0,
+      "vendors": 0,
+      "events": 0
+    },
+    "highlights": [
+      "Deals: none added, changed or removed; 135 in all, 105 of them signed acquisitions. No open deal was reported as closed, terminated or signed between 26 and 27 December.",
+      "Reports: 2 added, from 182 to 184. Fortinet's 2026 Global Threat Landscape Report counts 7,831 confirmed ransomware victims, up 389%, with time-to-exploit down to 24–48 hours. Reuters, citing Caixin, reports that hackers using AI breached settlement accounts at more than 50 Chinese payment firms.",
+      "Events: none added, removed or changed. RSA Conference and the Bay Area CISO Dinner were read in the browser and are unchanged.",
+      "Voices: no new pieces by the 48 listed voices since 26 December.",
+      "Not checked: the Luma page for the RSAC 17th Annual CISO Soirée on 5 April still returns a 404, so the row was left as it is. The news search refused the queries for Novee Security, Noma Security, Akeyless, Pillar Security, Zenity, Securonix, Secomea and Shinobi Security, so they were checked on CTech's own pages and the buyers' news pages, which report no signing, closing or termination."
+    ]
+  },
+  {
     "date": "2026-12-26",
     "title": "Daily refresh",
     "summary": "Three reports led by a Wall Street Journal account of AI-assisted North Korean crypto hacks, and a Bay Area dinner marked sold out.",
