@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "Daily refresh",
+    "summary": "Three reports led by a Wall Street Journal account of AI-assisted North Korean crypto hacks, and a Bay Area dinner marked sold out.",
+    "added": {
+      "deals": 0,
+      "reports": 3,
+      "voices": 0,
+      "vendors": 0,
+      "events": 0
+    },
+    "highlights": [
+      "Deals: none added, changed or removed; 135 in all, 105 of them signed acquisitions. No open deal was reported as closed, terminated or signed between 25 and 26 December.",
+      "Reports: 3 added, from 179 to 182. The Wall Street Journal counts more than 1,400 victims and more than $400 million of stolen crypto in a North Korean operation that uses AI tools in nearly every stage. A DNSFilter survey finds 46% of practitioners know of incidents never reported, against one in six executives. Syz Group puts an AI-enabled attack on a central bank first among its ten market surprises for 2027.",
+      "Events: 1 changed and none added or removed. The Identity Frontier's dinner in Palo Alto on 29 December is sold out. RSA Conference and the Bay Area CISO Dinner were read in the browser and are unchanged.",
+      "Voices: no new pieces by the 48 listed voices since 25 December.",
+      "Not checked: the Luma page for the RSAC 17th Annual CISO Soirée on 5 April now returns a 404, and the organiser's own page gives no date, so the row was left as it is. The news search refused the queries for Noma Security, Akeyless, Pillar Security, Zenity and Secomea, so they were checked on CTech's own pages, where nothing new was reported."
+    ]
+  },
+  {
     "date": "2026-12-25",
     "title": "Daily refresh",
     "summary": "Two Bay Area CISO evenings were added to the calendar, six reports led by Cloudflare's count of a 3,000% jump in incident-response calls, and two new pieces by Zack Whittaker.",

@@ -3388,5 +3388,119 @@
     "value": "Okta"
    }
   ]
+ },
+ {
+  "title": "WSJ: North Korean crypto hacks rely on AI tools and classic social engineering",
+  "publisher": "TechCrunch (Wall Street Journal)",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-26",
+  "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "summary": "The Wall Street Journal reviewed data from servers tied to a North Korean operation the FBI calls FaceStealer, TechCrunch reports. The data covers more than 1,400 victims, and the FBI says the operation has yielded more than $400 million in stolen crypto. The hackers used American AI tools in nearly every stage, alongside social engineering.",
+  "why": "How North Korean crews now operate, with AI in nearly every stage, and the cost so far.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "north korea",
+   "crypto theft",
+   "ai-assisted attacks",
+   "binance"
+  ],
+  "key_stats": [
+   {
+    "label": "Victims in the stolen data reviewed by the WSJ",
+    "value": "More than 1,400"
+   },
+   {
+    "label": "Stolen crypto attributed to FaceStealer by the FBI",
+    "value": "More than $400 million"
+   },
+   {
+    "label": "Binance workers whose computers were compromised",
+    "value": "At least five"
+   },
+   {
+    "label": "AI tools used",
+    "value": "Google's Gemini, Anthropic's Claude, OpenAI's ChatGPT and xAI's Grok"
+   }
+  ]
+ },
+ {
+  "title": "DNSFilter survey: 46% of security practitioners know of incidents that were never reported",
+  "publisher": "DNSFilter (SiliconANGLE)",
+  "publisher_type": "vendor",
+  "kind": "article",
+  "date": "2026-12-26",
+  "url": "https://siliconangle.com/2026/12/26/your-security-budget-shouldnt-be-set-by-the-people-who-feel-safest/",
+  "summary": "A SiliconANGLE guest column describes DNSFilter's survey of 400 IT and security professionals: 46% of practitioners say their organization had incidents that were never formally reported, but only one in six senior executives agree. Practitioners want budget for detection, training and incident response; leadership favors AI governance.",
+  "why": "A vendor survey on the gap between executives and practitioners on unreported incidents, and what each side wants funded.",
+  "themes": [
+   "ciso-budgets",
+   "operating-playbook"
+  ],
+  "tags": [
+   "dnsfilter",
+   "survey",
+   "security budgets",
+   "reporting"
+  ],
+  "key_stats": [
+   {
+    "label": "IT and cybersecurity professionals surveyed",
+    "value": "400"
+   },
+   {
+    "label": "Practitioners who say their organization had incidents never formally reported",
+    "value": "46%"
+   },
+   {
+    "label": "Senior executives who agree",
+    "value": "1 in 6"
+   },
+   {
+    "label": "Where the two sides want budget",
+    "value": "Practitioners: detection, training, incident response; leadership: AI governance"
+   }
+  ]
+ },
+ {
+  "title": "Syz Group: an AI-enabled attack on a central bank tops its 10 market surprises for 2027",
+  "publisher": "Syz Group (CNBC)",
+  "publisher_type": "investor",
+  "kind": "article",
+  "date": "2026-12-26",
+  "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+  "summary": "Swiss private bank Syz Group's list of ten hypothetical market surprises for 2027 is topped, with a medium probability, by an AI-enabled cyberattack taking a major central bank's payments system offline for a full business day. An alternative is a hack that breaks Tether's dollar peg.",
+  "why": "A bank's list of unpriced 2027 scenarios starts with an AI attack on a central bank's payments system.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "syz",
+   "2027 outlook",
+   "central banks",
+   "scenario"
+  ],
+  "key_stats": [
+   {
+    "label": "Scenarios in the annual list",
+    "value": "10"
+   },
+   {
+    "label": "Top scenario and its probability",
+    "value": "An AI-enabled attack takes a central bank's payments system offline for a full day: medium"
+   },
+   {
+    "label": "Alternative cyber scenario",
+    "value": "A hack on Tether's minting and redemption systems breaks its dollar peg"
+   },
+   {
+    "label": "Published on the bank's blog",
+    "value": "December 21"
+   }
+  ]
  }
 ]
