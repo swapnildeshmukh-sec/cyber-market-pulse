@@ -1644,9 +1644,9 @@
    "name": "Varonis",
    "segment": "data_security",
    "hq": "United States",
-   "status": "pending",
+   "status": "acquired",
    "owner": "Proofpoint",
-   "owner_year": null,
+   "owner_year": 2026,
    "source_url": "https://www.securityweek.com/proofpoint-inks-6-3-billion-all-cash-deal-to-acquire-varonis/"
   },
   {
@@ -2601,6 +2601,14 @@
    "owner": "Fortra",
    "owner_year": null,
    "source_url": "https://www.fortra.com/about/newsroom/fortra-announces-acquisition-of-shinobi-security"
+  },
+  {
+   "name": "PlainID",
+   "segment": "identity",
+   "status": "acquired",
+   "owner": "Entrust",
+   "owner_year": 2026,
+   "source_url": "https://www.entrust.com/company/newsroom/entrust-acquires-plainid"
   }
  ]
 }

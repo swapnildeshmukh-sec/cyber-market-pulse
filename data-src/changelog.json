@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "Daily refresh",
+    "summary": "Proofpoint completed its $6.3 billion acquisition of Varonis, Entrust bought PlainID, and reports are led by Google's disclosure that two Gemini models were stolen.",
+    "added": {
+      "deals": 1,
+      "reports": 9,
+      "voices": 2,
+      "vendors": 1,
+      "events": 0
+    },
+    "highlights": [
+      "Deals: 1 added and 1 changed, from 135 to 136. Entrust acquired PlainID, a runtime authorization company, on 29 December for an undisclosed price. Proofpoint completed its $6.3 billion acquisition of Varonis on 28 December, moving it from announced to closed. Signed acquisitions go from 105 to 106, and disclosed value is unchanged at $160.3 billion because PlainID's price was not disclosed.",
+      "Reports: 9 added, from 184 to 193. Google says an intruder stole copies of two Gemini 4 models from a testing environment, and Wyoming became the fourth state to declare an emergency over AI-assisted intrusions (The Record). India's central bank names cyber risk a major systemic threat, with about 70% of lenders detecting attempted AI-enabled attacks. Two Chinese brokers' notes and Louis Columbus size 2027 security and AI security spending.",
+      "Events: 2 removed and none added or changed. The Breaking Models meetup on 27 December and the Identity Frontier dinner on 29 December have ended. RSA Conference and the Bay Area CISO Dinner were read in the browser and are unchanged.",
+      "Voices: 2 pieces added, by Louis Columbus (28 December) and Zack Whittaker (29 December).",
+      "Not checked: the Luma page for the RSAC 17th Annual CISO Soirée on 5 April still returns a 404, so the row was left as it is. The news search refused the queries for Pillar Security, Novee Security, Akeyless, Global Security Experts, Secomea and Shinobi Security; CTech's own pages and the buyers' news pages report no signing, closing or termination. Meetup's search ignored the Bay Area filter, so its listing was not checked."
+    ]
+  },
+  {
     "date": "2026-12-27",
     "title": "Daily refresh",
     "summary": "Two reports: Fortinet's 2026 threat landscape report and a Reuters account of an AI-powered hack at more than 50 Chinese payment firms.",

@@ -201,14 +201,14 @@
   "value_usd_m": 6300,
   "type": "pe",
   "segment": "data_security",
-  "status": "announced",
-  "headline": "Thoma Bravo-backed Proofpoint to take Varonis private for ~$6.3B in cash ($49.75/share)",
+  "status": "closed",
+  "headline": "Proofpoint completes its $6.3B take-private of Varonis at $49.75 a share; Varonis stock has ceased trading",
   "source_name": "SecurityWeek",
   "source_url": "https://www.securityweek.com/proofpoint-inks-6-3-billion-all-cash-deal-to-acquire-varonis/",
   "confidence": "high",
   "corroboration": {
-   "name": "Proofpoint announcement",
-   "url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-acquire-varonis-creating-global-leader-data-and-ai-security"
+   "name": "Proofpoint completion announcement",
+   "url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis"
   }
  },
  {
@@ -2150,6 +2150,23 @@
   "corroboration": {
    "name": "Unite.AI",
    "url": "https://www.unite.ai/fortra-acquires-shinobi-security-to-expand-ai-penetration-testing/"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "acquirer": "Entrust",
+  "target": "PlainID",
+  "value_usd_m": null,
+  "type": "strategic",
+  "segment": "identity",
+  "status": "closed",
+  "headline": "Entrust acquires PlainID, whose runtime authorization decides what people, machines and AI agents may do; terms undisclosed",
+  "source_name": "Entrust announcement",
+  "source_url": "https://www.entrust.com/company/newsroom/entrust-acquires-plainid",
+  "confidence": "high",
+  "corroboration": {
+   "name": "SecurityBrief Australia",
+   "url": "https://securitybrief.com.au/story/entrust-buys-plainid-to-boost-ai-authorisation-controls"
   }
  }
 ]

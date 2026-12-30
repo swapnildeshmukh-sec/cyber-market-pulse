@@ -3578,5 +3578,330 @@
     "value": "Friday, 25 December"
    }
   ]
+ },
+ {
+  "title": "Wyoming declares a state of emergency over AI-assisted intrusions, the fourth state to do so this month",
+  "publisher": "The Record (Recorded Future News)",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-29",
+  "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+  "summary": "Governor Mark Gordon declared a state of emergency after a series of cyberattacks on state websites and infrastructure between 8 and 25 December, which the state said were very sophisticated and assisted by AI. Some personal information was taken. The Record counts Wyoming as the fourth state to declare an emergency this month.",
+  "why": "A fourth state of emergency in December, with more than two dozen states hit by AI-assisted intrusions on public systems.",
+  "themes": [
+   "threat-landscape",
+   "public-sector"
+  ],
+  "tags": [
+   "state government",
+   "ai-assisted attack",
+   "emergency declaration"
+  ],
+  "key_stats": [
+   {
+    "label": "States that declared emergencies in December",
+    "value": "4: Maryland, Missouri, Kansas and Wyoming"
+   },
+   {
+    "label": "States affected by AI-assisted attacks in December",
+    "value": "More than two dozen"
+   },
+   {
+    "label": "Incidents in Wyoming",
+    "value": "From 8 December, with more on 20 and 25 December"
+   },
+   {
+    "label": "Attack tools named",
+    "value": "Artex and Cairn"
+   }
+  ]
+ },
+ {
+  "title": "Google says an intruder stole copies of two Gemini 4 models from a testing environment on Christmas Eve",
+  "publisher": "The Record (Recorded Future News)",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-29",
+  "url": "https://therecord.media/google-gemini-cyberattack-ai",
+  "summary": "Google said an attacker exploited a vulnerability involving an employee credential on Christmas Eve and Christmas Day to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon models from a testing environment. Security teams blocked the access, and Google said it found no sign of model tampering or of access to customer, user or training data.",
+  "why": "A frontier AI lab loses copies of two public models to an intruder and discloses it to the SEC.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "google",
+   "gemini",
+   "model theft",
+   "sec filing"
+  ],
+  "key_stats": [
+   {
+    "label": "Models copied",
+    "value": "Gemini 4 Hydrogen and Gemini 4 Carbon, both released in November"
+   },
+   {
+    "label": "When",
+    "value": "Christmas Eve and Christmas Day"
+   },
+   {
+    "label": "Entry point",
+    "value": "A vulnerability involving a Google employee credential"
+   },
+   {
+    "label": "What Google says was not touched",
+    "value": "Other models, customer, user and training data"
+   }
+  ]
+ },
+ {
+  "title": "Coinbase says a deposit bug was exploited to take corporate cash; analysts count $84 million moved",
+  "publisher": "The Record (Recorded Future News)",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-28",
+  "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+  "summary": "Experts saw $84.11 million moved from Coinbase hot wallets to 38 outside wallets on Christmas Day. Coinbase's CISO said a deposit processing bug was exploited to take corporate cash, that customer funds were not affected and that the bug has been patched. Chainalysis counts more than $10 billion stolen from crypto firms in 2026.",
+  "why": "A public exchange loses corporate cash to a bug on Christmas Day, in a year when more than $10 billion has been stolen from crypto firms.",
+  "themes": [
+   "threat-landscape"
+  ],
+  "tags": [
+   "coinbase",
+   "crypto theft",
+   "bug exploitation"
+  ],
+  "key_stats": [
+   {
+    "label": "Moved from Coinbase hot wallets",
+    "value": "$84.11 million to 38 wallets"
+   },
+   {
+    "label": "Cause, per Coinbase's CISO",
+    "value": "A deposit processing bug, since patched"
+   },
+   {
+    "label": "Customer funds",
+    "value": "Not affected, Coinbase says"
+   },
+   {
+    "label": "Stolen from crypto firms in 2026",
+    "value": "More than $10 billion (Chainalysis)"
+   }
+  ]
+ },
+ {
+  "title": "Yale New Haven Health to pay $7 million over a 2025 breach that exposed data of 5.83 million patients",
+  "publisher": "The Record (Recorded Future News)",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-29",
+  "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+  "summary": "The attorneys general of New York, Connecticut and Massachusetts said the health system agreed to pay $7 million and overhaul its cybersecurity after a March 2025 breach. A hacker had tried for a year to get in and succeeded only after an engineer turned off multifactor authentication on the VPN in October 2024. Ransomware encrypted 20 servers.",
+  "why": "A $7 million multi-state settlement that turns on one control left off, a measure of breach cost for a large health system.",
+  "themes": [
+   "regulation"
+  ],
+  "tags": [
+   "yale new haven health",
+   "settlement",
+   "attorneys general",
+   "multifactor authentication"
+  ],
+  "key_stats": [
+   {
+    "label": "Settlement",
+    "value": "$7 million"
+   },
+   {
+    "label": "People whose data was exposed",
+    "value": "About 5.83 million"
+   },
+   {
+    "label": "How the hacker got in",
+    "value": "MFA on the VPN was turned off in October 2024"
+   },
+   {
+    "label": "Ransomware",
+    "value": "20 servers encrypted"
+   }
+  ]
+ },
+ {
+  "title": "India's central bank names cyber risk a major systemic threat; about 70% of lenders saw attempted AI-enabled attacks",
+  "publisher": "Business Standard",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-30",
+  "url": "https://www.business-standard.com/finance/news/cyber-risk-among-biggest-systemic-threats-to-financial-system-rbi-126123001053_1.html",
+  "summary": "The Reserve Bank of India's December Financial Stability Report names cyber risk a major systemic threat to financial stability. Its survey found around 70% of financial institutions had detected attempted AI-enabled cyberattacks and two reported losses from deepfake impersonation. It sets out a unified cybersecurity strategy with a two-year roadmap.",
+  "why": "A major central bank puts cyber risk among the top systemic threats and finds AI-enabled attacks reaching most lenders.",
+  "themes": [
+   "threat-landscape",
+   "regulation"
+  ],
+  "tags": [
+   "reserve bank of india",
+   "financial stability",
+   "ai-enabled attacks",
+   "banks"
+  ],
+  "key_stats": [
+   {
+    "label": "Lenders that detected attempted AI-enabled attacks",
+    "value": "About 70%"
+   },
+   {
+    "label": "Institutions reporting losses from deepfake impersonation",
+    "value": "2"
+   },
+   {
+    "label": "Unified cybersecurity strategy",
+    "value": "A two-year implementation roadmap"
+   }
+  ]
+ },
+ {
+  "title": "Gartner's 2027 security forecast adds $28.7B, and three categories take $8.9B of it",
+  "publisher": "Louis Columbus / Software Strategies Blog",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-12-28",
+  "url": "https://softwarestrategiesblog.com/2026/12/28/security-spending-2027-categories-gartner-forecast/",
+  "summary": "Gartner's September forecast takes information security spending from $247.5 billion in 2026 to $276.1 billion in 2027. In it, other security software adds $3.3 billion, endpoint protection platforms $2.9 billion and firewall equipment $2.7 billion, 31% of the new money. The five fastest-growing categories add $5.5 billion together.",
+  "why": "Where the new money in Gartner's 2027 security forecast goes: three of 41 categories take 31% of it.",
+  "themes": [
+   "market-sizing",
+   "ciso-budgets"
+  ],
+  "tags": [
+   "gartner",
+   "security spending",
+   "forecast",
+   "louis columbus"
+  ],
+  "key_stats": [
+   {
+    "label": "2027 spending in Gartner's forecast",
+    "value": "$276.1 billion, from $247.5 billion in 2026"
+   },
+   {
+    "label": "Largest single category",
+    "value": "Endpoint protection platforms, $24.17 billion"
+   },
+   {
+    "label": "Fastest-growing category",
+    "value": "Cloud security posture management, up 29.1%"
+   },
+   {
+    "label": "Spending to secure AI, as Gartner sizes it",
+    "value": "$3 billion in 2026, $16.4 billion by 2030"
+   }
+  ]
+ },
+ {
+  "title": "China Securities: AI offense-defense race lifts security budgets, with 82% of CIOs raising spend",
+  "publisher": "China Securities (BigGo Finance)",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-12-29",
+  "url": "https://finance.biggo.com/news/7d2da1b6-5d76-4645-b7fa-42fe7f541b3d",
+  "summary": "China Securities wrote that the AI offense and defense race has prompted 82% of CIOs to raise security budgets, and that channel growth rebounded to 13%-16% in Q3 2026. It sees the industry moving toward a full-stack oligopoly, citing CrowdStrike's planned $43.9 billion acquisition of Zscaler and Google's completed Wiz acquisition.",
+  "why": "A broker's view that AI-driven attack volume is lifting budgets and consolidating the market around full-stack platforms.",
+  "themes": [
+   "ciso-budgets",
+   "ma-consolidation"
+  ],
+  "tags": [
+   "china securities",
+   "security budgets",
+   "consolidation"
+  ],
+  "key_stats": [
+   {
+    "label": "CIOs who raised security budgets",
+    "value": "82%"
+   },
+   {
+    "label": "Channel growth, third quarter of 2026",
+    "value": "13%-16%"
+   },
+   {
+    "label": "Deals cited as landmarks",
+    "value": "CrowdStrike-Zscaler ($43.9 billion, planned), Palo Alto Networks-CyberArk and Applied Compute, Google-Wiz (closed)"
+   }
+  ]
+ },
+ {
+  "title": "Huachuang Securities: global AI cybersecurity spending to double to $51.35B in 2026 and reach $86B in 2027",
+  "publisher": "Huachuang Securities (BigGo Finance)",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-12-29",
+  "url": "https://finance.biggo.com/news/325c5bc8-fbf5-4a77-874e-54949dbb55a4",
+  "summary": "Huachuang Securities, citing Gartner, writes that global AI cybersecurity spending will rise from $25.92 billion in 2025 to $51.35 billion in 2026, up nearly 98%, and reach $86 billion in 2027. It calls that far above the 12.5% growth in overall information security spending and the 47% growth of the AI sector.",
+  "why": "A broker's market-sizing of AI security spending, attributed to Gartner; Gartner's own release was not read.",
+  "themes": [
+   "market-sizing",
+   "ai-security"
+  ],
+  "tags": [
+   "huachuang securities",
+   "ai security spending",
+   "gartner",
+   "forecast"
+  ],
+  "key_stats": [
+   {
+    "label": "AI cybersecurity spending, 2025",
+    "value": "$25.92 billion"
+   },
+   {
+    "label": "2026",
+    "value": "$51.35 billion, up nearly 98%"
+   },
+   {
+    "label": "2027",
+    "value": "$86 billion"
+   },
+   {
+    "label": "Growth of overall information security spending",
+    "value": "12.5% a year"
+   }
+  ]
+ },
+ {
+  "title": "Lupovis: React2Shell attackers pull AI provider keys from LiteLLM gateways and mint a $1 million key",
+  "publisher": "The Hacker News",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-28",
+  "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+  "summary": "Lupovis described two campaigns against LiteLLM, a gateway that stores AI provider credentials. In one, an attacker used React2Shell to enter a Turkish company's cluster, steal the master key and create a virtual key with a $1 million budget. In the other, a patched SQL injection (CVE-2026-42208) extracted stored credentials one character at a time.",
+  "why": "Evidence that AI infrastructure is now a target: a stolen gateway key turns directly into model spend.",
+  "themes": [
+   "threat-landscape",
+   "ai-security"
+  ],
+  "tags": [
+   "lupovis",
+   "litellm",
+   "react2shell",
+   "credential theft"
+  ],
+  "key_stats": [
+   {
+    "label": "Budget set on the fraudulent virtual key",
+    "value": "$1,000,000"
+   },
+   {
+    "label": "Live AI provider keys validated",
+    "value": "9, across providers such as Anthropic, OpenAI and Gemini"
+   },
+   {
+    "label": "Flaws used",
+    "value": "CVE-2025-55182 (React2Shell) and CVE-2026-42208 (SQL injection)"
+   }
+  ]
  }
 ]
