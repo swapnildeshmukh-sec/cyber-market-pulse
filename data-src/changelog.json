@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Daily refresh",
+    "summary": "Analyst notes from Citi and Wedbush on 2027 security spending and M&A, a breach at Zoho, and one new piece by Laurent Hausermann.",
+    "added": {
+      "deals": 0,
+      "reports": 3,
+      "voices": 1,
+      "vendors": 0,
+      "events": 0
+    },
+    "highlights": [
+      "Deals: none added, changed or removed; 136 in all, 106 of them signed acquisitions. No open deal was reported as closed, terminated or signed between 30 and 31 December.",
+      "Reports: 3 added, from 193 to 196. Citi's seven 2027 predictions cast security as an unavoidable AI tax on budgets. Wedbush expects CrowdStrike to pause acquisitions until Zscaler closes while Palo Alto Networks, Check Point and Fortinet keep buying. Zoho said two employee accounts were compromised and customer record data copied.",
+      "Events: none added, removed or changed. RSA Conference and the Bay Area CISO Dinner were read in the browser and are unchanged.",
+      "Voices: 1 piece added, by Laurent Hausermann (31 December).",
+      "Not checked: the Luma page for the RSAC 17th Annual CISO Soirée on 5 April still returns a 404, so the row was left as it is. The news search refused the queries for Pillar Security, Novee Security, Akeyless, Secomea and Shinobi Security; CTech's own pages and the buyers' news pages report no signing, closing or termination. Meetup's listing was not searched today."
+    ]
+  },
+  {
     "date": "2026-12-30",
     "title": "Daily refresh",
     "summary": "Proofpoint completed its $6.3 billion acquisition of Varonis, Entrust bought PlainID, and reports are led by Google's disclosure that two Gemini models were stolen.",

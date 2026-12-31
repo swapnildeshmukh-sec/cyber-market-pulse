@@ -3903,5 +3903,114 @@
     "value": "CVE-2025-55182 (React2Shell) and CVE-2026-42208 (SQL injection)"
    }
   ]
+ },
+ {
+  "title": "Citi's seven cybersecurity predictions for 2027: an 'AI tax' on budgets, agent controls and more M&A",
+  "publisher": "Citi (Futu News)",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-12-31",
+  "url": "https://news.futunn.com/en/post/1008641021/citi-s-seven-key-cybersecurity-predictions-for-2027-companies-forced",
+  "summary": "Citi analyst Fatima Boolani's team, in a report released on 30 December, argues that AI makes attacks cheaper and defenses more expensive, turning security into an unavoidable 'AI tax' that lifts budgets in steps. It expects spending to shift from detection to automated remediation, agent identity and resilience, with broad platforms gaining share.",
+  "why": "A bank's view that AI raises the cost of defense and shifts budgets from detection to remediation, agent controls and resilience.",
+  "themes": [
+   "ciso-budgets",
+   "ai-security",
+   "ma-consolidation"
+  ],
+  "tags": [
+   "citi",
+   "fatima boolani",
+   "2027 outlook",
+   "ai tax"
+  ],
+  "key_stats": [
+   {
+    "label": "Predictions in the report",
+    "value": "7, released on 30 December"
+   },
+   {
+    "label": "BUG cybersecurity ETF in 2026",
+    "value": "Up 107% year to date, after falling as much as 13% in April"
+   },
+   {
+    "label": "Palo Alto Networks' December deals, as cited",
+    "value": "Terra, Clutch, Beacon and Tamnoon"
+   },
+   {
+    "label": "Vendors seen benefiting from agent controls",
+    "value": "Palo Alto Networks and Okta"
+   }
+  ]
+ },
+ {
+  "title": "Wedbush: M&A is driving cybersecurity; CrowdStrike to pause until Zscaler closes, others keep buying",
+  "publisher": "Wedbush (StreetInsider)",
+  "publisher_type": "analyst",
+  "kind": "article",
+  "date": "2026-12-31",
+  "url": "https://www.streetinsider.com/AI/Wedbush+sees+M%26A+driving+cybersecurity+as+AI+breach+reports+rise/27529613.html",
+  "summary": "Wedbush's weekly recap says larger companies are using their balance sheets to buy advanced AI security tools, a trend it expects to continue. It expects CrowdStrike to hold off on acquisitions until its deal for Zscaler is finalised, Palo Alto Networks to keep buying smaller Israeli firms, and Check Point and Fortinet to turn to startups.",
+  "why": "Which buyers an analyst expects to keep acquiring AI security tools, and which one pauses.",
+  "themes": [
+   "ma-consolidation",
+   "ai-security"
+  ],
+  "tags": [
+   "wedbush",
+   "m&a",
+   "ai security",
+   "weekly recap"
+  ],
+  "key_stats": [
+   {
+    "label": "CrowdStrike",
+    "value": "Expected to hold off on acquisitions until the Zscaler deal is final"
+   },
+   {
+    "label": "Palo Alto Networks",
+    "value": "Expected to keep buying smaller Israeli security firms"
+   },
+   {
+    "label": "Check Point and Fortinet",
+    "value": "Likely to turn to cyber startups for AI security products"
+   }
+  ]
+ },
+ {
+  "title": "Zoho says two employee accounts were compromised and customer record data copied; passwords not exposed",
+  "publisher": "The Hindu",
+  "publisher_type": "media",
+  "kind": "article",
+  "date": "2026-12-31",
+  "url": "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece",
+  "summary": "Zoho issued a security notice on 31 December about an incident involving customer records, after two employee accounts were compromised in a social engineering attack. It said data in its applications remains unaffected and customer passwords, authentication tokens and financial account numbers were not exposed; access through the accounts has been shut off.",
+  "why": "A major business software vendor loses customer record data to social engineering of two employees, not to a flaw in its product.",
+  "themes": [
+   "threat-landscape"
+  ],
+  "tags": [
+   "zoho",
+   "data breach",
+   "social engineering"
+  ],
+  "key_stats": [
+   {
+    "label": "Employee accounts compromised",
+    "value": "2"
+   },
+   {
+    "label": "How",
+    "value": "A social engineering attack"
+   },
+   {
+    "label": "What Zoho says was not exposed",
+    "value": "Customer passwords, authentication tokens and financial account numbers"
+   },
+   {
+    "label": "Notice issued",
+    "value": "31 December 2026"
+   }
+  ]
  }
 ]
